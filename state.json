@@ -1,22 +1,6 @@
 {
-  "cash": 2.357617541684732,
-  "positions": [
-    {
-      "sym": "XLE",
-      "market": "ema_trend",
-      "version": "135be6f140edcdf6",
-      "verdict": "APPROVED",
-      "side": 1,
-      "qty": 1.87324895,
-      "entry": 61.66999816894531,
-      "stop": 60.967031,
-      "target": 64.458909,
-      "entry_bar_t": 1795806000,
-      "expires": 1795978898,
-      "opened": "2026-11-27 14:01 ET",
-      "why": "ema_trend {\"fast\": 10, \"rr\": 3, \"side\": 1, \"slow\": 50} (APPROVED, 135be6f140edcdf6) on the 1h close 61.8400"
-    }
-  ],
+  "cash": 118.08693538600389,
+  "positions": [],
   "closed": [
     {
       "sym": "MSFT",
@@ -96,6 +80,24 @@
       "exit": 1.096852,
       "exit_why": "target",
       "pnl": 0.1771
+    },
+    {
+      "sym": "XLE",
+      "market": "ema_trend",
+      "version": "135be6f140edcdf6",
+      "verdict": "APPROVED",
+      "side": 1,
+      "qty": 1.87324895,
+      "entry": 61.66999816894531,
+      "stop": 60.967031,
+      "target": 64.458909,
+      "entry_bar_t": 1795806000,
+      "expires": 1795978898,
+      "opened": "2026-11-27 14:01 ET",
+      "why": "ema_trend {\"fast\": 10, \"rr\": 3, \"side\": 1, \"slow\": 50} (APPROVED, 135be6f140edcdf6) on the 1h close 61.8400",
+      "exit": 61.779999,
+      "exit_why": "max hold (48h)",
+      "pnl": 0.2061
     }
   ],
   "day": {
@@ -110,5 +112,5 @@
     "XLE": 1795802400
   },
   "equity": 118.0869,
-  "updated": "2026-11-29 14:00 ET"
+  "updated": "2026-11-29 14:02 ET"
 }

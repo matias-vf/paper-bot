@@ -1,19 +1,18 @@
 # Paper bot report
 
-Simulated money on Yahoo prices; no broker, no real orders. Updated 2026-11-29 14:00 ET.
+Simulated money on Yahoo prices; no broker, no real orders. Updated 2026-11-29 14:02 ET.
 
 | | |
 | --- | --- |
 | Start | 110.00 USD |
 | Equity | 118.09 USD (+7.4%) |
-| Cash | 2.36 USD |
-| Closed trades | 5 (5 won) |
+| Cash | 118.09 USD |
+| Closed trades | 6 (6 won) |
 
 ## Open
 
 | symbol | market | qty | entry | stop | target | opened | why |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| XLE | ema_trend | 1.87325 | 61.6700 | 60.9670 | 64.4589 | 2026-11-27 14:01 ET | ema_trend {"fast": 10, "rr": 3, "side": 1, "slow": 50} (APPROVED, 135be6f140edcdf6) on the 1h close 61.8400 |
 
 ## Closed
 
@@ -24,3 +23,4 @@ Simulated money on Yahoo prices; no broker, no real orders. Updated 2026-11-29 1
 | CL=F | 87.1100 | 86.4487 | rsi_reversion {"low": 10, "rsi_n": 5, "stop_atr": 1.5} (PROBATION, 4e672ec6161b23e5) on the 1h close 87.0000 | +0.52 | 2026-11-17 09:55 ET |
 | ETH-USD | 1786.2300 | 1617.7799 | 1h close 1782.77 under 12h low 1810.80, EMA20 < EMA50, daily downtrend | +3.41 | 2026-11-14 16:39 ET |
 | EURUSD=X | 1.0985 | 1.0969 | rsi_reversion {"low": 30, "rsi_n": 14, "stop_atr": 3} (PROBATION, 4e672ec6161b23e5) on the 1h close 1.0982 | +0.18 | 2026-11-25 12:01 ET |
+| XLE | 61.6700 | 61.7800 | ema_trend {"fast": 10, "rr": 3, "side": 1, "slow": 50} (APPROVED, 135be6f140edcdf6) on the 1h close 61.8400 | +0.21 | 2026-11-27 14:01 ET |
