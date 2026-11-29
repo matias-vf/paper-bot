@@ -5,10 +5,10 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 ## CL=F
 
 - 11-29 23:36 UTC, IntelliNews: [OPEC+ defers 2027 quota decision to June](https://finance.yahoo.com/energy/articles/opec-defers-2027-quota-decision-233625006.html)
+- 11-29 23:00 UTC, Oilprice.com: [Airlines Sell Their Own Jets to Survive the Fuel Shock](https://finance.yahoo.com/energy/articles/airlines-sell-own-jets-survive-230000549.html)
 - 11-29 21:50 UTC, TIKR: [How Many Shares of Devon Energy, EOG Resources or ConocoPhillips Pay $1,000 a Month in Dividends?](https://finance.yahoo.com/markets/stocks/articles/many-shares-devon-energy-eog-215019551.html)
 - 11-29 20:53 UTC, Barrons.com: [OPEC Meets But Delays Setting 2027 Production Goals. What It Means for Oil Prices.](https://finance.yahoo.com/m/42984f87-7db7-3ce9-827b-82c3998c1bad/opec-meets-but-delays-setting.html)
 - 11-29 19:06 UTC, Simply Wall St.: [3 Airline Stocks To Watch As Lower Oil Prices Ease Fuel Costs](https://finance.yahoo.com/markets/stocks/articles/3-airline-stocks-watch-lower-190648762.html)
-- 11-29 16:36 UTC, Investing.com: [OPEC+ delays 2027 output and capacity decisions until mid-year amid Iran war](https://finance.yahoo.com/energy/articles/opec-delays-2027-output-capacity-163646463.html)
 
 ## XLE
 
