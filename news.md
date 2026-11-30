@@ -13,10 +13,10 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 ## CL=F
 
 - 11-30 15:32 UTC, MT Newswires: [S&P/TSX Composite Index Lower Mid-Morning, With Telecommunications Shares The Weakest Performer](https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-lower-153235287.html)
+- 11-30 15:31 UTC, 24/7 Wall St.: [The Dividend Stocks Berkshire Hathaway Owns, Ranked by Yield](https://finance.yahoo.com/markets/stocks/articles/dividend-stocks-berkshire-hathaway-owns-153150048.html)
 - 11-30 15:26 UTC, Investing.com: [Chevron starts Nabba-1X well in offshore Namibia drilling boom, Bloomberg says](https://finance.yahoo.com/energy/articles/chevron-starts-nabba-1x-well-152618336.html)
 - 11-30 15:21 UTC, Investor's Business Daily: [Stock Market Today: Dow Up, Nvidia Dips Ahead Of Jensen Huang Testimony; Chip Stocks Pop (Live Coverage)](https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow-up%2C.html)
 - 11-30 15:07 UTC, PR Newswire: [Army Veteran-Founded WetFuel Partners with Franchise FastLane to Take Mobile Fuel Delivery Brand National](https://finance.yahoo.com/small-business/articles/army-veteran-founded-wetfuel-partners-150700407.html)
-- 11-30 15:06 UTC, Insider Monkey: [PPG Industries (PPG) Offsets Oil-Driven Cost Concerns With Pricing Power and Margin Discipline](https://finance.yahoo.com/markets/stocks/articles/ppg-industries-ppg-offsets-oil-150640895.html)
 
 ## BTC-USD
 
