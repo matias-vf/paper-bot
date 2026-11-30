@@ -4,11 +4,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 11-30 13:55 UTC, Investor's Business Daily: [Stock Market Today: Tech Futures Rally But Nvidia Slides Ahead Of Jensen Huang Testimony (Live Coverage)](https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-tech.html)
 - 11-30 13:52 UTC, MT Newswires: [Update: US Equity Futures Rise Pre-Bell as Tech Stocks Continue Momentum From Last Week's Rally](https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-135248250.html)
-- 11-30 13:43 UTC, Investor's Business Daily: [Stock Market Today: Tech Futures Rally But Nvidia Slides Ahead Of Jensen Huang Testimony (Live Coverage)](https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-tech.html)
+- 11-30 12:44 UTC, Zacks: [DVN vs. OXY: Which Oil Stock Offers Stronger Growth Prospects Now?](https://finance.yahoo.com/energy/articles/dvn-vs-oxy-oil-stock-124400563.html)
 - 11-30 12:41 UTC, Insider Monkey: [What Energy Transfer’s Permian Deal Means for the Payout Jim Cramer Liked](https://finance.yahoo.com/energy/articles/energy-transfer-permian-deal-means-124152371.html)
 - 11-30 12:39 UTC, Insider Monkey: [What Kinder Morgan’s $14.4 Billion Backlog Adds to Jim Cramer’s September Buy Case](https://finance.yahoo.com/energy/articles/kinder-morgan-14-4-billion-123923260.html)
-- 11-30 12:39 UTC, Insider Monkey: [What Enbridge’s Rising Cash Flow Means for Jim Cramer’s September Income Pick](https://finance.yahoo.com/energy/articles/enbridge-rising-cash-flow-means-123904663.html)
 
 ## XLE
 
