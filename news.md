@@ -5,10 +5,10 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 ## CL=F
 
 - 11-30 15:07 UTC, PR Newswire: [Army Veteran-Founded WetFuel Partners with Franchise FastLane to Take Mobile Fuel Delivery Brand National](https://finance.yahoo.com/small-business/articles/army-veteran-founded-wetfuel-partners-150700407.html)
+- 11-30 15:06 UTC, Insider Monkey: [PPG Industries (PPG) Offsets Oil-Driven Cost Concerns With Pricing Power and Margin Discipline](https://finance.yahoo.com/markets/stocks/articles/ppg-industries-ppg-offsets-oil-150640895.html)
+- 11-30 15:02 UTC, Insider Monkey: [Permian Efficiency and Buybacks Lifed APA Corporation (APA) in Q3](https://finance.yahoo.com/energy/articles/permian-efficiency-buybacks-lifed-apa-150228946.html)
 - 11-30 15:00 UTC, Associated Press: [BC-Crude Oil Futures](https://finance.yahoo.com/markets/commodities/articles/bc-crude-oil-futures-150015429.html)
 - 11-30 14:58 UTC, MT Newswires: [Commodities Update: Oil Prices up as OPEC+ Meeting Ends With Members Agreeing to Continue Talks](https://finance.yahoo.com/markets/commodities/articles/commodities-oil-prices-opec-meeting-145812637.html)
-- 11-30 14:44 UTC, Investor's Business Daily: [Stock Market Today: Dow, Nasdaq Rise; Nvidia Slides Ahead Of Jensen Huang Testimony (Live Coverage)](https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow%2C.html)
-- 11-30 14:25 UTC, MT Newswires: [Sector Update: Energy Stocks Edge Higher Pre-Bell Monday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-higher-142506442.html)
 
 ## XLE
 
