@@ -4,11 +4,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 11-30 05:11 UTC, Simply Wall St.: [3 Refining Stocks Retail Investors Are Watching As Lower Oil Reshapes Margins](https://finance.yahoo.com/markets/stocks/articles/3-refining-stocks-retail-investors-051119777.html)
 - 11-30 04:53 UTC, Stocktwits: [Oil Prices Climb Overnight: OPEC Delays 2027 Output Goals Amid Iran War Uncertainty](https://finance.yahoo.com/energy/articles/oil-prices-climb-overnight-opec-045340555.html)
 - 11-30 04:49 UTC, Investing.com: [Asia FX muted, dollar drifts higher as Dec rate hike bets persist](https://finance.yahoo.com/markets/currencies/articles/asia-fx-muted-dollar-drifts-044901738.html)
 - 11-30 04:11 UTC, Associated Press: [Asian markets advance following last week's rally on Wall Street](https://finance.yahoo.com/markets/world-indices/articles/asian-markets-advance-following-last-041102178.html)
 - 11-30 03:48 UTC, Investing.com: [India’s anti-AI hedge explained: these stocks will benefit from a slowing AI trade](https://finance.yahoo.com/markets/stocks/articles/india-anti-ai-hedge-explained-034832102.html)
-- 11-30 01:47 UTC, Investing.com: [Oil heads for first monthly drop since June as Gulf exports recover, surplus looms](https://finance.yahoo.com/energy/articles/oil-heads-first-monthly-drop-014747706.html)
 
 ## XLE
 
