@@ -4,11 +4,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 11-30 15:00 UTC, Associated Press: [BC-Crude Oil Futures](https://finance.yahoo.com/markets/commodities/articles/bc-crude-oil-futures-150015429.html)
+- 11-30 14:58 UTC, MT Newswires: [Commodities Update: Oil Prices up as OPEC+ Meeting Ends With Members Agreeing to Continue Talks](https://finance.yahoo.com/markets/commodities/articles/commodities-oil-prices-opec-meeting-145812637.html)
 - 11-30 14:44 UTC, Investor's Business Daily: [Stock Market Today: Dow, Nasdaq Rise; Nvidia Slides Ahead Of Jensen Huang Testimony (Live Coverage)](https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow%2C.html)
 - 11-30 14:25 UTC, MT Newswires: [Sector Update: Energy Stocks Edge Higher Pre-Bell Monday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-higher-142506442.html)
 - 11-30 14:09 UTC, Reuters: [Oil gains but heads for first monthly loss since June on Middle East exports](https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html)
-- 11-30 14:07 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-140706187.html)
-- 11-30 13:52 UTC, MT Newswires: [Update: US Equity Futures Rise Pre-Bell as Tech Stocks Continue Momentum From Last Week's Rally](https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-135248250.html)
 
 ## XLE
 
