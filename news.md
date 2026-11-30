@@ -5,10 +5,10 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 ## CL=F
 
 - 11-30 10:25 UTC, Stocktwits: [Nasdaq Futures Rise As Tech Stocks Extend Gains — NVDA, SKHY, MRVL, SNDK In Focus](https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-rise-tech-stocks-102541646.html)
+- 11-30 10:21 UTC, InvestorsHub: [US Stock Futures Rise as AI Sentiment Improves, Nvidia CEO Prepares for Congressional Hearings and SpaceX-Tesla Merger Talks Advance: Dow Jones, S&P, Nasdaq, Wall Street](https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-102127976.html)
 - 11-30 10:00 UTC, GlobeNewswire: [Yangarra Announces 2027 Capital Budget & Guidance, a Revised 2026 Capital Budget and a Banking Update](https://finance.yahoo.com/energy/articles/yangarra-announces-2027-capital-budget-100000797.html)
 - 11-30 09:38 UTC, Investing.com: [Futures rise amid renewed AI optimism; Huang saga in focus - what’s moving markets](https://finance.yahoo.com/markets/stocks/articles/futures-rise-amid-renewed-ai-093841231.html)
 - 11-30 08:41 UTC, The Wall Street Journal: [Oil Prices Rise as Traders Assess OPEC+ Decision, Supply Outlook](https://finance.yahoo.com/m/7e5a147d-cb4d-3fb5-bf26-fd6cfd3fe9d7/oil-prices-rise-as-traders.html)
-- 11-30 06:35 UTC, Oilprice.com: [OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota](https://finance.yahoo.com/energy/articles/opec-deadlocked-iraq-demands-higher-063500817.html)
 
 ## XLE
 
