@@ -4,11 +4,6 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 11-30 13:21 UTC, Investor's Business Daily: [Stock Market Today: Tech Futures Rally But Nvidia Slides Ahead Of Jensen Huang Testimony (Live Coverage)](https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-tech.html)
-- 11-30 12:41 UTC, Insider Monkey: [What Energy Transfer’s Permian Deal Means for the Payout Jim Cramer Liked](https://finance.yahoo.com/energy/articles/energy-transfer-permian-deal-means-124152371.html)
-- 11-30 12:39 UTC, Insider Monkey: [What Kinder Morgan’s $14.4 Billion Backlog Adds to Jim Cramer’s September Buy Case](https://finance.yahoo.com/energy/articles/kinder-morgan-14-4-billion-123923260.html)
-- 11-30 12:39 UTC, Insider Monkey: [What Enbridge’s Rising Cash Flow Means for Jim Cramer’s September Income Pick](https://finance.yahoo.com/energy/articles/enbridge-rising-cash-flow-means-123904663.html)
-- 11-30 12:39 UTC, Insider Monkey: [Why Jim Cramer Still Liked Enterprise Products Partners After Its Pullback](https://finance.yahoo.com/energy/articles/why-jim-cramer-still-liked-123903858.html)
 
 ## XLE
 
