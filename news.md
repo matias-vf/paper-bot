@@ -4,11 +4,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 11-30 01:21 UTC, The Wall Street Journal: [Oil Prices Mixed; May Be Buoyed by Supply Concerns](https://finance.yahoo.com/m/eb79fb5e-734f-37de-b824-c841584d71ee/oil-prices-mixed%3B-may-be.html)
 - 11-30 01:00 UTC, GlobeNewswire: [Transformer Market Size to Reach USD 107.6 Billion by 2032, Driven by Renewable Energy Connections and Rising Data Center Demand, Says Mordor Intelligence](https://finance.yahoo.com/energy/articles/transformer-market-size-reach-usd-010000034.html)
+- 11-30 00:24 UTC, The Wall Street Journal: [Nikkei Rises 1.5%, Led by Chip Stocks](https://finance.yahoo.com/m/20d34d54-2e24-3769-8474-166f3eb20ae1/nikkei-rises-1.5%25%2C-led-by.html)
 - 11-29 23:36 UTC, IntelliNews: [OPEC+ defers 2027 quota decision to June](https://finance.yahoo.com/energy/articles/opec-defers-2027-quota-decision-233625006.html)
 - 11-29 23:00 UTC, Oilprice.com: [Airlines Sell Their Own Jets to Survive the Fuel Shock](https://finance.yahoo.com/energy/articles/airlines-sell-own-jets-survive-230000549.html)
-- 11-29 21:50 UTC, TIKR: [How Many Shares of Devon Energy, EOG Resources or ConocoPhillips Pay $1,000 a Month in Dividends?](https://finance.yahoo.com/markets/stocks/articles/many-shares-devon-energy-eog-215019551.html)
-- 11-29 20:53 UTC, Barrons.com: [OPEC Meets But Delays Setting 2027 Production Goals. What It Means for Oil Prices.](https://finance.yahoo.com/m/42984f87-7db7-3ce9-827b-82c3998c1bad/opec-meets-but-delays-setting.html)
 
 ## XLE
 
