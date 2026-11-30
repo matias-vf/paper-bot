@@ -4,19 +4,19 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## XLE
 
+- 11-30 18:44 UTC, MT Newswires: [Sector Update: Energy Stocks Rise Monday Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-monday-184457932.html)
 - 11-30 18:27 UTC, MT Newswires: [Exchange-Traded Funds, US Equities Rise After Midday](https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-182717670.html)
 - 11-30 18:02 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-180231790.html)
 - 11-30 14:25 UTC, MT Newswires: [Sector Update: Energy Stocks Edge Higher Pre-Bell Monday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-higher-142506442.html)
 - 11-30 14:11 UTC, Simply Wall St.: [What Winter Gas Demand Means For Funds With Oil And Gas Exposure](https://finance.yahoo.com/energy/articles/winter-gas-demand-means-funds-141137467.html)
-- 11-30 14:07 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-140706187.html)
 
 ## CL=F
 
-- 11-30 18:44 UTC, MT Newswires: [Sector Update: Energy Stocks Rise Monday Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-monday-184457932.html)
 - 11-30 18:41 UTC, Reuters: [Oil gains but heads for first monthly loss since June on Middle East exports](https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html)
 - 11-30 18:27 UTC, MT Newswires: [Exchange-Traded Funds, US Equities Rise After Midday](https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-182717670.html)
 - 11-30 18:22 UTC, MT Newswires: [US Dollar Nudges Higher Against The Loonie as Treasury Yields Rise](https://finance.yahoo.com/markets/currencies/articles/us-dollar-nudges-higher-against-182238952.html)
 - 11-30 18:15 UTC, MT Newswires: [Iran War to Dictate Oil Market Dynamics in Near Term, RBC Says](https://finance.yahoo.com/energy/articles/iran-war-dictate-oil-market-181548557.html)
+- 11-30 18:12 UTC, Insider Monkey: [What Makes Credo Technology Group Holding Ltd (CRDO) an AI Beneficiary](https://finance.yahoo.com/technology/ai/articles/makes-credo-technology-group-holding-181226085.html)
 
 ## BTC-USD
 
