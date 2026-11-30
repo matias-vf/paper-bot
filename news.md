@@ -4,11 +4,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 11-30 11:19 UTC, MT Newswires: [Chip Still Hip on Wall Street Pre-Bell; Asia, Europe Up](https://finance.yahoo.com/markets/stocks/articles/chip-still-hip-wall-street-111906913.html)
 - 11-30 10:45 UTC, MT Newswires: [Tech Optimism Guides Asian Stock Markets Higher](https://finance.yahoo.com/markets/world-indices/articles/tech-optimism-guides-asian-stock-104551904.html)
 - 11-30 10:25 UTC, Stocktwits: [Nasdaq Futures Rise As Tech Stocks Extend Gains — NVDA, SKHY, MRVL, SNDK In Focus](https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-rise-tech-stocks-102541646.html)
 - 11-30 10:21 UTC, InvestorsHub: [US Stock Futures Rise as AI Sentiment Improves, Nvidia CEO Prepares for Congressional Hearings and SpaceX-Tesla Merger Talks Advance: Dow Jones, S&P, Nasdaq, Wall Street](https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-102127976.html)
-- 11-30 10:00 UTC, GlobeNewswire: [Yangarra Announces 2027 Capital Budget & Guidance, a Revised 2026 Capital Budget and a Banking Update](https://finance.yahoo.com/energy/articles/yangarra-announces-2027-capital-budget-100000797.html)
-- 11-30 09:38 UTC, Investing.com: [Futures rise amid renewed AI optimism; Huang saga in focus - what’s moving markets](https://finance.yahoo.com/markets/stocks/articles/futures-rise-amid-renewed-ai-093841231.html)
+- 11-30 10:16 UTC, Zacks: [The Zacks Analyst Blog Highlights BP, Exxon Mobil and ConocoPhillips](https://finance.yahoo.com/energy/articles/zacks-analyst-blog-highlights-bp-101600150.html)
 
 ## XLE
 
