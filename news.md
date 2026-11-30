@@ -15,8 +15,8 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 - 11-30 20:10 UTC, Insider Monkey: [CONMED (CNMD) Draws Takeover Interest as Investors React to Quarterly Results](https://finance.yahoo.com/markets/stocks/articles/conmed-cnmd-draws-takeover-interest-201032807.html)
 - 11-30 20:09 UTC, Insider Monkey: [Northern Oil & Gas (NOG) Gains From Rising Oil Prices and Stronger Well Activity](https://finance.yahoo.com/energy/articles/northern-oil-gas-nog-gains-200913034.html)
 - 11-30 20:07 UTC, Insider Monkey: [ExlService (EXLS) Beats Sales and EPS Estimates and Raises Full-Year Guidance](https://finance.yahoo.com/markets/stocks/articles/exlservice-exls-beats-sales-eps-200736158.html)
+- 11-30 20:03 UTC, Insider Monkey: [Qualys (QLYS) Beats Expectations Across Sales, Earnings, and Billings](https://finance.yahoo.com/markets/stocks/articles/qualys-qlys-beats-expectations-across-200317640.html)
 - 11-30 20:00 UTC, Associated Press: [BC-OILS](https://finance.yahoo.com/markets/commodities/articles/bc-oils-200019015.html)
-- 11-30 18:44 UTC, MT Newswires: [Sector Update: Energy Stocks Rise Monday Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-monday-184457932.html)
 
 ## BTC-USD
 
