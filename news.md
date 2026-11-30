@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 11-30 16:36 UTC, Investing.com: [Sidi Kerir delays tighten prompt oil supply but broader impact hinges on pattern](https://finance.yahoo.com/energy/articles/sidi-kerir-delays-tighten-prompt-163611586.html)
 - 11-30 16:29 UTC, Reuters: [Oil gains but heads for first monthly loss since June on Middle East exports](https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html)
 - 11-30 16:24 UTC, Insider Monkey: [Salesforce (CRM) Rose as It Turns AI Momentum into New Bookings](https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-rose-turns-ai-162432642.html)
 - 11-30 16:17 UTC, 24/7 Wall St.: [4 Rock-Solid Energy Dividend Stocks Built to Fund Your Retirement](https://finance.yahoo.com/energy/articles/4-rock-solid-energy-dividend-161744101.html)
 - 11-30 16:05 UTC, CNW Group: [Seven OPEC+ Producers End Meeting Without Disclosing 2027 Targets](https://finance.yahoo.com/energy/articles/seven-opec-producers-end-meeting-160500251.html)
+- 11-30 15:32 UTC, MT Newswires: [S&P/TSX Composite Index Lower Mid-Morning, With Telecommunications Shares The Weakest Performer](https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-lower-153235287.html)
 
 ## BTC-USD
 
