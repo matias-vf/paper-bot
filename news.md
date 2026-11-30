@@ -5,10 +5,10 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 ## CL=F
 
 - 11-30 11:43 UTC, MT Newswires: [Stocks Lift On European Bourses Midday After Spanish Elections](https://finance.yahoo.com/markets/world-indices/articles/stocks-lift-european-bourses-midday-114339624.html)
+- 11-30 11:37 UTC, The Wall Street Journal: [Targa Resources to Acquire Kinetik Holdings for $13.3 Billion](https://finance.yahoo.com/m/53240f07-cd09-3663-8cb3-34f3c45aae2a/targa-resources-to-acquire.html)
 - 11-30 11:27 UTC, CCN: [Bitcoin to $10K and Oil to $40? OPEC+ Supply Warning Tests Mike McGlone’s Crash Call](https://finance.yahoo.com/markets/crypto/articles/bitcoin-10k-oil-40-opec-112759613.html)
 - 11-30 11:20 UTC, MT Newswires: [Commerzbank Says Treasuries Remain Under Pressure as US Equity Futures Gain and Oil Prices Rise](https://finance.yahoo.com/economy/policy/articles/commerzbank-says-treasuries-remain-under-112038639.html)
 - 11-30 11:19 UTC, MT Newswires: [Chip Still Hip on Wall Street Pre-Bell; Asia, Europe Up](https://finance.yahoo.com/markets/stocks/articles/chip-still-hip-wall-street-111906913.html)
-- 11-30 11:07 UTC, Simply Wall St.: [Petrobras Stock And Oil Supply Signals That Could Shift Integrated Energy Shares](https://finance.yahoo.com/energy/articles/petrobras-stock-oil-supply-signals-110728531.html)
 
 ## XLE
 
