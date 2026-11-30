@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 11-30 18:15 UTC, MT Newswires: [Iran War to Dictate Oil Market Dynamics in Near Term, RBC Says](https://finance.yahoo.com/energy/articles/iran-war-dictate-oil-market-181548557.html)
+- 11-30 18:12 UTC, Insider Monkey: [What Makes Credo Technology Group Holding Ltd (CRDO) an AI Beneficiary](https://finance.yahoo.com/technology/ai/articles/makes-credo-technology-group-holding-181226085.html)
 - 11-30 18:02 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-180231790.html)
 - 11-30 18:02 UTC, Insider Monkey: [TimesSquare Capital Exited Regal Rexnord Corporation (RRX) for Better Opportunities](https://finance.yahoo.com/markets/stocks/articles/timessquare-capital-exited-regal-rexnord-180208235.html)
 - 11-30 17:54 UTC, Insider Monkey: [Lumentum (LITE): Indiscriminate Pullback Creates Attractive Entry in AI Photonics Leader](https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-indiscriminate-pullback-creates-175445295.html)
-- 11-30 16:54 UTC, Yahoo Finance: [The Strategic Petroleum Reserve is nearly at its lowest level since records began](https://finance.yahoo.com/markets/article/the-strategic-petroleum-reserve-is-nearly-at-its-lowest-level-since-records-began-165409645.html)
-- 11-30 16:36 UTC, Investing.com: [Sidi Kerir delays tighten prompt oil supply but broader impact hinges on pattern](https://finance.yahoo.com/energy/articles/sidi-kerir-delays-tighten-prompt-163611586.html)
 
 ## BTC-USD
 
