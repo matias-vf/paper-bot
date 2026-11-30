@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 11-30 20:21 UTC, Reuters: [Oil falls and marks first monthly loss since June on Middle East exports](https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html)
 - 11-30 20:14 UTC, Insider Monkey: [Advanced Energy Industries (AEIS) Raises Guidance but Faces AI Sentiment Headwinds](https://finance.yahoo.com/markets/stocks/articles/advanced-energy-industries-aeis-raises-201428700.html)
 - 11-30 20:13 UTC, Insider Monkey: [Enpro (NPO) Reports Strong Results as Semiconductor Sales Rebound](https://finance.yahoo.com/markets/stocks/articles/enpro-npo-reports-strong-results-201302497.html)
 - 11-30 20:11 UTC, Insider Monkey: [ESCO Technologies (ESE) Raises Guidance Despite Uneven Orders and Defense Stock Weakness](https://finance.yahoo.com/markets/stocks/articles/esco-technologies-ese-raises-guidance-201141354.html)
 - 11-30 20:10 UTC, Insider Monkey: [CONMED (CNMD) Draws Takeover Interest as Investors React to Quarterly Results](https://finance.yahoo.com/markets/stocks/articles/conmed-cnmd-draws-takeover-interest-201032807.html)
-- 11-30 20:09 UTC, Insider Monkey: [Northern Oil & Gas (NOG) Gains From Rising Oil Prices and Stronger Well Activity](https://finance.yahoo.com/energy/articles/northern-oil-gas-nog-gains-200913034.html)
 
 ## BTC-USD
 
