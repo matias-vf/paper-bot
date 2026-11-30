@@ -4,11 +4,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 11-30 09:38 UTC, Investing.com: [Futures rise amid renewed AI optimism; Huang saga in focus - what’s moving markets](https://finance.yahoo.com/markets/stocks/articles/futures-rise-amid-renewed-ai-093841231.html)
 - 11-30 07:21 UTC, The Wall Street Journal: [U.S. Treasury Yields Rise as Risk Sentiment Improves, Oil Gains](https://finance.yahoo.com/m/9a40a28b-2897-3cd7-b0ff-eab236c93c6f/u.s.-treasury-yields-rise-as.html)
 - 11-30 06:35 UTC, Oilprice.com: [OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota](https://finance.yahoo.com/energy/articles/opec-deadlocked-iraq-demands-higher-063500817.html)
 - 11-30 06:30 UTC, Oilprice.com: [Oil Prices Head for Monthly Loss Despite Escalating Middle East Tensions](https://finance.yahoo.com/energy/articles/oil-prices-head-monthly-loss-063000136.html)
 - 11-30 05:11 UTC, Simply Wall St.: [3 Refining Stocks Retail Investors Are Watching As Lower Oil Reshapes Margins](https://finance.yahoo.com/markets/stocks/articles/3-refining-stocks-retail-investors-051119777.html)
-- 11-30 04:53 UTC, Stocktwits: [Oil Prices Climb Overnight: OPEC Delays 2027 Output Goals Amid Iran War Uncertainty](https://finance.yahoo.com/energy/articles/oil-prices-climb-overnight-opec-045340555.html)
 
 ## XLE
 
