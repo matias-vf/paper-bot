@@ -1,6 +1,22 @@
 {
-  "cash": 118.08693538600389,
-  "positions": [],
+  "cash": 2.361738707720079,
+  "positions": [
+    {
+      "sym": "XLE",
+      "market": "ema_trend",
+      "version": "135be6f140edcdf6",
+      "verdict": "APPROVED",
+      "side": 1,
+      "qty": 1.85859147,
+      "entry": 62.26499938964844,
+      "stop": 61.304675,
+      "target": 65.165977,
+      "entry_bar_t": 1796052600,
+      "expires": 1796225496,
+      "opened": "2026-11-30 10:31 ET",
+      "why": "ema_trend {\"fast\": 10, \"rr\": 3, \"side\": 1, \"slow\": 50} (APPROVED, 135be6f140edcdf6) on the 1h close 62.2700"
+    }
+  ],
   "closed": [
     {
       "sym": "MSFT",
@@ -109,8 +125,8 @@
     "ETH-USD": 1794686400,
     "CL=F": 1794920400,
     "EURUSD=X": 1795622400,
-    "XLE": 1795802400
+    "XLE": 1796049000
   },
   "equity": 118.0869,
-  "updated": "2026-11-30 10:29 ET"
+  "updated": "2026-11-30 10:31 ET"
 }

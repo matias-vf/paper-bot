@@ -1,18 +1,19 @@
 # Paper bot report
 
-Simulated money on Yahoo prices; no broker, no real orders. Updated 2026-11-30 10:29 ET.
+Simulated money on Yahoo prices; no broker, no real orders. Updated 2026-11-30 10:31 ET.
 
 | | |
 | --- | --- |
 | Start | 110.00 USD |
 | Equity | 118.09 USD (+7.4%) |
-| Cash | 118.09 USD |
+| Cash | 2.36 USD |
 | Closed trades | 6 (6 won) |
 
 ## Open
 
 | symbol | market | qty | entry | stop | target | opened | why |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| XLE | ema_trend | 1.85859 | 62.2650 | 61.3047 | 65.1660 | 2026-11-30 10:31 ET | ema_trend {"fast": 10, "rr": 3, "side": 1, "slow": 50} (APPROVED, 135be6f140edcdf6) on the 1h close 62.2700 |
 
 ## Closed
 
