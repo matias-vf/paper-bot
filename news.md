@@ -16,7 +16,7 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 - 11-30 15:32 UTC, MT Newswires: [S&P/TSX Composite Index Lower Mid-Morning, With Telecommunications Shares The Weakest Performer](https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-lower-153235287.html)
 - 11-30 15:31 UTC, 24/7 Wall St.: [The Dividend Stocks Berkshire Hathaway Owns, Ranked by Yield](https://finance.yahoo.com/markets/stocks/articles/dividend-stocks-berkshire-hathaway-owns-153150048.html)
 - 11-30 15:26 UTC, Investing.com: [Chevron starts Nabba-1X well in offshore Namibia drilling boom, Bloomberg says](https://finance.yahoo.com/energy/articles/chevron-starts-nabba-1x-well-152618336.html)
-- 11-30 15:14 UTC, Zacks: [4 Oil Stocks to Watch as Iraq Pushes for Higher OPEC Production Quota](https://finance.yahoo.com/energy/articles/4-oil-stocks-watch-iraq-151400389.html)
+- 11-30 15:07 UTC, PR Newswire: [Army Veteran-Founded WetFuel Partners with Franchise FastLane to Take Mobile Fuel Delivery Brand National](https://finance.yahoo.com/small-business/articles/army-veteran-founded-wetfuel-partners-150700407.html)
 
 ## BTC-USD
 
