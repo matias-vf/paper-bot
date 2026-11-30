@@ -21,7 +21,6 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 ## BTC-USD
 
 - 11-30 14:13 UTC, 24/7 Wall St.: [Bitcoin Just Fell Below $60,000. BlackRock’s Bitcoin Income Fund Paid $3.62 a Share Since July, and Its Holders Ended Up Exactly Where IBIT’s Did](https://finance.yahoo.com/markets/crypto/articles/bitcoin-just-fell-below-60-141311193.html)
-- 11-30 14:08 UTC, MT Newswires: [Exchange-Traded Funds, Equity Futures Higher Pre-Bell Monday as Tech Stocks Extend Recovery](https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140850790.html)
 - 11-27 17:02 UTC, 24/7 Wall St.: [Billionaire Paul Tudor Jones’ Firm Nearly Doubled Its Bitcoin ETF Shares to 1.36 Million](https://finance.yahoo.com/markets/crypto/articles/billionaire-paul-tudor-jones-firm-170238951.html)
 
 ## EURUSD=X
