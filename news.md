@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 11-30 20:48 UTC, The Wall Street Journal: [Treasury Yield Curve Narrows in November](https://finance.yahoo.com/m/e3d0cfdf-147c-37c9-91da-a450654a5cb9/treasury-yield-curve-narrows.html)
 - 11-30 20:36 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-203639231.html)
 - 11-30 20:21 UTC, Reuters: [Oil falls and marks first monthly loss since June on Middle East exports](https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html)
 - 11-30 20:14 UTC, Insider Monkey: [Advanced Energy Industries (AEIS) Raises Guidance but Faces AI Sentiment Headwinds](https://finance.yahoo.com/markets/stocks/articles/advanced-energy-industries-aeis-raises-201428700.html)
 - 11-30 20:13 UTC, Insider Monkey: [Enpro (NPO) Reports Strong Results as Semiconductor Sales Rebound](https://finance.yahoo.com/markets/stocks/articles/enpro-npo-reports-strong-results-201302497.html)
-- 11-30 20:11 UTC, Insider Monkey: [ESCO Technologies (ESE) Raises Guidance Despite Uneven Orders and Defense Stock Weakness](https://finance.yahoo.com/markets/stocks/articles/esco-technologies-ese-raises-guidance-201141354.html)
 
 ## BTC-USD
 
