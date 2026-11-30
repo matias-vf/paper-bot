@@ -4,19 +4,19 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## XLE
 
+- 11-30 20:36 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-203639231.html)
 - 11-30 18:44 UTC, MT Newswires: [Sector Update: Energy Stocks Rise Monday Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-monday-184457932.html)
 - 11-30 18:27 UTC, MT Newswires: [Exchange-Traded Funds, US Equities Rise After Midday](https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-182717670.html)
 - 11-30 18:02 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-180231790.html)
 - 11-30 14:25 UTC, MT Newswires: [Sector Update: Energy Stocks Edge Higher Pre-Bell Monday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-higher-142506442.html)
-- 11-30 14:11 UTC, Simply Wall St.: [What Winter Gas Demand Means For Funds With Oil And Gas Exposure](https://finance.yahoo.com/energy/articles/winter-gas-demand-means-funds-141137467.html)
 
 ## CL=F
 
+- 11-30 20:36 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-203639231.html)
 - 11-30 20:21 UTC, Reuters: [Oil falls and marks first monthly loss since June on Middle East exports](https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html)
 - 11-30 20:14 UTC, Insider Monkey: [Advanced Energy Industries (AEIS) Raises Guidance but Faces AI Sentiment Headwinds](https://finance.yahoo.com/markets/stocks/articles/advanced-energy-industries-aeis-raises-201428700.html)
 - 11-30 20:13 UTC, Insider Monkey: [Enpro (NPO) Reports Strong Results as Semiconductor Sales Rebound](https://finance.yahoo.com/markets/stocks/articles/enpro-npo-reports-strong-results-201302497.html)
 - 11-30 20:11 UTC, Insider Monkey: [ESCO Technologies (ESE) Raises Guidance Despite Uneven Orders and Defense Stock Weakness](https://finance.yahoo.com/markets/stocks/articles/esco-technologies-ese-raises-guidance-201141354.html)
-- 11-30 20:10 UTC, Insider Monkey: [CONMED (CNMD) Draws Takeover Interest as Investors React to Quarterly Results](https://finance.yahoo.com/markets/stocks/articles/conmed-cnmd-draws-takeover-interest-201032807.html)
 
 ## BTC-USD
 
