@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 11-30 16:17 UTC, 24/7 Wall St.: [4 Rock-Solid Energy Dividend Stocks Built to Fund Your Retirement](https://finance.yahoo.com/energy/articles/4-rock-solid-energy-dividend-161744101.html)
 - 11-30 16:05 UTC, CNW Group: [Seven OPEC+ Producers End Meeting Without Disclosing 2027 Targets](https://finance.yahoo.com/energy/articles/seven-opec-producers-end-meeting-160500251.html)
 - 11-30 15:32 UTC, MT Newswires: [S&P/TSX Composite Index Lower Mid-Morning, With Telecommunications Shares The Weakest Performer](https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-lower-153235287.html)
 - 11-30 15:31 UTC, 24/7 Wall St.: [The Dividend Stocks Berkshire Hathaway Owns, Ranked by Yield](https://finance.yahoo.com/markets/stocks/articles/dividend-stocks-berkshire-hathaway-owns-153150048.html)
 - 11-30 15:26 UTC, Investing.com: [Chevron starts Nabba-1X well in offshore Namibia drilling boom, Bloomberg says](https://finance.yahoo.com/energy/articles/chevron-starts-nabba-1x-well-152618336.html)
-- 11-30 15:14 UTC, Zacks: [4 Oil Stocks to Watch as Iraq Pushes for Higher OPEC Production Quota](https://finance.yahoo.com/energy/articles/4-oil-stocks-watch-iraq-151400389.html)
 
 ## BTC-USD
 
