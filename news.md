@@ -6,7 +6,7 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 - 11-30 10:00 UTC, GlobeNewswire: [Yangarra Announces 2027 Capital Budget & Guidance, a Revised 2026 Capital Budget and a Banking Update](https://finance.yahoo.com/energy/articles/yangarra-announces-2027-capital-budget-100000797.html)
 - 11-30 09:38 UTC, Investing.com: [Futures rise amid renewed AI optimism; Huang saga in focus - what’s moving markets](https://finance.yahoo.com/markets/stocks/articles/futures-rise-amid-renewed-ai-093841231.html)
-- 11-30 07:21 UTC, The Wall Street Journal: [U.S. Treasury Yields Rise as Risk Sentiment Improves, Oil Gains](https://finance.yahoo.com/m/9a40a28b-2897-3cd7-b0ff-eab236c93c6f/u.s.-treasury-yields-rise-as.html)
+- 11-30 08:41 UTC, The Wall Street Journal: [Oil Prices Rise as Traders Assess OPEC+ Decision, Supply Outlook](https://finance.yahoo.com/m/7e5a147d-cb4d-3fb5-bf26-fd6cfd3fe9d7/oil-prices-rise-as-traders.html)
 - 11-30 06:35 UTC, Oilprice.com: [OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota](https://finance.yahoo.com/energy/articles/opec-deadlocked-iraq-demands-higher-063500817.html)
 - 11-30 06:30 UTC, Oilprice.com: [Oil Prices Head for Monthly Loss Despite Escalating Middle East Tensions](https://finance.yahoo.com/energy/articles/oil-prices-head-monthly-loss-063000136.html)
 
