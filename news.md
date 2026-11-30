@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 11-30 20:10 UTC, Insider Monkey: [CONMED (CNMD) Draws Takeover Interest as Investors React to Quarterly Results](https://finance.yahoo.com/markets/stocks/articles/conmed-cnmd-draws-takeover-interest-201032807.html)
+- 11-30 20:09 UTC, Insider Monkey: [Northern Oil & Gas (NOG) Gains From Rising Oil Prices and Stronger Well Activity](https://finance.yahoo.com/energy/articles/northern-oil-gas-nog-gains-200913034.html)
+- 11-30 20:07 UTC, Insider Monkey: [ExlService (EXLS) Beats Sales and EPS Estimates and Raises Full-Year Guidance](https://finance.yahoo.com/markets/stocks/articles/exlservice-exls-beats-sales-eps-200736158.html)
 - 11-30 20:00 UTC, Associated Press: [BC-OILS](https://finance.yahoo.com/markets/commodities/articles/bc-oils-200019015.html)
 - 11-30 18:44 UTC, MT Newswires: [Sector Update: Energy Stocks Rise Monday Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-monday-184457932.html)
-- 11-30 18:41 UTC, Reuters: [Oil gains but heads for first monthly loss since June on Middle East exports](https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html)
-- 11-30 18:27 UTC, MT Newswires: [Exchange-Traded Funds, US Equities Rise After Midday](https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-182717670.html)
-- 11-30 18:22 UTC, MT Newswires: [US Dollar Nudges Higher Against The Loonie as Treasury Yields Rise](https://finance.yahoo.com/markets/currencies/articles/us-dollar-nudges-higher-against-182238952.html)
 
 ## BTC-USD
 
