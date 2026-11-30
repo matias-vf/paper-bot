@@ -5,10 +5,10 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 ## CL=F
 
 - 11-30 11:19 UTC, MT Newswires: [Chip Still Hip on Wall Street Pre-Bell; Asia, Europe Up](https://finance.yahoo.com/markets/stocks/articles/chip-still-hip-wall-street-111906913.html)
+- 11-30 11:07 UTC, Simply Wall St.: [Petrobras Stock And Oil Supply Signals That Could Shift Integrated Energy Shares](https://finance.yahoo.com/energy/articles/petrobras-stock-oil-supply-signals-110728531.html)
 - 11-30 10:45 UTC, MT Newswires: [Tech Optimism Guides Asian Stock Markets Higher](https://finance.yahoo.com/markets/world-indices/articles/tech-optimism-guides-asian-stock-104551904.html)
 - 11-30 10:25 UTC, Stocktwits: [Nasdaq Futures Rise As Tech Stocks Extend Gains — NVDA, SKHY, MRVL, SNDK In Focus](https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-rise-tech-stocks-102541646.html)
 - 11-30 10:21 UTC, InvestorsHub: [US Stock Futures Rise as AI Sentiment Improves, Nvidia CEO Prepares for Congressional Hearings and SpaceX-Tesla Merger Talks Advance: Dow Jones, S&P, Nasdaq, Wall Street](https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-102127976.html)
-- 11-30 10:16 UTC, Zacks: [The Zacks Analyst Blog Highlights BP, Exxon Mobil and ConocoPhillips](https://finance.yahoo.com/energy/articles/zacks-analyst-blog-highlights-bp-101600150.html)
 
 ## XLE
 
