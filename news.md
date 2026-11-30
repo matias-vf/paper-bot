@@ -4,11 +4,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## XLE
 
-- 11-30 18:44 UTC, MT Newswires: [Sector Update: Energy Stocks Rise Monday Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-monday-184457932.html)
 - 11-30 18:27 UTC, MT Newswires: [Exchange-Traded Funds, US Equities Rise After Midday](https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-182717670.html)
 - 11-30 18:02 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-180231790.html)
 - 11-30 14:25 UTC, MT Newswires: [Sector Update: Energy Stocks Edge Higher Pre-Bell Monday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-higher-142506442.html)
 - 11-30 14:11 UTC, Simply Wall St.: [What Winter Gas Demand Means For Funds With Oil And Gas Exposure](https://finance.yahoo.com/energy/articles/winter-gas-demand-means-funds-141137467.html)
+- 11-30 14:07 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-140706187.html)
 
 ## CL=F
 
