@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 11-30 16:05 UTC, CNW Group: [Seven OPEC+ Producers End Meeting Without Disclosing 2027 Targets](https://finance.yahoo.com/energy/articles/seven-opec-producers-end-meeting-160500251.html)
 - 11-30 15:32 UTC, MT Newswires: [S&P/TSX Composite Index Lower Mid-Morning, With Telecommunications Shares The Weakest Performer](https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-lower-153235287.html)
 - 11-30 15:31 UTC, 24/7 Wall St.: [The Dividend Stocks Berkshire Hathaway Owns, Ranked by Yield](https://finance.yahoo.com/markets/stocks/articles/dividend-stocks-berkshire-hathaway-owns-153150048.html)
 - 11-30 15:26 UTC, Investing.com: [Chevron starts Nabba-1X well in offshore Namibia drilling boom, Bloomberg says](https://finance.yahoo.com/energy/articles/chevron-starts-nabba-1x-well-152618336.html)
 - 11-30 15:07 UTC, PR Newswire: [Army Veteran-Founded WetFuel Partners with Franchise FastLane to Take Mobile Fuel Delivery Brand National](https://finance.yahoo.com/small-business/articles/army-veteran-founded-wetfuel-partners-150700407.html)
-- 11-30 15:06 UTC, Insider Monkey: [PPG Industries (PPG) Offsets Oil-Driven Cost Concerns With Pricing Power and Margin Discipline](https://finance.yahoo.com/markets/stocks/articles/ppg-industries-ppg-offsets-oil-150640895.html)
 
 ## BTC-USD
 
