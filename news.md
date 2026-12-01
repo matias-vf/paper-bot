@@ -12,11 +12,6 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-01 00:11 UTC, Zacks: [This 3 Stock Combination Pays Dividends Nearly Every Month](https://finance.yahoo.com/markets/stocks/articles/3-stock-combination-pays-dividends-001100706.html)
-- 11-30 21:12 UTC, The Wall Street Journal: [Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook](https://finance.yahoo.com/m/7e5a147d-cb4d-3fb5-bf26-fd6cfd3fe9d7/oil-settles-mixed-as-traders.html)
-- 11-30 20:58 UTC, The Wall Street Journal: [Oil Futures Settles Mixed as Market Considers OPEC+ Decision](https://finance.yahoo.com/m/eb79fb5e-734f-37de-b824-c841584d71ee/oil-futures-settles-mixed-as.html)
-- 11-30 20:48 UTC, The Wall Street Journal: [Treasury Yield Curve Narrows in November](https://finance.yahoo.com/m/e3d0cfdf-147c-37c9-91da-a450654a5cb9/treasury-yield-curve-narrows.html)
-- 11-30 20:36 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-203639231.html)
 
 ## BTC-USD
 
