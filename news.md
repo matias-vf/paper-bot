@@ -20,10 +20,10 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## BTC-USD
 
+- 12-01 09:37 UTC, CCN: [Standard Chartered Sees Bitcoin Bottom as $410M BlackRock ETF Exit Tests $500K Bull Case](https://finance.yahoo.com/markets/crypto/articles/standard-chartered-sees-bitcoin-bottom-093715102.html)
 - 12-01 07:04 UTC, Stocktwits: [BlackRock Says Bitcoin Holders Keep Swapping Coins For IBIT Shares As Fund Bleeds Cash](https://finance.yahoo.com/markets/crypto/articles/blackrock-says-bitcoin-holders-keep-070431726.html)
 - 11-30 15:30 UTC, Associated Press: [BC-Most Active Stocks](https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153021021.html)
 - 11-30 14:13 UTC, 24/7 Wall St.: [Bitcoin Just Fell Below $60,000. BlackRock’s Bitcoin Income Fund Paid $3.62 a Share Since July, and Its Holders Ended Up Exactly Where IBIT’s Did](https://finance.yahoo.com/markets/crypto/articles/bitcoin-just-fell-below-60-141311193.html)
-- 11-27 17:02 UTC, 24/7 Wall St.: [Billionaire Paul Tudor Jones’ Firm Nearly Doubled Its Bitcoin ETF Shares to 1.36 Million](https://finance.yahoo.com/markets/crypto/articles/billionaire-paul-tudor-jones-firm-170238951.html)
 
 ## EURUSD=X
 
