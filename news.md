@@ -4,6 +4,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## XLE
 
+- 12-01 18:31 UTC, MT Newswires: [Sector Update: Energy Stocks Rise in Afternoon Trading](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-183111062.html)
+- 12-01 18:11 UTC, MT Newswires: [Exchange-Traded Funds, US Equities Rise After Midday](https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-181159593.html)
+- 12-01 18:06 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-180644805.html)
+- 12-01 14:23 UTC, MT Newswires: [Sector Update: Energy Stocks Advance Pre-Bell Tuesday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-pre-142322980.html)
+- 12-01 14:10 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-141006365.html)
 
 ## CL=F
 
@@ -11,7 +16,6 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 - 12-01 18:44 UTC, MT Newswires: [Update: US Equity Indexes Rise Amid Soaring Treasury Yields as Communication Services, Technology Gains Boost AI Trade](https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-amid-184428527.html)
 - 12-01 18:31 UTC, MT Newswires: [Sector Update: Energy Stocks Rise in Afternoon Trading](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-183111062.html)
 - 12-01 18:23 UTC, Insider Monkey: [Rising AI App Adoption Drives High-Margin Services Growth for Apple (AAPL)](https://finance.yahoo.com/technology/articles/rising-ai-app-adoption-drives-182328892.html)
-- 12-01 18:15 UTC, Insider Monkey: [ASML Holding (ASML): Can Its EUV Monopoly and Advanced Chip Demand Extend Its Growth Runway?](https://finance.yahoo.com/markets/stocks/articles/asml-holding-asml-euv-monopoly-181523375.html)
 
 ## BTC-USD
 
