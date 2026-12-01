@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-01 10:36 UTC, Reuters: [Oil rises as Mideast disruptions counter supply glut concern](https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html)
+- 12-01 10:38 UTC, Reuters: [Oil rises as Mideast disruptions counter supply glut concern](https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html)
+- 12-01 10:30 UTC, Oilprice.com: [Japan’s INPEX Expands Crude Oil Supply Agreement With ADNOC](https://finance.yahoo.com/energy/articles/japan-inpex-expands-crude-oil-103000552.html)
 - 12-01 09:58 UTC, Reuters: [Banks, commodity shares lift Europe's STOXX 600; tech slips as growth concerns linger](https://finance.yahoo.com/markets/world-indices/articles/european-shares-gain-strength-banks-083006927.html)
 - 12-01 09:21 UTC, IntelliNews: [Russia's oil and gas export income to shrink by up to half by 2035 - IEA](https://finance.yahoo.com/energy/articles/russias-oil-gas-export-income-092118988.html)
 - 12-01 08:52 UTC, Investing.com: [FTSE 100 today: Stocks rise as miners gain for third straight session](https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-rise-085208341.html)
-- 12-01 08:45 UTC, Oilprice.com: [Asia’s Crude Oil Imports Hit Record High as Middle Eastern Shipments Rebound](https://finance.yahoo.com/energy/articles/asia-crude-oil-imports-hit-084500515.html)
 
 ## BTC-USD
 
