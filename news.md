@@ -4,19 +4,19 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## XLE
 
+- 12-01 18:11 UTC, MT Newswires: [Exchange-Traded Funds, US Equities Rise After Midday](https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-181159593.html)
 - 12-01 18:06 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-180644805.html)
 - 12-01 14:23 UTC, MT Newswires: [Sector Update: Energy Stocks Advance Pre-Bell Tuesday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-pre-142322980.html)
 - 12-01 14:10 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-141006365.html)
 - 12-01 07:34 UTC, Barchart: [ConocoPhillips Stock: Is COP Outperforming the Energy Sector?](https://finance.yahoo.com/markets/stocks/articles/conocophillips-stock-cop-outperforming-energy-073433910.html)
-- 11-30 20:36 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-203639231.html)
 
 ## CL=F
 
 - 12-01 18:15 UTC, Insider Monkey: [ASML Holding (ASML): Can Its EUV Monopoly and Advanced Chip Demand Extend Its Growth Runway?](https://finance.yahoo.com/markets/stocks/articles/asml-holding-asml-euv-monopoly-181523375.html)
 - 12-01 18:15 UTC, Yahoo Finance: [Stock market today: Dow, S&P 500, Nasdaq rise as oil prices jump, Jensen Huang testifies in D.C.](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html)
+- 12-01 18:11 UTC, MT Newswires: [Exchange-Traded Funds, US Equities Rise After Midday](https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-181159593.html)
+- 12-01 18:10 UTC, MT Newswires: [US Dollar Edges Lower Against Canada's Loonie as Treasury Yields Climb](https://finance.yahoo.com/markets/currencies/articles/us-dollar-edges-lower-against-181051465.html)
 - 12-01 18:06 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-180644805.html)
-- 12-01 18:04 UTC, Insider Monkey: [Here’s What Pressured Booking Holdings (BKNG) in Q3](https://finance.yahoo.com/markets/stocks/articles/pressured-booking-holdings-bkng-q3-180447435.html)
-- 12-01 17:55 UTC, Reuters: [Oil rises over 4% as demand rebounds, Middle East supply disrupted](https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html)
 
 ## BTC-USD
 
