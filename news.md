@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-01 15:43 UTC, Reuters: [AI stocks rebound, yields rise ahead of jobs data](https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-pause-dollar-supported-020339209.html)
 - 12-01 15:40 UTC, Insider Monkey: [TimesSquare Capital Exited Ionis Pharmaceuticals (IONS) After Key Clinical Failures](https://finance.yahoo.com/healthcare/articles/timessquare-capital-exited-ionis-pharmaceuticals-154055666.html)
+- 12-01 15:38 UTC, Investor's Business Daily: [Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Chip Plays Shine (Live Coverage)](https://finance.yahoo.com/m/f2e0a298-4338-38d4-9367-cf8d288fe159/stock-market-today%3A-dow-up%2C.html)
 - 12-01 15:25 UTC, MT Newswires: [S&P/TSX Composite Index Lower Midmorning as Telecom and Utilities Stocks Weigh](https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-lower-152528071.html)
 - 12-01 15:11 UTC, Simply Wall St.: [Did Dividend Hike Just Shift ExxonMobil's (XOM) Investment Narrative?](https://finance.yahoo.com/markets/stocks/articles/did-dividend-hike-just-shift-151109203.html)
-- 12-01 15:09 UTC, Insider Monkey: [Accelerated Revenue Growth and Margin Expansion Drove Veeva Systems (VEEV) in Q3](https://finance.yahoo.com/markets/stocks/articles/accelerated-revenue-growth-margin-expansion-150948184.html)
-- 12-01 15:00 UTC, Associated Press: [BC-Crude Oil Futures](https://finance.yahoo.com/markets/commodities/articles/bc-crude-oil-futures-150021284.html)
 
 ## BTC-USD
 
