@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-01 17:30 UTC, Reuters: [Banks, commodity shares lift Europe's STOXX 600; inflation data in focus ](https://finance.yahoo.com/markets/world-indices/articles/european-shares-gain-strength-banks-083006927.html)
+- 12-01 17:23 UTC, 24/7 Wall St.: [Fill-Ups, Jet Fuel and Heating Oil: $90,000 Across These 3 Oil Majors Pays More Than $2,500 a Year](https://finance.yahoo.com/energy/articles/fill-ups-jet-fuel-heating-172310046.html)
+- 12-01 17:22 UTC, Insider Monkey: [Palo Alto Networks (PANW) Benefited from Robust Results and Positive Outlook](https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-benefited-172218060.html)
 - 12-01 16:52 UTC, Yahoo Finance: [Stock market today: Dow, S&P 500, Nasdaq rise as oil prices jump, Jensen Huang testifies in D.C.](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html)
 - 12-01 16:25 UTC, MT Newswires: [Market Chatter: Petrobras to Review Investment Plan Amid Market Volatility](https://finance.yahoo.com/markets/stocks/articles/market-chatter-petrobras-review-investment-162538500.html)
-- 12-01 16:15 UTC, Oilprice.com: [Oil Markets Have Become Dangerously Comfortable With Tanker Attacks](https://finance.yahoo.com/energy/articles/oil-markets-become-dangerously-comfortable-161500348.html)
-- 12-01 16:14 UTC, Reuters: [Dollar climbs after data as oil prices jump](https://finance.yahoo.com/markets/currencies/articles/dollar-hovers-near-20-month-011956020.html)
-- 12-01 16:05 UTC, Motley Fool: [Looking For a Sector That's Less Volatile Than Energy and Tech? Try This One.](https://finance.yahoo.com/healthcare/articles/looking-sector-thats-less-volatile-160502462.html)
 
 ## BTC-USD
 
