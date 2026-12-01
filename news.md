@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-01 13:11 UTC, The Wall Street Journal: [Oil Prices Rise as Supply Concerns Persist](https://finance.yahoo.com/energy/articles/oil-prices-rise-middle-east-070500404.html)
 - 12-01 12:30 UTC, PR Newswire: [Chord Energy Provides Update on Williston Basin Crude Quality Testing, Fourth Quarter Volumes and Capital](https://finance.yahoo.com/energy/articles/chord-energy-provides-williston-basin-123000789.html)
 - 12-01 12:30 UTC, CNW Group: [InPlay Oil Corp. Confirms Monthly Dividend for December 2026](https://finance.yahoo.com/energy/articles/inplay-oil-corp-confirms-monthly-123000592.html)
 - 12-01 12:28 UTC, AFP: [Nigeria's Dangote shares soar after historic IPO](https://finance.yahoo.com/markets/stocks/articles/nigerias-dangote-shares-soar-historic-122827486.html)
 - 12-01 12:24 UTC, The Wall Street Journal: [Oil Rises After Steep November Decline, With Focus on Supply and OPEC](https://finance.yahoo.com/m/046080bd-a12b-3ca9-a3c5-e54bd3f57e30/oil-rises-after-steep.html)
-- 12-01 11:52 UTC, MT Newswires: [Commerzbank Says Treasuries Weaken After Rally as Oil Prices Rebound, US Equity Futures Flat](https://finance.yahoo.com/markets/articles/commerzbank-says-treasuries-weaken-rally-115202772.html)
 
 ## BTC-USD
 
