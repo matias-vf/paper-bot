@@ -19,11 +19,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## BTC-USD
 
+- 12-01 19:41 UTC, MT Newswires: [American Bitcoin Shares Jump on Deal Worth Up to $460 Million With Hut 8](https://finance.yahoo.com/markets/crypto/articles/american-bitcoin-shares-jump-deal-194151274.html)
 - 12-01 19:08 UTC, TheStreet: [Trump family-linked stock jumps 40% on new deal](https://finance.yahoo.com/markets/stocks/articles/trump-family-linked-stock-jumps-190855364.html)
 - 12-01 18:11 UTC, BeInCrypto: [Trump Family’s American Bitcoin Could Get $460M in AI Data Center Deal](https://finance.yahoo.com/markets/crypto/articles/trump-family-american-bitcoin-could-181152641.html)
 - 12-01 18:03 UTC, TheStreet: [To clear debt, Trump Media borrows $450M against Bitcoin](https://finance.yahoo.com/markets/crypto/articles/clear-debt-trump-media-borrows-180318633.html)
 - 12-01 16:28 UTC, The Wall Street Journal: [Trump Brothers-Backed American Bitcoin Surges After Payment Deal](https://finance.yahoo.com/m/1b2c6dab-5ecd-307d-b55b-b5a3200caa42/trump-brothers-backed.html)
-- 12-01 16:07 UTC, 24/7 Wall St.: [Trump Media Just Paid Off All $883.5 Million of Its Notes, Using Its Bitcoin as Collateral](https://finance.yahoo.com/markets/crypto/articles/trump-media-just-paid-off-160753606.html)
 
 ## EURUSD=X
 
