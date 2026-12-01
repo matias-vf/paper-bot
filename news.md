@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-01 12:30 UTC, CNW Group: [InPlay Oil Corp. Confirms Monthly Dividend for December 2026](https://finance.yahoo.com/energy/articles/inplay-oil-corp-confirms-monthly-123000592.html)
+- 12-01 12:28 UTC, AFP: [Nigeria's Dangote shares soar after historic IPO](https://finance.yahoo.com/markets/stocks/articles/nigerias-dangote-shares-soar-historic-122827486.html)
 - 12-01 11:52 UTC, MT Newswires: [Commerzbank Says Treasuries Weaken After Rally as Oil Prices Rebound, US Equity Futures Flat](https://finance.yahoo.com/markets/articles/commerzbank-says-treasuries-weaken-rally-115202772.html)
 - 12-01 11:50 UTC, Reuters: [Oil rises 1% as Mideast disruptions counter supply glut concern](https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html)
 - 12-01 11:48 UTC, GuruFocus.com: [Oil Prices Suffer Brutal Drop Not Seen Since 2020](https://finance.yahoo.com/energy/articles/oil-prices-suffer-brutal-drop-114805196.html)
-- 12-01 11:15 UTC, Oilprice.com: [India’s Central Bank Rolls Back Special Dollar Support for Oil Refiners](https://finance.yahoo.com/energy/articles/india-central-bank-rolls-back-111500270.html)
-- 12-01 10:36 UTC, MT Newswires: [Tech Strength Prevails on Asian Stock Markets](https://finance.yahoo.com/markets/world-indices/articles/tech-strength-prevails-asian-stock-103638117.html)
 
 ## BTC-USD
 
