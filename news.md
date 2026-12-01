@@ -4,19 +4,19 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## XLE
 
+- 12-01 14:23 UTC, MT Newswires: [Sector Update: Energy Stocks Advance Pre-Bell Tuesday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-pre-142322980.html)
 - 12-01 14:10 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-141006365.html)
 - 12-01 07:34 UTC, Barchart: [ConocoPhillips Stock: Is COP Outperforming the Energy Sector?](https://finance.yahoo.com/markets/stocks/articles/conocophillips-stock-cop-outperforming-energy-073433910.html)
 - 11-30 20:36 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-203639231.html)
 - 11-30 18:44 UTC, MT Newswires: [Sector Update: Energy Stocks Rise Monday Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-monday-184457932.html)
-- 11-30 18:27 UTC, MT Newswires: [Exchange-Traded Funds, US Equities Rise After Midday](https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-182717670.html)
 
 ## CL=F
 
+- 12-01 14:23 UTC, MT Newswires: [Sector Update: Energy Stocks Advance Pre-Bell Tuesday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-pre-142322980.html)
+- 12-01 14:12 UTC, Simply Wall St.: [ExxonMobil Holdings (XOM) Gains On Oil And Dividend Strength, Is The Stock Still Cheap?](https://finance.yahoo.com/markets/stocks/articles/exxonmobil-holdings-xom-gains-oil-141231270.html)
 - 12-01 14:10 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-141006365.html)
 - 12-01 14:03 UTC, Investing.com: [What is driving bond yields higher in the US, Germany and the UK](https://finance.yahoo.com/markets/currencies/articles/driving-bond-yields-higher-us-140323975.html)
 - 12-01 13:53 UTC, Investor's Business Daily: [Stock Market Today: Tech Futures Extend Gains; Nvidia Jumps Ahead Of Jensen Huang Hearing (Live Coverage)](https://finance.yahoo.com/m/f2e0a298-4338-38d4-9367-cf8d288fe159/stock-market-today%3A-tech.html)
-- 12-01 13:51 UTC, MT Newswires: [Update: US Equity Futures Edge Higher Pre-Bell as AI Stocks Continue Recovery](https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-edge-higher-135111296.html)
-- 12-01 13:37 UTC, InvestorsHub: [Chord Energy Expects Fourth-Quarter Oil Production Near Lower End of Guidance Following Organic Chloride Testing](https://finance.yahoo.com/energy/articles/chord-energy-expects-fourth-quarter-133748875.html)
 
 ## BTC-USD
 
