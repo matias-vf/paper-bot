@@ -4,11 +4,16 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## XLE
 
+- 12-01 20:59 UTC, MT Newswires: [Sector Update: Energy Stocks Rise Late Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-205930504.html)
+- 12-01 20:35 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-203526687.html)
+- 12-01 18:31 UTC, MT Newswires: [Sector Update: Energy Stocks Rise in Afternoon Trading](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-183111062.html)
+- 12-01 18:11 UTC, MT Newswires: [Exchange-Traded Funds, US Equities Rise After Midday](https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-181159593.html)
+- 12-01 18:06 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-180644805.html)
 
 ## CL=F
 
+- 12-01 22:28 UTC, Investor's Business Daily: [Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound](https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html)
 - 12-01 22:14 UTC, MT Newswires: [Update: US Equity Indexes Rise as Communication Services, Technology Boost AI Trade; Treasury Yields Surge With Crude Oil](https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-communication-221403740.html)
-- 12-01 22:13 UTC, Investor's Business Daily: [Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound](https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html)
 - 12-01 21:24 UTC, AFP: [Stocks climb as post-Nvidia tech rebound holds](https://finance.yahoo.com/markets/stocks/articles/most-asian-stocks-rise-traders-021234556.html)
 - 12-01 21:22 UTC, MT Newswires: [TSX Closer: Index Rises for Five Straight Sessions, Nears 35,000 Mark](https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-rises-five-212207860.html)
 - 12-01 21:21 UTC, Associated Press: [How major US stock indexes fared Tuesday 12/1/2026](https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212113359.html)
