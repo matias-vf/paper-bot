@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-01 05:35 UTC, Reuters: [Oil gains over $1 as Mideast disruptions counter supply glut concern](https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html)
 - 12-01 05:14 UTC, Investing.com: [Asia muted, dollar steady near 20-mth peak after strong Nov gains](https://finance.yahoo.com/markets/currencies/articles/asia-muted-dollar-steady-near-051441914.html)
 - 12-01 05:11 UTC, Associated Press: [Asian shares trade mixed after technology stocks led gains on Wall Street](https://finance.yahoo.com/markets/world-indices/articles/asian-shares-trade-mixed-technology-051157430.html)
 - 12-01 03:25 UTC, Stocktwits: [Dow, S&P 500, Nasdaq Futures Climb After November Rout, AI Stocks Face A Test As Huang Heads To Congress: BE, LULU, IBRX, RBRK Stocks In Focus](https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-032518158.html)
 - 12-01 02:52 UTC, Investing.com: [Australia Q3 current account deficit widens more than expected](https://finance.yahoo.com/economy/articles/australia-q3-current-account-deficit-025222210.html)
-- 12-01 02:21 UTC, The Wall Street Journal: [Southeast Asian Stocks’ Focus Shifting to Borrowing Costs](https://finance.yahoo.com/m/f8f7ea28-27a5-35b7-a230-a67279c20b34/southeast-asian-stocks%E2%80%99-focus.html)
 
 ## BTC-USD
 
