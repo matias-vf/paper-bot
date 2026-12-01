@@ -15,8 +15,8 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 - 12-01 08:52 UTC, Investing.com: [FTSE 100 today: Stocks rise as miners gain for third straight session](https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-rise-085208341.html)
 - 12-01 08:30 UTC, Reuters: [European shares gain on strength in banks, commodity shares](https://finance.yahoo.com/markets/world-indices/articles/european-shares-gain-strength-banks-083006927.html)
 - 12-01 08:00 UTC, Investing.com: [Europe outpaces the U.S. as AI-exposed markets bear the brunt](https://finance.yahoo.com/markets/stocks/articles/europe-outpaces-u-ai-exposed-080013493.html)
+- 12-01 07:59 UTC, Zacks: [Stock Market News for Dec 1, 2026](https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-1-075900786.html)
 - 12-01 07:55 UTC, Reuters: [Oil gains more than $1 as Mideast disruptions counter supply glut concern](https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html)
-- 12-01 07:30 UTC, Oilprice.com: [Iraq Rules Out OPEC Exit Despite Dispute Over Oil Production Quotas](https://finance.yahoo.com/energy/articles/iraq-rules-opec-exit-despite-073000358.html)
 
 ## BTC-USD
 
