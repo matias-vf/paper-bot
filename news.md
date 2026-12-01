@@ -13,10 +13,10 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 ## CL=F
 
 - 12-01 15:25 UTC, MT Newswires: [S&P/TSX Composite Index Lower Midmorning as Telecom and Utilities Stocks Weigh](https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-lower-152528071.html)
+- 12-01 15:11 UTC, Simply Wall St.: [Did Dividend Hike Just Shift ExxonMobil's (XOM) Investment Narrative?](https://finance.yahoo.com/markets/stocks/articles/did-dividend-hike-just-shift-151109203.html)
 - 12-01 15:09 UTC, Insider Monkey: [Accelerated Revenue Growth and Margin Expansion Drove Veeva Systems (VEEV) in Q3](https://finance.yahoo.com/markets/stocks/articles/accelerated-revenue-growth-margin-expansion-150948184.html)
 - 12-01 15:00 UTC, Associated Press: [BC-Crude Oil Futures](https://finance.yahoo.com/markets/commodities/articles/bc-crude-oil-futures-150021284.html)
 - 12-01 14:55 UTC, MT Newswires: [Canada Commodities: Oil Prices Rise on Renewed Attacks on Shipping in The Strait of Hormuz](https://finance.yahoo.com/markets/commodities/articles/canada-commodities-oil-prices-rise-145530831.html)
-- 12-01 14:54 UTC, Bloomberg: [US 10-Year Yield Rises Past 5% as Risk Assets Recover, Oil Gains](https://finance.yahoo.com/markets/stocks/articles/us-10-yield-rises-past-145401381.html)
 
 ## BTC-USD
 
