@@ -12,7 +12,7 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-01 18:13 UTC, Yahoo Finance: [Stock market today: Dow, S&P 500, Nasdaq rise as oil prices jump, Jensen Huang testifies in D.C.](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html)
+- 12-01 18:15 UTC, Yahoo Finance: [Stock market today: Dow, S&P 500, Nasdaq rise as oil prices jump, Jensen Huang testifies in D.C.](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html)
 - 12-01 18:06 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-180644805.html)
 - 12-01 18:04 UTC, Insider Monkey: [Here’s What Pressured Booking Holdings (BKNG) in Q3](https://finance.yahoo.com/markets/stocks/articles/pressured-booking-holdings-bkng-q3-180447435.html)
 - 12-01 17:55 UTC, Reuters: [Oil rises over 4% as demand rebounds, Middle East supply disrupted](https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html)
