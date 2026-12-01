@@ -15,8 +15,8 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 - 12-01 11:52 UTC, MT Newswires: [Commerzbank Says Treasuries Weaken After Rally as Oil Prices Rebound, US Equity Futures Flat](https://finance.yahoo.com/markets/articles/commerzbank-says-treasuries-weaken-rally-115202772.html)
 - 12-01 11:50 UTC, Reuters: [Oil rises 1% as Mideast disruptions counter supply glut concern](https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html)
 - 12-01 11:48 UTC, GuruFocus.com: [Oil Prices Suffer Brutal Drop Not Seen Since 2020](https://finance.yahoo.com/energy/articles/oil-prices-suffer-brutal-drop-114805196.html)
+- 12-01 11:15 UTC, Oilprice.com: [India’s Central Bank Rolls Back Special Dollar Support for Oil Refiners](https://finance.yahoo.com/energy/articles/india-central-bank-rolls-back-111500270.html)
 - 12-01 10:36 UTC, MT Newswires: [Tech Strength Prevails on Asian Stock Markets](https://finance.yahoo.com/markets/world-indices/articles/tech-strength-prevails-asian-stock-103638117.html)
-- 12-01 10:30 UTC, Oilprice.com: [Japan’s INPEX Expands Crude Oil Supply Agreement With ADNOC](https://finance.yahoo.com/energy/articles/japan-inpex-expands-crude-oil-103000552.html)
 
 ## BTC-USD
 
