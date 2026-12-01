@@ -12,14 +12,18 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-01 13:53 UTC, Investor's Business Daily: [Stock Market Today: Tech Futures Extend Gains; Nvidia Jumps Ahead Of Jensen Huang Hearing (Live Coverage)](https://finance.yahoo.com/m/f2e0a298-4338-38d4-9367-cf8d288fe159/stock-market-today%3A-tech.html)
 - 12-01 13:35 UTC, GlobeNewswire: [Holley Performance Brands Announces Pricing Adjustments Effective January 1, 2027](https://finance.yahoo.com/economy/policy/articles/holley-performance-brands-announces-pricing-133500560.html)
 - 12-01 13:26 UTC, Reuters: [Oil rises nearly 3% as Mideast disruptions counter supply glut concern](https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html)
+- 12-01 13:12 UTC, Investor's Business Daily: [Stock Market Today: Tech Futures Extend Gains; Nvidia Jumps Ahead Of Jensen Huang Hearing (Live Coverage)](https://finance.yahoo.com/m/f2e0a298-4338-38d4-9367-cf8d288fe159/stock-market-today%3A-tech.html)
 - 12-01 13:11 UTC, The Wall Street Journal: [Oil Prices Rise as Supply Concerns Persist](https://finance.yahoo.com/energy/articles/oil-prices-rise-middle-east-070500404.html)
 - 12-01 13:10 UTC, Reuters: [India current account deficit widens, dollar inflows lift balance of payments](https://finance.yahoo.com/economy/articles/india-current-account-deficit-widens-124106776.html)
 
 ## BTC-USD
 
+- 12-01 09:37 UTC, CCN: [Standard Chartered Sees Bitcoin Bottom as $410M BlackRock ETF Exit Tests $500K Bull Case](https://finance.yahoo.com/markets/crypto/articles/standard-chartered-sees-bitcoin-bottom-093715102.html)
+- 12-01 07:04 UTC, Stocktwits: [BlackRock Says Bitcoin Holders Keep Swapping Coins For IBIT Shares As Fund Bleeds Cash](https://finance.yahoo.com/markets/crypto/articles/blackrock-says-bitcoin-holders-keep-070431726.html)
+- 11-30 15:30 UTC, Associated Press: [BC-Most Active Stocks](https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153021021.html)
+- 11-30 14:13 UTC, 24/7 Wall St.: [Bitcoin Just Fell Below $60,000. BlackRock’s Bitcoin Income Fund Paid $3.62 a Share Since July, and Its Holders Ended Up Exactly Where IBIT’s Did](https://finance.yahoo.com/markets/crypto/articles/bitcoin-just-fell-below-60-141311193.html)
 
 ## EURUSD=X
 
