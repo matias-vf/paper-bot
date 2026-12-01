@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-01 21:12 UTC, MT Newswires: [US Equity Markets End Higher Amid Gains in AI-Related Stocks](https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-higher-211258386.html)
 - 12-01 21:02 UTC, Yahoo Finance: [Stock market today: Dow rises, S&P 500 and Nasdaq jump for third day as Nvidia leads AI trade rebound](https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html)
 - 12-01 20:59 UTC, MT Newswires: [Sector Update: Energy Stocks Rise Late Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-205930504.html)
 - 12-01 20:35 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-203526687.html)
 - 12-01 20:30 UTC, The Wall Street Journal: [Oil Futures Rise as Middle East Tensions Persist](https://finance.yahoo.com/m/2ddc43d7-2dde-3e55-990a-fbd9553597c5/oil-futures-rise-as-middle.html)
-- 12-01 20:17 UTC, Reuters: [Dollar rises for fourth day on data, oil prices jump](https://finance.yahoo.com/markets/currencies/articles/dollar-hovers-near-20-month-011956020.html)
 
 ## BTC-USD
 
