@@ -4,11 +4,6 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## XLE
 
-- 12-01 18:11 UTC, MT Newswires: [Exchange-Traded Funds, US Equities Rise After Midday](https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-181159593.html)
-- 12-01 18:06 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-180644805.html)
-- 12-01 14:23 UTC, MT Newswires: [Sector Update: Energy Stocks Advance Pre-Bell Tuesday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-pre-142322980.html)
-- 12-01 14:10 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-141006365.html)
-- 12-01 07:34 UTC, Barchart: [ConocoPhillips Stock: Is COP Outperforming the Energy Sector?](https://finance.yahoo.com/markets/stocks/articles/conocophillips-stock-cop-outperforming-energy-073433910.html)
 
 ## CL=F
 
