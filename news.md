@@ -12,7 +12,7 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-01 21:53 UTC, Investor's Business Daily: [Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound](https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html)
+- 12-01 21:59 UTC, Investor's Business Daily: [Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound](https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html)
 - 12-01 21:24 UTC, AFP: [Stocks climb as post-Nvidia tech rebound holds](https://finance.yahoo.com/markets/stocks/articles/most-asian-stocks-rise-traders-021234556.html)
 - 12-01 21:22 UTC, MT Newswires: [TSX Closer: Index Rises for Five Straight Sessions, Nears 35,000 Mark](https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-rises-five-212207860.html)
 - 12-01 21:21 UTC, Associated Press: [How major US stock indexes fared Tuesday 12/1/2026](https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212113359.html)
@@ -20,11 +20,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## BTC-USD
 
+- 12-01 21:55 UTC, Investor's Business Daily: [Hut 8 Sparks Rally, Swaps American Bitcoin For $7.2 Bil AI Lease](https://finance.yahoo.com/m/1bfb94fd-1c59-34e7-b3e3-f51aa6274a35/hut-8-sparks-rally%2C-swaps.html)
 - 12-01 21:11 UTC, TheStreet: [BlackRock sees resilient demand despite billions exiting its ETF](https://finance.yahoo.com/markets/crypto/articles/blackrock-sees-resilient-demand-despite-211127158.html)
 - 12-01 21:05 UTC, MT Newswires: [Sector Update: Financial Stocks Mixed Tuesday](https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-mixed-tuesday-210516658.html)
 - 12-01 19:47 UTC, Motley Fool: [Bitcoin Miners Are Chasing AI Money. They Are Also Keeping Their Mining Gear.](https://finance.yahoo.com/markets/crypto/articles/bitcoin-miners-chasing-ai-money-194701032.html)
 - 12-01 19:41 UTC, MT Newswires: [American Bitcoin Shares Jump on Deal Worth Up to $460 Million With Hut 8](https://finance.yahoo.com/markets/crypto/articles/american-bitcoin-shares-jump-deal-194151274.html)
-- 12-01 19:08 UTC, TheStreet: [Trump family-linked stock jumps 40% on new deal](https://finance.yahoo.com/markets/stocks/articles/trump-family-linked-stock-jumps-190855364.html)
 
 ## EURUSD=X
 
