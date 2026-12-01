@@ -20,10 +20,10 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## BTC-USD
 
-- 12-01 14:37 UTC, Investor's Business Daily: [Robinhood, Coinbase Surge As Bitcoin Dodges Anthropic Bullet](https://finance.yahoo.com/m/e924b8fa-8c8f-30c1-bbbf-3bae386a5eef/robinhood%2C-coinbase-surge-as.html)
 - 12-01 14:22 UTC, CryptoProwl: [Bitcoin ETF Outflows Hit A Record $6.2 Billion In November](https://finance.yahoo.com/markets/crypto/articles/bitcoin-etf-outflows-hit-record-142200328.html)
 - 12-01 09:37 UTC, CCN: [Standard Chartered Sees Bitcoin Bottom as $410M BlackRock ETF Exit Tests $500K Bull Case](https://finance.yahoo.com/markets/crypto/articles/standard-chartered-sees-bitcoin-bottom-093715102.html)
 - 12-01 07:04 UTC, Stocktwits: [BlackRock Says Bitcoin Holders Keep Swapping Coins For IBIT Shares As Fund Bleeds Cash](https://finance.yahoo.com/markets/crypto/articles/blackrock-says-bitcoin-holders-keep-070431726.html)
+- 11-30 15:30 UTC, Associated Press: [BC-Most Active Stocks](https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153021021.html)
 
 ## EURUSD=X
 
