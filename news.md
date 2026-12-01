@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-01 08:00 UTC, Investing.com: [Europe outpaces the U.S. as AI-exposed markets bear the brunt](https://finance.yahoo.com/markets/stocks/articles/europe-outpaces-u-ai-exposed-080013493.html)
 - 12-01 07:55 UTC, Reuters: [Oil gains more than $1 as Mideast disruptions counter supply glut concern](https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html)
 - 12-01 06:00 UTC, Oilprice.com: [Oil Prices Climb as Iran Intensifies Attacks on Tankers](https://finance.yahoo.com/energy/articles/oil-prices-climb-iran-intensifies-060000694.html)
 - 12-01 05:14 UTC, Investing.com: [Dollar steady near 20-mth peak after strong Nov gains](https://finance.yahoo.com/markets/currencies/articles/asia-muted-dollar-steady-near-051441914.html)
 - 12-01 05:11 UTC, Associated Press: [Asian shares are mixed after technology stocks led gains on Wall Street](https://finance.yahoo.com/markets/world-indices/articles/asian-shares-trade-mixed-technology-051157430.html)
-- 12-01 05:00 UTC, Associated Press: [AP Top Extended Financial Headlines at 2:27 a.m. EST](https://finance.yahoo.com/technology/ai/articles/ap-top-extended-financial-headlines-050000541.html)
 
 ## BTC-USD
 
