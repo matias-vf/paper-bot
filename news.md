@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-01 14:48 UTC, Investor's Business Daily: [Stock Market Today: Dow Extends Gains As Nvidia Jumps Ahead Of Jensen Huang Hearing (Live Coverage)](https://finance.yahoo.com/m/f2e0a298-4338-38d4-9367-cf8d288fe159/stock-market-today%3A-dow.html)
 - 12-01 14:39 UTC, Reuters: [Oil rises over 3% as Mideast disruptions counter supply glut concern](https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html)
 - 12-01 14:23 UTC, MT Newswires: [Sector Update: Energy Stocks Advance Pre-Bell Tuesday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-pre-142322980.html)
 - 12-01 14:12 UTC, Simply Wall St.: [ExxonMobil Holdings (XOM) Gains On Oil And Dividend Strength, Is The Stock Still Cheap?](https://finance.yahoo.com/markets/stocks/articles/exxonmobil-holdings-xom-gains-oil-141231270.html)
 - 12-01 14:10 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-141006365.html)
-- 12-01 14:03 UTC, Investing.com: [What is driving bond yields higher in the US, Germany and the UK](https://finance.yahoo.com/markets/currencies/articles/driving-bond-yields-higher-us-140323975.html)
 
 ## BTC-USD
 
