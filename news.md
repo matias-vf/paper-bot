@@ -12,6 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-01 18:44 UTC, MT Newswires: [Update: US Equity Indexes Rise Amid Soaring Treasury Yields as Communication Services, Technology Gains Boost AI Trade](https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-amid-184428527.html)
+- 12-01 18:31 UTC, MT Newswires: [Sector Update: Energy Stocks Rise in Afternoon Trading](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-183111062.html)
+- 12-01 18:23 UTC, Insider Monkey: [Rising AI App Adoption Drives High-Margin Services Growth for Apple (AAPL)](https://finance.yahoo.com/technology/articles/rising-ai-app-adoption-drives-182328892.html)
+- 12-01 18:15 UTC, Insider Monkey: [ASML Holding (ASML): Can Its EUV Monopoly and Advanced Chip Demand Extend Its Growth Runway?](https://finance.yahoo.com/markets/stocks/articles/asml-holding-asml-euv-monopoly-181523375.html)
+- 12-01 18:15 UTC, Yahoo Finance: [Stock market today: Dow, S&P 500, Nasdaq rise as oil prices jump, Jensen Huang testifies in D.C.](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html)
 
 ## BTC-USD
 
