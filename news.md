@@ -20,11 +20,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## BTC-USD
 
+- 12-01 21:11 UTC, TheStreet: [BlackRock sees resilient demand despite billions exiting its ETF](https://finance.yahoo.com/markets/crypto/articles/blackrock-sees-resilient-demand-despite-211127158.html)
 - 12-01 21:05 UTC, MT Newswires: [Sector Update: Financial Stocks Mixed Tuesday](https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-mixed-tuesday-210516658.html)
 - 12-01 19:47 UTC, Motley Fool: [Bitcoin Miners Are Chasing AI Money. They Are Also Keeping Their Mining Gear.](https://finance.yahoo.com/markets/crypto/articles/bitcoin-miners-chasing-ai-money-194701032.html)
 - 12-01 19:41 UTC, MT Newswires: [American Bitcoin Shares Jump on Deal Worth Up to $460 Million With Hut 8](https://finance.yahoo.com/markets/crypto/articles/american-bitcoin-shares-jump-deal-194151274.html)
 - 12-01 19:08 UTC, TheStreet: [Trump family-linked stock jumps 40% on new deal](https://finance.yahoo.com/markets/stocks/articles/trump-family-linked-stock-jumps-190855364.html)
-- 12-01 18:11 UTC, BeInCrypto: [Trump Family’s American Bitcoin Could Get $460M in AI Data Center Deal](https://finance.yahoo.com/markets/crypto/articles/trump-family-american-bitcoin-could-181152641.html)
 
 ## EURUSD=X
 
