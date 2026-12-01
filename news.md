@@ -4,27 +4,27 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## XLE
 
+- 12-01 20:59 UTC, MT Newswires: [Sector Update: Energy Stocks Rise Late Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-205930504.html)
 - 12-01 20:35 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-203526687.html)
 - 12-01 18:31 UTC, MT Newswires: [Sector Update: Energy Stocks Rise in Afternoon Trading](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-183111062.html)
 - 12-01 18:11 UTC, MT Newswires: [Exchange-Traded Funds, US Equities Rise After Midday](https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-181159593.html)
 - 12-01 18:06 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-180644805.html)
-- 12-01 17:57 UTC, Barrons.com: [Valero Energy and HF Sinclair Stocks Look Like Bargains After 25% Pullbacks](https://finance.yahoo.com/m/78befebc-6e8a-37d7-b69c-76323239ff63/valero-energy-and-hf-sinclair.html)
 
 ## CL=F
 
 - 12-01 21:02 UTC, Yahoo Finance: [Stock market today: Dow rises, S&P 500 and Nasdaq jump for third day as Nvidia leads AI trade rebound](https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html)
+- 12-01 20:59 UTC, MT Newswires: [Sector Update: Energy Stocks Rise Late Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-205930504.html)
 - 12-01 20:35 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-203526687.html)
+- 12-01 20:30 UTC, The Wall Street Journal: [Oil Futures Rise as Middle East Tensions Persist](https://finance.yahoo.com/m/2ddc43d7-2dde-3e55-990a-fbd9553597c5/oil-futures-rise-as-middle.html)
 - 12-01 20:17 UTC, Reuters: [Dollar rises for fourth day on data, oil prices jump](https://finance.yahoo.com/markets/currencies/articles/dollar-hovers-near-20-month-011956020.html)
-- 12-01 20:04 UTC, Reuters: [Oil rises nearly 5% as demand rebounds, Middle East supply disrupted](https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html)
-- 12-01 20:00 UTC, Associated Press: [BC-OILS](https://finance.yahoo.com/markets/commodities/articles/bc-oils-200017593.html)
 
 ## BTC-USD
 
+- 12-01 21:05 UTC, MT Newswires: [Sector Update: Financial Stocks Mixed Tuesday](https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-mixed-tuesday-210516658.html)
 - 12-01 19:47 UTC, Motley Fool: [Bitcoin Miners Are Chasing AI Money. They Are Also Keeping Their Mining Gear.](https://finance.yahoo.com/markets/crypto/articles/bitcoin-miners-chasing-ai-money-194701032.html)
 - 12-01 19:41 UTC, MT Newswires: [American Bitcoin Shares Jump on Deal Worth Up to $460 Million With Hut 8](https://finance.yahoo.com/markets/crypto/articles/american-bitcoin-shares-jump-deal-194151274.html)
 - 12-01 19:08 UTC, TheStreet: [Trump family-linked stock jumps 40% on new deal](https://finance.yahoo.com/markets/stocks/articles/trump-family-linked-stock-jumps-190855364.html)
 - 12-01 18:11 UTC, BeInCrypto: [Trump Family’s American Bitcoin Could Get $460M in AI Data Center Deal](https://finance.yahoo.com/markets/crypto/articles/trump-family-american-bitcoin-could-181152641.html)
-- 12-01 18:03 UTC, TheStreet: [To clear debt, Trump Media borrows $450M against Bitcoin](https://finance.yahoo.com/markets/crypto/articles/clear-debt-trump-media-borrows-180318633.html)
 
 ## EURUSD=X
 
