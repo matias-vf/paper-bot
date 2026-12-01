@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-01 15:59 UTC, Insider Monkey: [MKS (MKSI) Declined Amid Broad Semiconductor Shift](https://finance.yahoo.com/markets/stocks/articles/mks-mksi-declined-amid-broad-155940655.html)
+- 12-01 15:58 UTC, Motley Fool: [YPF: 3 Key Takeaways for Long-Term Investors](https://finance.yahoo.com/markets/stocks/articles/ypf-3-key-takeaways-long-155821903.html)
+- 12-01 15:55 UTC, Insider Monkey: [Carpenter Technology (CRS) Supplies Specialty Alloys to Casting Producers Rather Than Competing Directly](https://finance.yahoo.com/markets/stocks/articles/carpenter-technology-crs-supplies-specialty-155553588.html)
 - 12-01 15:54 UTC, Yahoo Finance: [Cyber Monday breaks record for biggest online shopping day ever, Adobe says](https://finance.yahoo.com/markets/article/cyber-monday-breaks-record-for-biggest-online-shopping-day-ever-adobe-says-155448703.html)
 - 12-01 15:50 UTC, Insider Monkey: [Curtiss-Wright (CW) Fell in Q3 Despite Strong Results](https://finance.yahoo.com/markets/stocks/articles/curtiss-wright-cw-fell-q3-155029562.html)
-- 12-01 15:45 UTC, Insider Monkey: [Strong Earnings Beat Drove Elastic N.V.’s (ESTC) Outperformance in Q3](https://finance.yahoo.com/markets/stocks/articles/strong-earnings-beat-drove-elastic-154557133.html)
-- 12-01 15:43 UTC, Reuters: [AI stocks rebound, yields rise ahead of jobs data](https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-pause-dollar-supported-020339209.html)
-- 12-01 15:40 UTC, Insider Monkey: [TimesSquare Capital Exited Ionis Pharmaceuticals (IONS) After Key Clinical Failures](https://finance.yahoo.com/healthcare/articles/timessquare-capital-exited-ionis-pharmaceuticals-154055666.html)
 
 ## BTC-USD
 
