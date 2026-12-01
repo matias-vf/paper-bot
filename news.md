@@ -7,8 +7,8 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 - 12-01 18:31 UTC, MT Newswires: [Sector Update: Energy Stocks Rise in Afternoon Trading](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-183111062.html)
 - 12-01 18:11 UTC, MT Newswires: [Exchange-Traded Funds, US Equities Rise After Midday](https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-181159593.html)
 - 12-01 18:06 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-180644805.html)
+- 12-01 17:57 UTC, Barrons.com: [Valero Energy and HF Sinclair Stocks Look Like Bargains After 25% Pullbacks](https://finance.yahoo.com/m/78befebc-6e8a-37d7-b69c-76323239ff63/valero-energy-and-hf-sinclair.html)
 - 12-01 14:23 UTC, MT Newswires: [Sector Update: Energy Stocks Advance Pre-Bell Tuesday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-pre-142322980.html)
-- 12-01 14:10 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-141006365.html)
 
 ## CL=F
 
@@ -27,8 +27,3 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## EURUSD=X
 
-- 12-01 06:50 UTC, FX Empire: [US Dollar Price Forecast: DXY Holds 104.09 Near 20-Month High as EUR/USD, GBP/USD Slip](https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065000775.html)
-- 11-30 07:00 UTC, FX Empire: [EUR/USD Weekly Forecast: Euro Stays Cooked as Hot PCE, Fed Hike Bets Keep 1.0886 in Sight](https://finance.yahoo.com/markets/currencies/articles/eur-usd-weekly-forecast-euro-070000087.html)
-- 11-30 06:58 UTC, FX Empire: [US Dollar Price Forecast: DXY Eyes 104.40 Near 20-Month High as EUR/USD, GBP/USD Slip](https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065831433.html)
-- 11-27 06:43 UTC, FX Empire: [US Dollar Price Forecast: DXY Slips Below 103.86 as EUR/USD, GBP/USD Weigh ECB, BoE](https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-064317496.html)
-- 11-26 06:50 UTC, FX Empire: [US Dollar Price Forecast: Yields Slide, DXY Eyes 104.08 as EUR/USD, GBP/USD Stall](https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-yields-065000519.html)
