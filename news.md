@@ -12,19 +12,19 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-01 19:01 UTC, Yahoo Finance: [Stock market today: Dow, S&P 500, Nasdaq rise as oil prices jump, Jensen Huang testifies in D.C.](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html)
 - 12-01 18:44 UTC, MT Newswires: [Update: US Equity Indexes Rise Amid Soaring Treasury Yields as Communication Services, Technology Gains Boost AI Trade](https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-amid-184428527.html)
 - 12-01 18:31 UTC, MT Newswires: [Sector Update: Energy Stocks Rise in Afternoon Trading](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-183111062.html)
 - 12-01 18:23 UTC, Insider Monkey: [Rising AI App Adoption Drives High-Margin Services Growth for Apple (AAPL)](https://finance.yahoo.com/technology/articles/rising-ai-app-adoption-drives-182328892.html)
 - 12-01 18:15 UTC, Insider Monkey: [ASML Holding (ASML): Can Its EUV Monopoly and Advanced Chip Demand Extend Its Growth Runway?](https://finance.yahoo.com/markets/stocks/articles/asml-holding-asml-euv-monopoly-181523375.html)
-- 12-01 18:15 UTC, Yahoo Finance: [Stock market today: Dow, S&P 500, Nasdaq rise as oil prices jump, Jensen Huang testifies in D.C.](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html)
 
 ## BTC-USD
 
+- 12-01 18:11 UTC, BeInCrypto: [Trump Family’s American Bitcoin Could Get $460M in AI Data Center Deal](https://finance.yahoo.com/markets/crypto/articles/trump-family-american-bitcoin-could-181152641.html)
+- 12-01 18:03 UTC, TheStreet: [To clear debt, Trump Media borrows $450M against Bitcoin](https://finance.yahoo.com/markets/crypto/articles/clear-debt-trump-media-borrows-180318633.html)
+- 12-01 16:28 UTC, The Wall Street Journal: [Trump Brothers-Backed American Bitcoin Surges After Payment Deal](https://finance.yahoo.com/m/1b2c6dab-5ecd-307d-b55b-b5a3200caa42/trump-brothers-backed.html)
 - 12-01 16:07 UTC, 24/7 Wall St.: [Trump Media Just Paid Off All $883.5 Million of Its Notes, Using Its Bitcoin as Collateral](https://finance.yahoo.com/markets/crypto/articles/trump-media-just-paid-off-160753606.html)
-- 12-01 14:37 UTC, Investor's Business Daily: [Robinhood, Coinbase Surge As Bitcoin Dodges Anthropic Bullet](https://finance.yahoo.com/m/e924b8fa-8c8f-30c1-bbbf-3bae386a5eef/robinhood%2C-coinbase-surge-as.html)
-- 12-01 14:22 UTC, CryptoProwl: [Bitcoin ETF Outflows Hit A Record $6.2 Billion In November](https://finance.yahoo.com/markets/crypto/articles/bitcoin-etf-outflows-hit-record-142200328.html)
-- 12-01 09:37 UTC, CCN: [Standard Chartered Sees Bitcoin Bottom as $410M BlackRock ETF Exit Tests $500K Bull Case](https://finance.yahoo.com/markets/crypto/articles/standard-chartered-sees-bitcoin-bottom-093715102.html)
-- 12-01 07:04 UTC, Stocktwits: [BlackRock Says Bitcoin Holders Keep Swapping Coins For IBIT Shares As Fund Bleeds Cash](https://finance.yahoo.com/markets/crypto/articles/blackrock-says-bitcoin-holders-keep-070431726.html)
+- 12-01 15:32 UTC, Investor's Business Daily: [Hut 8 Sparks Rally, Swaps American Bitcoin For $7.2 Bil AI Lease](https://finance.yahoo.com/m/1bfb94fd-1c59-34e7-b3e3-f51aa6274a35/hut-8-sparks-rally%2C-swaps.html)
 
 ## EURUSD=X
 
