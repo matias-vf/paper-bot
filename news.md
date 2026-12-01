@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-01 18:06 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-180644805.html)
 - 12-01 18:04 UTC, Insider Monkey: [Here’s What Pressured Booking Holdings (BKNG) in Q3](https://finance.yahoo.com/markets/stocks/articles/pressured-booking-holdings-bkng-q3-180447435.html)
 - 12-01 17:55 UTC, Reuters: [Oil rises over 4% as demand rebounds, Middle East supply disrupted](https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html)
+- 12-01 17:54 UTC, Insider Monkey: [Expanded 2027 Insurance Coverage for Type 2 Patients Boosts DexCom (DXCM) Outlook](https://finance.yahoo.com/healthcare/articles/expanded-2027-insurance-coverage-type-175442517.html)
 - 12-01 17:53 UTC, Yahoo Finance: [Stock market today: Dow, S&P 500, Nasdaq rise as oil prices jump, Jensen Huang testifies in D.C.](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html)
-- 12-01 17:50 UTC, Insider Monkey: [Strong Revenue Beats and Gemini AI Integration Improved Alphabet’s (GOOGL) Growth Outlook](https://finance.yahoo.com/markets/stocks/articles/strong-revenue-beats-gemini-ai-175032842.html)
-- 12-01 17:46 UTC, Barrons.com: [Stocks Seem Poised for a December Rally. Here’s How to Know Whether They’ll Deliver.](https://finance.yahoo.com/m/96a5c64d-80f4-30e0-ab67-6259a2499d3b/stocks-seem-poised-for-a.html)
 
 ## BTC-USD
 
