@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-01 15:09 UTC, Insider Monkey: [Accelerated Revenue Growth and Margin Expansion Drove Veeva Systems (VEEV) in Q3](https://finance.yahoo.com/markets/stocks/articles/accelerated-revenue-growth-margin-expansion-150948184.html)
 - 12-01 15:00 UTC, Associated Press: [BC-Crude Oil Futures](https://finance.yahoo.com/markets/commodities/articles/bc-crude-oil-futures-150021284.html)
 - 12-01 14:55 UTC, MT Newswires: [Canada Commodities: Oil Prices Rise on Renewed Attacks on Shipping in The Strait of Hormuz](https://finance.yahoo.com/markets/commodities/articles/canada-commodities-oil-prices-rise-145530831.html)
-- 12-01 14:54 UTC, Bloomberg: [US 10-Year Yield Rises Past 5% as Risk Assets Recover, Oil Gains](https://finance.yahoo.com/markets/stocks/articles/us-10-yield-rises-past-145401381.html)
 - 12-01 14:48 UTC, Investor's Business Daily: [Stock Market Today: Dow Extends Gains As Nvidia Jumps Ahead Of Jensen Huang Hearing (Live Coverage)](https://finance.yahoo.com/m/f2e0a298-4338-38d4-9367-cf8d288fe159/stock-market-today%3A-dow.html)
+- 12-01 14:39 UTC, Reuters: [Oil rises over 3% as Mideast disruptions counter supply glut concern](https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html)
+- 12-01 14:23 UTC, MT Newswires: [Sector Update: Energy Stocks Advance Pre-Bell Tuesday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-pre-142322980.html)
 
 ## BTC-USD
 
