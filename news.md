@@ -4,19 +4,19 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## XLE
 
+- 12-01 20:35 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-203526687.html)
 - 12-01 18:31 UTC, MT Newswires: [Sector Update: Energy Stocks Rise in Afternoon Trading](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-183111062.html)
 - 12-01 18:11 UTC, MT Newswires: [Exchange-Traded Funds, US Equities Rise After Midday](https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-181159593.html)
 - 12-01 18:06 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-180644805.html)
 - 12-01 17:57 UTC, Barrons.com: [Valero Energy and HF Sinclair Stocks Look Like Bargains After 25% Pullbacks](https://finance.yahoo.com/m/78befebc-6e8a-37d7-b69c-76323239ff63/valero-energy-and-hf-sinclair.html)
-- 12-01 14:23 UTC, MT Newswires: [Sector Update: Energy Stocks Advance Pre-Bell Tuesday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-pre-142322980.html)
 
 ## CL=F
 
+- 12-01 20:35 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-203526687.html)
 - 12-01 20:26 UTC, Yahoo Finance: [Stock market today: Dow, S&P 500, Nasdaq rise as AI trade rebounds, Jensen Huang testifies in D.C.](https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html)
 - 12-01 20:17 UTC, Reuters: [Dollar rises for fourth day on data, oil prices jump](https://finance.yahoo.com/markets/currencies/articles/dollar-hovers-near-20-month-011956020.html)
 - 12-01 20:04 UTC, Reuters: [Oil rises nearly 5% as demand rebounds, Middle East supply disrupted](https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html)
 - 12-01 20:00 UTC, Associated Press: [BC-OILS](https://finance.yahoo.com/markets/commodities/articles/bc-oils-200017593.html)
-- 12-01 19:17 UTC, BeInCrypto: [Oil Price Surges 5% as Trump Shuts Down Another Iran Deal Prospect](https://finance.yahoo.com/energy/articles/oil-price-surges-5-trump-191702155.html)
 
 ## BTC-USD
 
