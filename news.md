@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-01 17:55 UTC, Reuters: [Oil rises over 4% as demand rebounds, Middle East supply disrupted](https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html)
 - 12-01 17:53 UTC, Yahoo Finance: [Stock market today: Dow, S&P 500, Nasdaq rise as oil prices jump, Jensen Huang testifies in D.C.](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html)
 - 12-01 17:50 UTC, Insider Monkey: [Strong Revenue Beats and Gemini AI Integration Improved Alphabet’s (GOOGL) Growth Outlook](https://finance.yahoo.com/markets/stocks/articles/strong-revenue-beats-gemini-ai-175032842.html)
 - 12-01 17:46 UTC, Barrons.com: [Stocks Seem Poised for a December Rally. Here’s How to Know Whether They’ll Deliver.](https://finance.yahoo.com/m/96a5c64d-80f4-30e0-ab67-6259a2499d3b/stocks-seem-poised-for-a.html)
 - 12-01 17:36 UTC, Insider Monkey: [Early Adoption of Muse AI Assistant Expands Meta Platforms (META) Revenue Beyond Advertising](https://finance.yahoo.com/markets/stocks/articles/early-adoption-muse-ai-assistant-173633923.html)
-- 12-01 17:30 UTC, Reuters: [Banks, commodity shares lift Europe's STOXX 600; inflation data in focus ](https://finance.yahoo.com/markets/world-indices/articles/european-shares-gain-strength-banks-083006927.html)
 
 ## BTC-USD
 
