@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-01 21:53 UTC, Investor's Business Daily: [Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound](https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html)
 - 12-01 21:24 UTC, AFP: [Stocks climb as post-Nvidia tech rebound holds](https://finance.yahoo.com/markets/stocks/articles/most-asian-stocks-rise-traders-021234556.html)
 - 12-01 21:22 UTC, MT Newswires: [TSX Closer: Index Rises for Five Straight Sessions, Nears 35,000 Mark](https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-rises-five-212207860.html)
 - 12-01 21:21 UTC, Associated Press: [How major US stock indexes fared Tuesday 12/1/2026](https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212113359.html)
 - 12-01 21:12 UTC, MT Newswires: [US Equity Markets End Higher Amid Gains in AI-Related Stocks](https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-higher-211258386.html)
-- 12-01 21:02 UTC, Yahoo Finance: [Stock market today: Dow rises, S&P 500 and Nasdaq jump for third day as Nvidia leads AI trade rebound](https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html)
 
 ## BTC-USD
 
