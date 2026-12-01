@@ -13,10 +13,10 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 ## CL=F
 
 - 12-01 10:38 UTC, Reuters: [Oil rises as Mideast disruptions counter supply glut concern](https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html)
+- 12-01 10:36 UTC, MT Newswires: [Tech Strength Prevails on Asian Stock Markets](https://finance.yahoo.com/markets/world-indices/articles/tech-strength-prevails-asian-stock-103638117.html)
 - 12-01 10:30 UTC, Oilprice.com: [Japan’s INPEX Expands Crude Oil Supply Agreement With ADNOC](https://finance.yahoo.com/energy/articles/japan-inpex-expands-crude-oil-103000552.html)
-- 12-01 09:58 UTC, Reuters: [Banks, commodity shares lift Europe's STOXX 600; tech slips as growth concerns linger](https://finance.yahoo.com/markets/world-indices/articles/european-shares-gain-strength-banks-083006927.html)
-- 12-01 09:21 UTC, IntelliNews: [Russia's oil and gas export income to shrink by up to half by 2035 - IEA](https://finance.yahoo.com/energy/articles/russias-oil-gas-export-income-092118988.html)
-- 12-01 08:52 UTC, Investing.com: [FTSE 100 today: Stocks rise as miners gain for third straight session](https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-rise-085208341.html)
+- 12-01 10:21 UTC, InvestorsHub: [Brent and WTI Crude Rise 1.1% as Strait of Hormuz Shipping Incidents Offset Global Oil Surplus Expectations](https://finance.yahoo.com/energy/articles/brent-wti-crude-rise-1-102123969.html)
+- 12-01 10:18 UTC, InvestorsHub: [US Stock Futures Advance Ahead of Nvidia CEO’s Meetings With Lawmakers, Manufacturing Data and Marvell Earnings: Dow Jones, S&P, Nasdaq, Wall Street](https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-advance-ahead-101803668.html)
 
 ## BTC-USD
 
