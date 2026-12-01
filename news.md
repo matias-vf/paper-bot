@@ -12,11 +12,6 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-01 16:14 UTC, Reuters: [Dollar climbs after data as oil prices jump](https://finance.yahoo.com/markets/currencies/articles/dollar-hovers-near-20-month-011956020.html)
-- 12-01 16:05 UTC, Motley Fool: [Looking For a Sector That's Less Volatile Than Energy and Tech? Try This One.](https://finance.yahoo.com/healthcare/articles/looking-sector-thats-less-volatile-160502462.html)
-- 12-01 15:59 UTC, Insider Monkey: [MKS (MKSI) Declined Amid Broad Semiconductor Shift](https://finance.yahoo.com/markets/stocks/articles/mks-mksi-declined-amid-broad-155940655.html)
-- 12-01 15:58 UTC, Motley Fool: [YPF: 3 Key Takeaways for Long-Term Investors](https://finance.yahoo.com/markets/stocks/articles/ypf-3-key-takeaways-long-155821903.html)
-- 12-01 15:55 UTC, Insider Monkey: [Carpenter Technology (CRS) Supplies Specialty Alloys to Casting Producers Rather Than Competing Directly](https://finance.yahoo.com/markets/stocks/articles/carpenter-technology-crs-supplies-specialty-155553588.html)
 
 ## BTC-USD
 
