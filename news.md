@@ -14,9 +14,9 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 - 12-01 16:52 UTC, Yahoo Finance: [Stock market today: Dow, S&P 500, Nasdaq rise as oil prices jump, Jensen Huang testifies in D.C.](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html)
 - 12-01 16:25 UTC, MT Newswires: [Market Chatter: Petrobras to Review Investment Plan Amid Market Volatility](https://finance.yahoo.com/markets/stocks/articles/market-chatter-petrobras-review-investment-162538500.html)
+- 12-01 16:15 UTC, Oilprice.com: [Oil Markets Have Become Dangerously Comfortable With Tanker Attacks](https://finance.yahoo.com/energy/articles/oil-markets-become-dangerously-comfortable-161500348.html)
 - 12-01 16:14 UTC, Reuters: [Dollar climbs after data as oil prices jump](https://finance.yahoo.com/markets/currencies/articles/dollar-hovers-near-20-month-011956020.html)
 - 12-01 16:05 UTC, Motley Fool: [Looking For a Sector That's Less Volatile Than Energy and Tech? Try This One.](https://finance.yahoo.com/healthcare/articles/looking-sector-thats-less-volatile-160502462.html)
-- 12-01 15:59 UTC, Insider Monkey: [MKS (MKSI) Declined Amid Broad Semiconductor Shift](https://finance.yahoo.com/markets/stocks/articles/mks-mksi-declined-amid-broad-155940655.html)
 
 ## BTC-USD
 
