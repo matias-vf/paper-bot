@@ -12,14 +12,15 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-01 15:40 UTC, Insider Monkey: [TimesSquare Capital Exited Ionis Pharmaceuticals (IONS) After Key Clinical Failures](https://finance.yahoo.com/healthcare/articles/timessquare-capital-exited-ionis-pharmaceuticals-154055666.html)
 - 12-01 15:25 UTC, MT Newswires: [S&P/TSX Composite Index Lower Midmorning as Telecom and Utilities Stocks Weigh](https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-lower-152528071.html)
 - 12-01 15:11 UTC, Simply Wall St.: [Did Dividend Hike Just Shift ExxonMobil's (XOM) Investment Narrative?](https://finance.yahoo.com/markets/stocks/articles/did-dividend-hike-just-shift-151109203.html)
 - 12-01 15:09 UTC, Insider Monkey: [Accelerated Revenue Growth and Margin Expansion Drove Veeva Systems (VEEV) in Q3](https://finance.yahoo.com/markets/stocks/articles/accelerated-revenue-growth-margin-expansion-150948184.html)
 - 12-01 15:00 UTC, Associated Press: [BC-Crude Oil Futures](https://finance.yahoo.com/markets/commodities/articles/bc-crude-oil-futures-150021284.html)
-- 12-01 14:55 UTC, MT Newswires: [Canada Commodities: Oil Prices Rise on Renewed Attacks on Shipping in The Strait of Hormuz](https://finance.yahoo.com/markets/commodities/articles/canada-commodities-oil-prices-rise-145530831.html)
 
 ## BTC-USD
 
+- 12-01 15:30 UTC, Associated Press: [BC-Most Active Stocks](https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153018148.html)
 - 12-01 14:37 UTC, Investor's Business Daily: [Robinhood, Coinbase Surge As Bitcoin Dodges Anthropic Bullet](https://finance.yahoo.com/m/e924b8fa-8c8f-30c1-bbbf-3bae386a5eef/robinhood%2C-coinbase-surge-as.html)
 - 12-01 14:22 UTC, CryptoProwl: [Bitcoin ETF Outflows Hit A Record $6.2 Billion In November](https://finance.yahoo.com/markets/crypto/articles/bitcoin-etf-outflows-hit-record-142200328.html)
 - 12-01 09:37 UTC, CCN: [Standard Chartered Sees Bitcoin Bottom as $410M BlackRock ETF Exit Tests $500K Bull Case](https://finance.yahoo.com/markets/crypto/articles/standard-chartered-sees-bitcoin-bottom-093715102.html)
