@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-02 15:13 UTC, MarketBeat: [Macy's Q3 Earnings Call Highlights](https://finance.yahoo.com/markets/stocks/articles/macys-q3-earnings-call-highlights-151346214.html)
 - 12-02 15:00 UTC, Associated Press: [BC-Crude Oil Futures](https://finance.yahoo.com/markets/commodities/articles/bc-crude-oil-futures-150015968.html)
 - 12-02 14:58 UTC, MT Newswires: [Canada Commodities: Crude Oi Extends Gains as Tankers Struck in Strait of Hormuz](https://finance.yahoo.com/markets/commodities/articles/canada-commodities-crude-oi-extends-145813716.html)
 - 12-02 14:58 UTC, The Wall Street Journal: [Tech Rebound Stalls After Jensen Huang’s Testimony](https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-weaken-investors-parse-095000601.html)
 - 12-02 14:27 UTC, Reuters: [Oil extends rally as attacks on Gulf shipping mount](https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html)
+- 12-02 14:22 UTC, MT Newswires: [Sector Update: Energy Stocks Advance Pre-Bell Wednesday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-pre-142230479.html)
 
 ## BTC-USD
 
