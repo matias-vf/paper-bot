@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## XLE
 
+- 12-02 18:11 UTC, MT Newswires: [Exchange-Traded Funds Rise, US Equities Mixed After Midday](https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-rise-us-181112048.html)
 - 12-02 15:10 UTC, 24/7 Wall St.: [The Fed May Try to Shock Markets With a Half-Point Hike. Here’s What Stocks Did After the Last Surprises.](https://finance.yahoo.com/markets/stocks/articles/fed-may-try-shock-markets-151028392.html)
 - 12-02 14:22 UTC, MT Newswires: [Sector Update: Energy Stocks Advance Pre-Bell Wednesday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-pre-142230479.html)
 - 12-02 14:07 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-140707999.html)
 - 12-01 20:59 UTC, MT Newswires: [Sector Update: Energy Stocks Rise Late Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-205930504.html)
-- 12-01 20:35 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-203526687.html)
 
 ## BTC-USD
 
