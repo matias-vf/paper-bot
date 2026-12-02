@@ -13,10 +13,10 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 ## CL=F
 
 - 12-02 10:24 UTC, Investing.com: [Sterling today: Pound steady as firm U.S. rates keep dollar bid](https://finance.yahoo.com/markets/currencies/articles/sterling-today-pound-steady-firm-102409388.html)
-- 12-02 10:13 UTC, InvestorsHub: [Oil Prices Advance as Strait of Hormuz Shipping Attacks Renew Supply Concerns](https://finance.yahoo.com/energy/articles/oil-prices-advance-strait-hormuz-101323459.html)
 - 12-02 10:01 UTC, The Wall Street Journal: [Oil Rises on Middle East Attacks; Surplus Expectations May Limit Gains](https://finance.yahoo.com/m/c6fb053d-bbe6-304e-a09a-b88421960673/oil-rises-on-middle-east.html)
 - 12-02 09:54 UTC, The Wall Street Journal: [Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects](https://finance.yahoo.com/m/bbffa56f-9456-3a85-a5ff-5b0eff4a9897/treasury%2C-eurozone-bond.html)
 - 12-02 09:50 UTC, The Wall Street Journal: [Nasdaq Futures Weaken as Investors Parse Nvidia CEO’s Testimony](https://finance.yahoo.com/m/df13f2dc-9062-323c-8a04-231c20952f96/nasdaq-futures-weaken-as.html)
+- 12-02 09:40 UTC, Insider Monkey: [Delek US (DK) vs. PBF and VLO: Can Diesel Strength and Permian Access Drive a Refining Upside?](https://finance.yahoo.com/energy/articles/delek-us-dk-vs-pbf-094041240.html)
 
 ## BTC-USD
 
