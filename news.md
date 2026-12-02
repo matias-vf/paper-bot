@@ -15,8 +15,8 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 - 12-02 10:39 UTC, Reuters: [Oil prices rise about 1% on shipping attacks in Strait of Hormuz](https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html)
 - 12-02 10:38 UTC, MT Newswires: [Tech Rebound, Higher Oil Bills Churn Asian Stock Markets](https://finance.yahoo.com/markets/world-indices/articles/tech-rebound-higher-oil-bills-103807346.html)
 - 12-02 10:24 UTC, Investing.com: [Sterling today: Pound steady as firm U.S. rates keep dollar bid](https://finance.yahoo.com/markets/currencies/articles/sterling-today-pound-steady-firm-102409388.html)
+- 12-02 10:15 UTC, Zacks: [Stock Market News for Dec 2, 2026](https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-2-101500264.html)
 - 12-02 10:13 UTC, InvestorsHub: [Oil Prices Advance as Strait of Hormuz Shipping Attacks Renew Supply Concerns](https://finance.yahoo.com/energy/articles/oil-prices-advance-strait-hormuz-101323459.html)
-- 12-02 10:01 UTC, The Wall Street Journal: [Oil Rises on Middle East Attacks; Surplus Expectations May Limit Gains](https://finance.yahoo.com/m/c6fb053d-bbe6-304e-a09a-b88421960673/oil-rises-on-middle-east.html)
 
 ## BTC-USD
 
