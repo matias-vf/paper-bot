@@ -12,19 +12,14 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-02 10:39 UTC, Reuters: [Oil prices rise about 1% on shipping attacks in Strait of Hormuz](https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html)
+- 12-02 11:22 UTC, Investor's Business Daily: [Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96](https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures-rise%2C-techs.html)
+- 12-02 11:19 UTC, MT Newswires: [Huang Capitol Hill Show Triggers Tech Slump Pre-Bell; Asia Mixed, Europe Up](https://finance.yahoo.com/technology/articles/huang-capitol-hill-show-triggers-111937247.html)
+- 12-02 11:18 UTC, Reuters: [Oil extends rally as attacks on Gulf shipping mount](https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html)
+- 12-02 11:15 UTC, MT Newswires: [Commerzbank Says Treasuries Remain Under Pressure, US Equity Futures Lower as Oil Prices Continue Rising](https://finance.yahoo.com/economy/policy/articles/commerzbank-says-treasuries-remain-under-111542022.html)
 - 12-02 10:38 UTC, MT Newswires: [Tech Rebound, Higher Oil Bills Churn Asian Stock Markets](https://finance.yahoo.com/markets/world-indices/articles/tech-rebound-higher-oil-bills-103807346.html)
-- 12-02 10:24 UTC, Investing.com: [Sterling today: Pound steady as firm U.S. rates keep dollar bid](https://finance.yahoo.com/markets/currencies/articles/sterling-today-pound-steady-firm-102409388.html)
-- 12-02 10:15 UTC, Zacks: [Stock Market News for Dec 2, 2026](https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-2-101500264.html)
-- 12-02 10:13 UTC, InvestorsHub: [Oil Prices Advance as Strait of Hormuz Shipping Attacks Renew Supply Concerns](https://finance.yahoo.com/energy/articles/oil-prices-advance-strait-hormuz-101323459.html)
 
 ## BTC-USD
 
-- 12-01 21:55 UTC, Investor's Business Daily: [Hut 8 Sparks Rally, Swaps American Bitcoin For $7.2 Bil AI Lease](https://finance.yahoo.com/m/1bfb94fd-1c59-34e7-b3e3-f51aa6274a35/hut-8-sparks-rally%2C-swaps.html)
-- 12-01 21:11 UTC, TheStreet: [BlackRock sees resilient demand despite billions exiting its ETF](https://finance.yahoo.com/markets/crypto/articles/blackrock-sees-resilient-demand-despite-211127158.html)
-- 12-01 21:05 UTC, MT Newswires: [Sector Update: Financial Stocks Mixed Tuesday](https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-mixed-tuesday-210516658.html)
-- 12-01 19:47 UTC, Motley Fool: [Bitcoin Miners Are Chasing AI Money. They Are Also Keeping Their Mining Gear.](https://finance.yahoo.com/markets/crypto/articles/bitcoin-miners-chasing-ai-money-194701032.html)
-- 12-01 19:41 UTC, MT Newswires: [American Bitcoin Shares Jump on Deal Worth Up to $460 Million With Hut 8](https://finance.yahoo.com/markets/crypto/articles/american-bitcoin-shares-jump-deal-194151274.html)
 
 ## EURUSD=X
 
