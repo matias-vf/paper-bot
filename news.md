@@ -12,8 +12,8 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-02 12:53 UTC, Investor's Business Daily: [Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96](https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures-rise%2C-techs.html)
 - 12-02 12:32 UTC, Reuters: [Dollar firm on Fed hike bets, yen at 161 puts Japan intervention in focus](https://finance.yahoo.com/markets/currencies/articles/dollar-holds-near-21-month-023637039.html)
+- 12-02 12:24 UTC, Investor's Business Daily: [Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96](https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures-rise%2C-techs.html)
 - 12-02 12:00 UTC, PR Newswire: [Summit Midstream Corporation Appoints David Grisko as Executive Vice President & President of Gas Pipelines](https://finance.yahoo.com/energy/articles/summit-midstream-corporation-appoints-david-120000375.html)
 - 12-02 11:57 UTC, MT Newswires: [Inflation Outlook Undergirds European Bourses Midday](https://finance.yahoo.com/economy/articles/inflation-outlook-undergirds-european-bourses-115738521.html)
 - 12-02 11:52 UTC, The Wall Street Journal: [Ships Keep Getting Hit at Hormuz, Pushing Oil Prices Up](https://finance.yahoo.com/m/7055b6d4-1342-311d-ad07-0ade01b884d8/ships-keep-getting-hit-at.html)
