@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-02 14:27 UTC, Reuters: [Oil extends rally as attacks on Gulf shipping mount](https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html)
 - 12-02 14:22 UTC, MT Newswires: [Sector Update: Energy Stocks Advance Pre-Bell Wednesday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-pre-142230479.html)
 - 12-02 14:15 UTC, Insider Monkey: [Full Production of Vera Rubin Platform Strengthens NVIDIA Corporation (NVDA)](https://finance.yahoo.com/markets/stocks/articles/full-production-vera-rubin-platform-141554103.html)
 - 12-02 14:07 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-140707999.html)
 - 12-02 13:57 UTC, MT Newswires: [Update: US Equity Futures Mixed Pre-Bell as Traders Assess Lawmakers' Scrutiny on Nvidia](https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mixed-pre-135721891.html)
-- 12-02 13:52 UTC, Investing.com: [Gulf oil exports inch down in November amid tanker attacks - Reuters](https://finance.yahoo.com/energy/articles/gulf-oil-exports-inch-down-135236478.html)
 
 ## BTC-USD
 
