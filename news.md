@@ -16,7 +16,7 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 - 12-02 06:06 UTC, Benzinga Prediction Markets: [Stock Market: Will S&P 500 Open Up or Down Today?](https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-060601932.html)
 - 12-02 05:23 UTC, The Wall Street Journal: [Asian Equities Off Their Highs After Nvidia CEO’s Testimony](https://finance.yahoo.com/m/0a60b2fa-2b6c-3990-b9a8-cb4541bb7328/asian-equities-off-their.html)
 - 12-02 05:21 UTC, Investing.com: [Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels](https://finance.yahoo.com/markets/currencies/articles/asia-fx-weakens-yen-above-052119303.html)
-- 12-02 04:33 UTC, Associated Press: [Asian stocks are mixed after a tech-led rebound on Wall Street](https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-tech-043317176.html)
+- 12-02 04:33 UTC, Associated Press: [Asian stocks mostly rise after a tech-led rebound on Wall Street](https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-tech-043317176.html)
 
 ## BTC-USD
 
