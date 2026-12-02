@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-02 09:40 UTC, Insider Monkey: [Delek US (DK) vs. PBF and VLO: Can Diesel Strength and Permian Access Drive a Refining Upside?](https://finance.yahoo.com/energy/articles/delek-us-dk-vs-pbf-094041240.html)
 - 12-02 09:12 UTC, MT Newswires: [ExxonMobil Issues 2027 Oil Production Outlook](https://finance.yahoo.com/energy/articles/exxonmobil-issues-2027-oil-production-091255925.html)
 - 12-02 09:10 UTC, Simply Wall St.: [3 Indian Growth Stocks With Up To 105% Earnings Growth](https://finance.yahoo.com/markets/stocks/articles/3-indian-growth-stocks-105-091002818.html)
 - 12-02 08:50 UTC, Investing.com: [FTSE 100 today: Stocks edge up as miners extend run to fourth session](https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-edge-085009162.html)
 - 12-02 08:10 UTC, The Wall Street Journal: [French, Belgian Bonds Outperform Amid Light Selloff in Eurozone Bonds](https://finance.yahoo.com/m/3df3d8b1-6b8c-3934-b53c-7297b4b13a79/french%2C-belgian-bonds.html)
+- 12-02 08:05 UTC, Reuters: [Oil prices rise about 1% on shipping attacks in Strait of Hormuz](https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html)
 
 ## BTC-USD
 
