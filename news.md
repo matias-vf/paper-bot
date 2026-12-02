@@ -12,11 +12,6 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-02 02:55 UTC, Investor's Business Daily: [Dow Jones Futures: Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96](https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-techs-fall.html)
-- 12-02 02:21 UTC, Reuters: [Oil prices extend gains on shipping attacks in Strait of Hormuz](https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html)
-- 12-02 01:39 UTC, Yahoo Finance: [Stock market today: Legendary investor Warren Buffett dies at age 96](https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html)
-- 12-02 01:28 UTC, The Wall Street Journal: [Oil Rises Amid Ongoing Middle East Tensions](https://finance.yahoo.com/m/c6fb053d-bbe6-304e-a09a-b88421960673/oil-rises-amid-ongoing-middle.html)
-- 12-02 00:41 UTC, 24/7 Wall St.: [Iraq Helped Found OPEC in 1960 and Is Now Reportedly Weighing an Exit. For a 76-Year-Old Heating With Oil, Every $10 a Barrel Is $100 a Winter](https://finance.yahoo.com/energy/articles/iraq-helped-found-opec-1960-004100367.html)
 
 ## BTC-USD
 
