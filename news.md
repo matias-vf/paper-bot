@@ -7,8 +7,8 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 - 12-02 15:32 UTC, MT Newswires: [S&P/TSX Composite Index Jumps in Mid-Morning Trading; Healthcare, Energy Sectors Lead Gains](https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-jumps-153210562.html)
 - 12-02 15:26 UTC, Investing.com: [Poland holds benchmark rate at 3.75%, pushing tightening debate into next year](https://finance.yahoo.com/economy/policy/articles/poland-holds-benchmark-rate-3-152657199.html)
 - 12-02 15:12 UTC, Simply Wall St.: [Which ETFs Really Separate Oil And Gas Exposure From Tanker Risk?](https://finance.yahoo.com/markets/commodities/articles/etfs-really-separate-oil-gas-151241038.html)
+- 12-02 15:04 UTC, The Wall Street Journal: [U.S. Natural Gas Futures Extend Gains](https://finance.yahoo.com/m/f4f7f809-ef4f-37d3-ad93-a2156a39c290/u.s.-natural-gas-futures.html)
 - 12-02 15:00 UTC, Associated Press: [BC-Crude Oil Futures](https://finance.yahoo.com/markets/commodities/articles/bc-crude-oil-futures-150015968.html)
-- 12-02 14:58 UTC, MT Newswires: [Canada Commodities: Crude Oi Extends Gains as Tankers Struck in Strait of Hormuz](https://finance.yahoo.com/markets/commodities/articles/canada-commodities-crude-oi-extends-145813716.html)
 
 ## XLE
 
