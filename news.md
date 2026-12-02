@@ -4,11 +4,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-02 19:35 UTC, MT Newswires: [Daily Roundup of Key US Economic Data for Dec. 2](https://finance.yahoo.com/economy/articles/daily-roundup-key-us-economic-193510589.html)
 - 12-02 18:55 UTC, MT Newswires: [Update: US Equity Indexes Mixed Amid Rotation Into Defensive Sectors While Treasury Yields Rise With Crude Oil](https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-amid-185547818.html)
 - 12-02 18:52 UTC, MT Newswires: [Sector Update: Energy Stocks Higher in Afternoon Trading](https://finance.yahoo.com/energy/articles/sector-energy-stocks-higher-afternoon-185200276.html)
 - 12-02 18:47 UTC, 24/7 Wall St.: [Want $6,700 In Passive Income? Invest $50,000 In Each of These 4 Dividend Stocks](https://finance.yahoo.com/markets/stocks/articles/want-6-700-passive-income-184711434.html)
 - 12-02 18:36 UTC, IntelliNews: [EU-Mercosur deal's early gains flow south as Europe waits its turn](https://finance.yahoo.com/economy/policy/articles/eu-mercosur-deals-early-gains-183622812.html)
-- 12-02 18:29 UTC, The Wall Street Journal: [See How Exxon Is Revamping Its Biggest Refinery to Make More Diesel](https://finance.yahoo.com/m/acccabd2-ecf7-34f1-85fd-bb07f55f7d18/see-how-exxon-is-revamping.html)
 
 ## XLE
 
