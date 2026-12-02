@@ -4,11 +4,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-02 15:51 UTC, The Wall Street Journal: [Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects](https://finance.yahoo.com/economy/policy/articles/treasury-eurozone-bond-yields-rise-095400589.html)
 - 12-02 15:38 UTC, Trefis: [Gas, Beef, Coffee: Prices Most Likely To Fall Next](https://finance.yahoo.com/economy/articles/gas-beef-coffee-prices-most-153835421.html)
 - 12-02 15:34 UTC, Investing.com: [Goldman lifts Phillips 66 to Buy, cuts Marathon Petroleum to Neutral](https://finance.yahoo.com/markets/stocks/articles/goldman-lifts-phillips-66-buy-153418131.html)
 - 12-02 15:32 UTC, MT Newswires: [S&P/TSX Composite Index Jumps in Mid-Morning Trading; Healthcare, Energy Sectors Lead Gains](https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-jumps-153210562.html)
 - 12-02 15:26 UTC, Investing.com: [Poland holds benchmark rate at 3.75%, pushing tightening debate into next year](https://finance.yahoo.com/economy/policy/articles/poland-holds-benchmark-rate-3-152657199.html)
-- 12-02 15:12 UTC, Simply Wall St.: [Which ETFs Really Separate Oil And Gas Exposure From Tanker Risk?](https://finance.yahoo.com/markets/commodities/articles/etfs-really-separate-oil-gas-151241038.html)
 
 ## XLE
 
