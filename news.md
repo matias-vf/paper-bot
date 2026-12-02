@@ -4,19 +4,14 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## XLE
 
-- 12-01 20:59 UTC, MT Newswires: [Sector Update: Energy Stocks Rise Late Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-205930504.html)
-- 12-01 20:35 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-203526687.html)
-- 12-01 18:31 UTC, MT Newswires: [Sector Update: Energy Stocks Rise in Afternoon Trading](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-183111062.html)
-- 12-01 18:11 UTC, MT Newswires: [Exchange-Traded Funds, US Equities Rise After Midday](https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-181159593.html)
-- 12-01 18:06 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-180644805.html)
 
 ## CL=F
 
+- 12-02 04:33 UTC, Associated Press: [Asian stocks mostly rise after a tech-led rebound on Wall Street](https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-tech-043317176.html)
 - 12-02 04:24 UTC, Reuters: [Oil prices extend gains on shipping attacks in Strait of Hormuz](https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html)
 - 12-02 04:07 UTC, Investor's Business Daily: [Dow Jones Futures: Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96](https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-techs-fall.html)
 - 12-02 02:50 UTC, The Wall Street Journal: [JGB Yields Rise Across Curve as Chip Stocks Jump](https://finance.yahoo.com/m/3df3d8b1-6b8c-3934-b53c-7297b4b13a79/jgb-yields-rise-across-curve.html)
 - 12-02 02:16 UTC, The Wall Street Journal: [Asian Equities Climb as AI Optimism Persists](https://finance.yahoo.com/m/0a60b2fa-2b6c-3990-b9a8-cb4541bb7328/asian-equities-climb-as-ai.html)
-- 12-02 01:39 UTC, Yahoo Finance: [Stock market today: Legendary investor Warren Buffett dies at age 96](https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html)
 
 ## BTC-USD
 
