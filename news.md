@@ -4,11 +4,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-02 20:39 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-203927847.html)
 - 12-02 20:37 UTC, CNW Group: [Volatility Drops as Small Caps and Chipmakers Lead Midweek Advance](https://finance.yahoo.com/news/volatility-drops-small-caps-chipmakers-203700091.html)
 - 12-02 20:33 UTC, Reuters: [Oil extends rally as mounting attacks on Gulf shipping raise supply concerns](https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html)
 - 12-02 20:12 UTC, Simply Wall St.: [Graham And 2 Nuclear Stocks To Watch](https://finance.yahoo.com/energy/articles/graham-2-nuclear-stocks-watch-201231768.html)
 - 12-02 20:00 UTC, Associated Press: [BC-OILS](https://finance.yahoo.com/markets/commodities/articles/bc-oils-200016097.html)
+- 12-02 19:51 UTC, Reuters: [Dollar gains on Fed expectations, yen eyed for intervention](https://finance.yahoo.com/markets/currencies/articles/dollar-holds-near-21-month-023637039.html)
 
 ## XLE
 
