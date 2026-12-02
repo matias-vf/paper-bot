@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-02 08:50 UTC, Investing.com: [FTSE 100 today: Stocks edge up as miners extend run to fourth session](https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-edge-085009162.html)
+- 12-02 08:10 UTC, The Wall Street Journal: [French, Belgian Bonds Outperform Amid Light Selloff in Eurozone Bonds](https://finance.yahoo.com/m/3df3d8b1-6b8c-3934-b53c-7297b4b13a79/french%2C-belgian-bonds.html)
 - 12-02 08:05 UTC, Reuters: [Oil prices rise about 1% on shipping attacks in Strait of Hormuz](https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html)
+- 12-02 08:00 UTC, Oilprice.com: [Kenya Launches Oil Production After Nearly 15 Years of Waiting](https://finance.yahoo.com/energy/articles/kenya-launches-oil-production-nearly-080000224.html)
 - 12-02 07:33 UTC, Stocktwits: [Oil Market Midweek Wrap: Brent Rises Above $95, OPEC Delays 2027 Production Numbers, ExxonMobil To Boost Upstream Production](https://finance.yahoo.com/energy/articles/oil-market-midweek-wrap-brent-073315583.html)
-- 12-02 07:24 UTC, Zacks: [Zacks.com featured highlights include Stride, Teradata and StandardAero](https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-stride-072400039.html)
-- 12-02 06:30 UTC, Oilprice.com: [Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports](https://finance.yahoo.com/energy/articles/oil-prices-climb-iran-intensifies-063000043.html)
-- 12-02 06:06 UTC, Benzinga Prediction Markets: [Stock Market: Will S&P 500 Open Up or Down Today?](https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-060601932.html)
 
 ## BTC-USD
 
