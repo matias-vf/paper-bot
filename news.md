@@ -4,19 +4,19 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-02 18:55 UTC, MT Newswires: [Update: US Equity Indexes Mixed Amid Rotation Into Defensive Sectors While Treasury Yields Rise With Crude Oil](https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-amid-185547818.html)
-- 12-02 18:52 UTC, MT Newswires: [Sector Update: Energy Stocks Higher in Afternoon Trading](https://finance.yahoo.com/energy/articles/sector-energy-stocks-higher-afternoon-185200276.html)
 - 12-02 18:47 UTC, 24/7 Wall St.: [Want $6,700 In Passive Income? Invest $50,000 In Each of These 4 Dividend Stocks](https://finance.yahoo.com/markets/stocks/articles/want-6-700-passive-income-184711434.html)
 - 12-02 18:36 UTC, IntelliNews: [EU-Mercosur deal's early gains flow south as Europe waits its turn](https://finance.yahoo.com/economy/policy/articles/eu-mercosur-deals-early-gains-183622812.html)
 - 12-02 18:22 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-182201597.html)
+- 12-02 17:47 UTC, Insider Monkey: [Strong Demand and Bookings Momentum Drove Nutanix (NTNX) in Q3](https://finance.yahoo.com/markets/stocks/articles/strong-demand-bookings-momentum-drove-174701828.html)
+- 12-02 17:38 UTC, Insider Monkey: [Transitory Headwinds Give Way to Stronger Earnings Growth for NRG Energy (NRG)](https://finance.yahoo.com/markets/stocks/articles/transitory-headwinds-way-stronger-earnings-173857379.html)
 
 ## XLE
 
-- 12-02 18:52 UTC, MT Newswires: [Sector Update: Energy Stocks Higher in Afternoon Trading](https://finance.yahoo.com/energy/articles/sector-energy-stocks-higher-afternoon-185200276.html)
 - 12-02 18:22 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-182201597.html)
 - 12-02 18:11 UTC, MT Newswires: [Exchange-Traded Funds Rise, US Equities Mixed After Midday](https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-rise-us-181112048.html)
 - 12-02 15:10 UTC, 24/7 Wall St.: [The Fed May Try to Shock Markets With a Half-Point Hike. Here’s What Stocks Did After the Last Surprises.](https://finance.yahoo.com/markets/stocks/articles/fed-may-try-shock-markets-151028392.html)
 - 12-02 14:22 UTC, MT Newswires: [Sector Update: Energy Stocks Advance Pre-Bell Wednesday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-pre-142230479.html)
+- 12-02 14:07 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-140707999.html)
 
 ## BTC-USD
 
