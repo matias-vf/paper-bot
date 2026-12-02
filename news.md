@@ -7,8 +7,8 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 - 12-02 16:14 UTC, Reuters: [Oil extends rally as mounting attacks on Gulf shipping raise supply concerns](https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html)
 - 12-02 16:09 UTC, Reuters: [Dollar edges up on Fed hike expectations, yen breach of 161 puts intervention in focus](https://finance.yahoo.com/markets/currencies/articles/dollar-holds-near-21-month-023637039.html)
 - 12-02 15:51 UTC, The Wall Street Journal: [Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects](https://finance.yahoo.com/economy/policy/articles/treasury-eurozone-bond-yields-rise-095400589.html)
+- 12-02 15:39 UTC, Oilprice.com: [Oil Prices Climb Despite Crude Inventory Build](https://finance.yahoo.com/energy/articles/oil-prices-climb-despite-crude-153900934.html)
 - 12-02 15:38 UTC, Trefis: [Gas, Beef, Coffee: Prices Most Likely To Fall Next](https://finance.yahoo.com/economy/articles/gas-beef-coffee-prices-most-153835421.html)
-- 12-02 15:34 UTC, Investing.com: [Goldman lifts Phillips 66 to Buy, cuts Marathon Petroleum to Neutral](https://finance.yahoo.com/markets/stocks/articles/goldman-lifts-phillips-66-buy-153418131.html)
 
 ## XLE
 
