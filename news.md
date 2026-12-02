@@ -12,7 +12,7 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-02 00:14 UTC, Investor's Business Daily: [Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound; Warren Buffett Dies](https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html)
+- 12-02 00:27 UTC, Investor's Business Daily: [Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound; Warren Buffett Dies](https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html)
 - 12-01 23:42 UTC, Yahoo Finance: [Stock market today: Legendary investor Warren Buffett dies at age 96](https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html)
 - 12-01 22:14 UTC, MT Newswires: [Update: US Equity Indexes Rise as Communication Services, Technology Boost AI Trade; Treasury Yields Surge With Crude Oil](https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-communication-221403740.html)
 - 12-01 22:02 UTC, The Wall Street Journal: [Energy & Utilities Roundup: Market Talk](https://finance.yahoo.com/m/7eceab0c-bb7e-3de5-879b-d2a1656b2dc1/energy-%26-utilities-roundup%3A.html)
