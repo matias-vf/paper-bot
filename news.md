@@ -15,8 +15,8 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 - 12-02 12:09 UTC, Investor's Business Daily: [Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96](https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures-rise%2C-techs.html)
 - 12-02 12:00 UTC, PR Newswire: [Summit Midstream Corporation Appoints David Grisko as Executive Vice President & President of Gas Pipelines](https://finance.yahoo.com/energy/articles/summit-midstream-corporation-appoints-david-120000375.html)
 - 12-02 11:57 UTC, MT Newswires: [Inflation Outlook Undergirds European Bourses Midday](https://finance.yahoo.com/economy/articles/inflation-outlook-undergirds-european-bourses-115738521.html)
-- 12-02 11:52 UTC, The Wall Street Journal: [Ships Keep Getting Hit at Hormuz, Pushing Oil Prices Up](https://finance.yahoo.com/m/7055b6d4-1342-311d-ad07-0ade01b884d8/ships-keep-getting-hit-at.html)
 - 12-02 11:19 UTC, MT Newswires: [Huang Capitol Hill Show Triggers Tech Slump Pre-Bell; Asia Mixed, Europe Up](https://finance.yahoo.com/technology/articles/huang-capitol-hill-show-triggers-111937247.html)
+- 12-02 11:18 UTC, Reuters: [Oil extends rally as attacks on Gulf shipping mount](https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html)
 
 ## BTC-USD
 
