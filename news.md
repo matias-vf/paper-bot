@@ -13,10 +13,10 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 ## CL=F
 
 - 12-02 10:24 UTC, Investing.com: [Sterling today: Pound steady as firm U.S. rates keep dollar bid](https://finance.yahoo.com/markets/currencies/articles/sterling-today-pound-steady-firm-102409388.html)
+- 12-02 10:01 UTC, The Wall Street Journal: [Oil Rises on Middle East Attacks; Surplus Expectations May Limit Gains](https://finance.yahoo.com/m/c6fb053d-bbe6-304e-a09a-b88421960673/oil-rises-on-middle-east.html)
+- 12-02 09:54 UTC, The Wall Street Journal: [Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects](https://finance.yahoo.com/m/bbffa56f-9456-3a85-a5ff-5b0eff4a9897/treasury%2C-eurozone-bond.html)
+- 12-02 09:50 UTC, The Wall Street Journal: [Nasdaq Futures Weaken as Investors Parse Nvidia CEO’s Testimony](https://finance.yahoo.com/m/df13f2dc-9062-323c-8a04-231c20952f96/nasdaq-futures-weaken-as.html)
 - 12-02 09:40 UTC, Insider Monkey: [Delek US (DK) vs. PBF and VLO: Can Diesel Strength and Permian Access Drive a Refining Upside?](https://finance.yahoo.com/energy/articles/delek-us-dk-vs-pbf-094041240.html)
-- 12-02 09:12 UTC, MT Newswires: [ExxonMobil Issues 2027 Oil Production Outlook](https://finance.yahoo.com/energy/articles/exxonmobil-issues-2027-oil-production-091255925.html)
-- 12-02 09:10 UTC, Simply Wall St.: [3 Indian Growth Stocks With Up To 105% Earnings Growth](https://finance.yahoo.com/markets/stocks/articles/3-indian-growth-stocks-105-091002818.html)
-- 12-02 08:50 UTC, Investing.com: [FTSE 100 today: Stocks edge up as miners extend run to fourth session](https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-edge-085009162.html)
 
 ## BTC-USD
 
