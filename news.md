@@ -4,19 +4,19 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## XLE
 
+- 12-02 14:07 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-140707999.html)
 - 12-01 20:59 UTC, MT Newswires: [Sector Update: Energy Stocks Rise Late Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-205930504.html)
 - 12-01 20:35 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-203526687.html)
 - 12-01 18:31 UTC, MT Newswires: [Sector Update: Energy Stocks Rise in Afternoon Trading](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-183111062.html)
 - 12-01 18:11 UTC, MT Newswires: [Exchange-Traded Funds, US Equities Rise After Midday](https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-181159593.html)
-- 12-01 18:06 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-180644805.html)
 
 ## CL=F
 
+- 12-02 14:15 UTC, Insider Monkey: [Full Production of Vera Rubin Platform Strengthens NVIDIA Corporation (NVDA)](https://finance.yahoo.com/markets/stocks/articles/full-production-vera-rubin-platform-141554103.html)
+- 12-02 14:07 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-140707999.html)
 - 12-02 13:57 UTC, MT Newswires: [Update: US Equity Futures Mixed Pre-Bell as Traders Assess Lawmakers' Scrutiny on Nvidia](https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mixed-pre-135721891.html)
 - 12-02 13:52 UTC, Investing.com: [Gulf oil exports inch down in November amid tanker attacks - Reuters](https://finance.yahoo.com/energy/articles/gulf-oil-exports-inch-down-135236478.html)
 - 12-02 13:50 UTC, Investor's Business Daily: [ADP Jobs Report Is Solid As Fed, Oil Worries Test S&P 500 Rally](https://finance.yahoo.com/m/f67eed72-f83d-372c-a193-126e61903ce1/adp-jobs-report-is-solid-as.html)
-- 12-02 13:46 UTC, CNW Group: [At 13.99 Million Barrels a Day, U.S. Crude Output Edged Up in September](https://finance.yahoo.com/news/13-99-million-barrels-day-134600008.html)
-- 12-02 13:45 UTC, Stocktwits: [Jamie Dimon Urges More Caution On Risk Amid 'Very Complex Environment' Of Wars, Oil, Deficits](https://finance.yahoo.com/economy/policy/articles/jamie-dimon-urges-more-caution-134505519.html)
 
 ## BTC-USD
 
