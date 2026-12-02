@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-02 13:29 UTC, Reuters: [Oil extends rally as attacks on Gulf shipping mount](https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html)
 - 12-02 13:20 UTC, Euronews: [Kenya joins oil-producing nations as commercial output begins](https://finance.yahoo.com/energy/articles/kenya-joins-oil-producing-nations-132035659.html)
 - 12-02 13:17 UTC, The Wall Street Journal: [Nasdaq Futures Weaken as Investors Parse Nvidia CEO’s Testimony](https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-weaken-investors-parse-095000601.html)
 - 12-02 13:15 UTC, Investor's Business Daily: [Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96](https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures-rise%2C-techs.html)
 - 12-02 13:08 UTC, Investing.com: [TSX futures climb amid bank earnings, firmer commodity prices](https://finance.yahoo.com/markets/stocks/articles/tsx-futures-climb-amid-bank-130809308.html)
-- 12-02 12:32 UTC, Reuters: [Dollar firm on Fed hike bets, yen at 161 puts Japan intervention in focus](https://finance.yahoo.com/markets/currencies/articles/dollar-holds-near-21-month-023637039.html)
 
 ## BTC-USD
 
