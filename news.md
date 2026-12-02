@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-02 22:13 UTC, Simply Wall St.: [3 US Bank Stocks That Could Hold Up Better With The Dollar Near 5%](https://finance.yahoo.com/markets/stocks/articles/3-us-bank-stocks-could-221323594.html)
+- 12-02 22:13 UTC, Simply Wall St.: [Are Earnings Upgrades Altering The Investment Case For Valero Energy Stock (VLO)?](https://finance.yahoo.com/markets/stocks/articles/earnings-upgrades-altering-investment-case-221300931.html)
+- 12-02 21:56 UTC, The Wall Street Journal: [Energy & Utilities Roundup: Market Talk](https://finance.yahoo.com/m/98f06b3c-0a5e-352a-aba8-42ea08f88f65/energy-%26-utilities-roundup%3A.html)
 - 12-02 21:25 UTC, Associated Press: [How major US stock indexes fared Wednesday 12/2/2026](https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212554240.html)
 - 12-02 21:17 UTC, MT Newswires: [TSX Closer: Index Surges Above 35,000 As Healthcare, Technology and Financial Stocks Advance](https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-surges-above-211759785.html)
-- 12-02 21:13 UTC, Simply Wall St.: [Which Funds With Oil And Gas Exposure Fit The Iran Oil Risk?](https://finance.yahoo.com/energy/articles/funds-oil-gas-exposure-fit-211339435.html)
-- 12-02 21:11 UTC, MT Newswires: [US Equity Markets Mixed Amid Rising Government Bond Yields, Crude Oil Prices](https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-mixed-amid-211111074.html)
-- 12-02 21:06 UTC, MT Newswires: [Sector Update: Energy Stocks Rise Wednesday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-wednesday-210618016.html)
 
 ## XLE
 
