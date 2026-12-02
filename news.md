@@ -4,11 +4,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-02 18:47 UTC, 24/7 Wall St.: [Want $6,700 In Passive Income? Invest $50,000 In Each of These 4 Dividend Stocks](https://finance.yahoo.com/markets/stocks/articles/want-6-700-passive-income-184711434.html)
 - 12-02 18:36 UTC, IntelliNews: [EU-Mercosur deal's early gains flow south as Europe waits its turn](https://finance.yahoo.com/economy/policy/articles/eu-mercosur-deals-early-gains-183622812.html)
 - 12-02 18:22 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-182201597.html)
 - 12-02 17:47 UTC, Insider Monkey: [Strong Demand and Bookings Momentum Drove Nutanix (NTNX) in Q3](https://finance.yahoo.com/markets/stocks/articles/strong-demand-bookings-momentum-drove-174701828.html)
 - 12-02 17:38 UTC, Insider Monkey: [Transitory Headwinds Give Way to Stronger Earnings Growth for NRG Energy (NRG)](https://finance.yahoo.com/markets/stocks/articles/transitory-headwinds-way-stronger-earnings-173857379.html)
-- 12-02 17:31 UTC, Insider Monkey: [Jabil (JBL) Declined in Q3 Despite a Favorable Earnings Report](https://finance.yahoo.com/markets/stocks/articles/jabil-jbl-declined-q3-despite-173123612.html)
 
 ## XLE
 
