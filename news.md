@@ -4,11 +4,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-02 21:06 UTC, MT Newswires: [Sector Update: Energy Stocks Rise Wednesday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-wednesday-210618016.html)
 - 12-02 20:51 UTC, The Wall Street Journal: [Treasury Yields Remain Elevated as Labor Data Comes In](https://finance.yahoo.com/m/3df3d8b1-6b8c-3934-b53c-7297b4b13a79/treasury-yields-remain.html)
 - 12-02 20:39 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-203927847.html)
 - 12-02 20:37 UTC, CNW Group: [Volatility Drops as Small Caps and Chipmakers Lead Midweek Advance](https://finance.yahoo.com/news/volatility-drops-small-caps-chipmakers-203700091.html)
 - 12-02 20:33 UTC, Reuters: [Oil extends rally as mounting attacks on Gulf shipping raise supply concerns](https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html)
+- 12-02 20:33 UTC, The Wall Street Journal: [Dollar Rises to 21-Month High as Fed Rate-Rise Bets Ramp Up](https://finance.yahoo.com/m/22fbf5eb-4f78-34c9-8f90-4c648f4f359b/dollar-rises-to-21-month-high.html)
 
 ## XLE
 
