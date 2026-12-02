@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-02 08:05 UTC, Reuters: [Oil prices rise about 1% on shipping attacks in Strait of Hormuz](https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html)
 - 12-02 07:33 UTC, Stocktwits: [Oil Market Midweek Wrap: Brent Rises Above $95, OPEC Delays 2027 Production Numbers, ExxonMobil To Boost Upstream Production](https://finance.yahoo.com/energy/articles/oil-market-midweek-wrap-brent-073315583.html)
 - 12-02 06:30 UTC, Oilprice.com: [Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports](https://finance.yahoo.com/energy/articles/oil-prices-climb-iran-intensifies-063000043.html)
 - 12-02 06:06 UTC, Benzinga Prediction Markets: [Stock Market: Will S&P 500 Open Up or Down Today?](https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-060601932.html)
 - 12-02 05:23 UTC, The Wall Street Journal: [Asian Equities Off Their Highs After Nvidia CEO’s Testimony](https://finance.yahoo.com/m/0a60b2fa-2b6c-3990-b9a8-cb4541bb7328/asian-equities-off-their.html)
-- 12-02 05:21 UTC, Investing.com: [Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels](https://finance.yahoo.com/markets/currencies/articles/asia-fx-weakens-yen-above-052119303.html)
 
 ## BTC-USD
 
