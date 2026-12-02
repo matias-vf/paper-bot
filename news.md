@@ -4,11 +4,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-02 20:12 UTC, Simply Wall St.: [Graham And 2 Nuclear Stocks To Watch](https://finance.yahoo.com/energy/articles/graham-2-nuclear-stocks-watch-201231768.html)
 - 12-02 20:00 UTC, Associated Press: [BC-OILS](https://finance.yahoo.com/markets/commodities/articles/bc-oils-200016097.html)
 - 12-02 19:51 UTC, Reuters: [Dollar gains on Fed expectations, yen eyed for intervention](https://finance.yahoo.com/markets/currencies/articles/dollar-holds-near-21-month-023637039.html)
 - 12-02 19:47 UTC, 24/7 Wall St.: [3 Energy Dividend Stocks That Cover Everything From the Wellhead to the Electric Meter](https://finance.yahoo.com/energy/articles/3-energy-dividend-stocks-cover-194713831.html)
 - 12-02 19:44 UTC, Investor's Business Daily: [Stock Market Today: Nasdaq Pressured Amid Nvidia Investigation; Medical Stock Vaults Higher (Live Coverage)](https://finance.yahoo.com/m/d067d4ee-72f9-3b9e-ae66-71dfd0b6b0c8/stock-market-today%3A-nasdaq.html)
+- 12-02 19:35 UTC, MT Newswires: [Daily Roundup of Key US Economic Data for Dec. 2](https://finance.yahoo.com/economy/articles/daily-roundup-key-us-economic-193510589.html)
 
 ## XLE
 
