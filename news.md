@@ -4,11 +4,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-02 17:31 UTC, Insider Monkey: [Jabil (JBL) Declined in Q3 Despite a Favorable Earnings Report](https://finance.yahoo.com/markets/stocks/articles/jabil-jbl-declined-q3-despite-173123612.html)
+- 12-02 17:23 UTC, Insider Monkey: [Renaissance Investment Management Sold Copart (CPRT) Amid Rising Competition](https://finance.yahoo.com/markets/stocks/articles/renaissance-investment-management-sold-copart-172339656.html)
 - 12-02 17:18 UTC, Insider Monkey: [Does Autodesk (ADSK) Offer a Compelling Valuation Opportunity?](https://finance.yahoo.com/markets/stocks/articles/does-autodesk-adsk-offer-compelling-171823933.html)
 - 12-02 17:09 UTC, Insider Monkey: [Competition Concerns Weighed on AppLovin’s (APP) Performance in Q3](https://finance.yahoo.com/markets/stocks/articles/competition-concerns-weighed-applovin-app-170906490.html)
 - 12-02 16:14 UTC, Reuters: [Oil extends rally as mounting attacks on Gulf shipping raise supply concerns](https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html)
-- 12-02 16:09 UTC, Reuters: [Dollar edges up on Fed hike expectations, yen breach of 161 puts intervention in focus](https://finance.yahoo.com/markets/currencies/articles/dollar-holds-near-21-month-023637039.html)
-- 12-02 16:06 UTC, The Wall Street Journal: [U.S. Crude Oil Stockpiles Extend Build to Four Weeks](https://finance.yahoo.com/m/b3466744-8506-3132-a27c-ae5a601d0ca2/u.s.-crude-oil-stockpiles.html)
 
 ## XLE
 
