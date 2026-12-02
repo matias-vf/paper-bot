@@ -16,7 +16,7 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 - 12-02 11:19 UTC, MT Newswires: [Huang Capitol Hill Show Triggers Tech Slump Pre-Bell; Asia Mixed, Europe Up](https://finance.yahoo.com/technology/articles/huang-capitol-hill-show-triggers-111937247.html)
 - 12-02 11:18 UTC, Reuters: [Oil extends rally as attacks on Gulf shipping mount](https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html)
 - 12-02 11:15 UTC, MT Newswires: [Commerzbank Says Treasuries Remain Under Pressure, US Equity Futures Lower as Oil Prices Continue Rising](https://finance.yahoo.com/economy/policy/articles/commerzbank-says-treasuries-remain-under-111542022.html)
-- 12-02 10:38 UTC, MT Newswires: [Tech Rebound, Higher Oil Bills Churn Asian Stock Markets](https://finance.yahoo.com/markets/world-indices/articles/tech-rebound-higher-oil-bills-103807346.html)
+- 12-02 11:10 UTC, Simply Wall St.: [What Is Shell (LSE:SHEL) Signaling With Vito And Baytown Expansion?](https://finance.yahoo.com/energy/articles/shell-lse-shel-signaling-vito-111043219.html)
 
 ## BTC-USD
 
