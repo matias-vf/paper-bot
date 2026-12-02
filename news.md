@@ -12,19 +12,19 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-02 13:52 UTC, Investing.com: [Gulf oil exports inch down in November amid tanker attacks - Reuters](https://finance.yahoo.com/energy/articles/gulf-oil-exports-inch-down-135236478.html)
-- 12-02 13:50 UTC, Investor's Business Daily: [ADP Jobs Report Is Solid As Fed, Oil Worries Test S&P 500 Rally](https://finance.yahoo.com/m/f67eed72-f83d-372c-a193-126e61903ce1/adp-jobs-report-is-solid-as.html)
 - 12-02 13:46 UTC, CNW Group: [At 13.99 Million Barrels a Day, U.S. Crude Output Edged Up in September](https://finance.yahoo.com/news/13-99-million-barrels-day-134600008.html)
 - 12-02 13:45 UTC, Stocktwits: [Jamie Dimon Urges More Caution On Risk Amid 'Very Complex Environment' Of Wars, Oil, Deficits](https://finance.yahoo.com/economy/policy/articles/jamie-dimon-urges-more-caution-134505519.html)
 - 12-02 13:40 UTC, Trefis: [Own Occidental? Watch Whether Oil Keeps Its Jump](https://finance.yahoo.com/markets/commodities/articles/own-occidental-watch-whether-oil-134013301.html)
+- 12-02 13:29 UTC, Reuters: [Oil extends rally as attacks on Gulf shipping mount](https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html)
+- 12-02 13:20 UTC, Euronews: [Kenya joins oil-producing nations as commercial output begins](https://finance.yahoo.com/energy/articles/kenya-joins-oil-producing-nations-132035659.html)
 
 ## BTC-USD
 
-- 12-02 13:49 UTC, CCN: [Bitfinex Lays Out What Could Send Bitcoin to $48,200 as BlackRock’s ETF Sheds $398M](https://finance.yahoo.com/markets/crypto/articles/bitfinex-lays-could-send-bitcoin-134902915.html)
 - 12-01 21:55 UTC, Investor's Business Daily: [Hut 8 Sparks Rally, Swaps American Bitcoin For $7.2 Bil AI Lease](https://finance.yahoo.com/m/1bfb94fd-1c59-34e7-b3e3-f51aa6274a35/hut-8-sparks-rally%2C-swaps.html)
 - 12-01 21:11 UTC, TheStreet: [BlackRock sees resilient demand despite billions exiting its ETF](https://finance.yahoo.com/markets/crypto/articles/blackrock-sees-resilient-demand-despite-211127158.html)
 - 12-01 21:05 UTC, MT Newswires: [Sector Update: Financial Stocks Mixed Tuesday](https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-mixed-tuesday-210516658.html)
 - 12-01 19:47 UTC, Motley Fool: [Bitcoin Miners Are Chasing AI Money. They Are Also Keeping Their Mining Gear.](https://finance.yahoo.com/markets/crypto/articles/bitcoin-miners-chasing-ai-money-194701032.html)
+- 12-01 19:41 UTC, MT Newswires: [American Bitcoin Shares Jump on Deal Worth Up to $460 Million With Hut 8](https://finance.yahoo.com/markets/crypto/articles/american-bitcoin-shares-jump-deal-194151274.html)
 
 ## EURUSD=X
 
