@@ -4,11 +4,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-02 20:51 UTC, The Wall Street Journal: [Treasury Yields Remain Elevated as Labor Data Comes In](https://finance.yahoo.com/m/3df3d8b1-6b8c-3934-b53c-7297b4b13a79/treasury-yields-remain.html)
 - 12-02 20:39 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-203927847.html)
 - 12-02 20:37 UTC, CNW Group: [Volatility Drops as Small Caps and Chipmakers Lead Midweek Advance](https://finance.yahoo.com/news/volatility-drops-small-caps-chipmakers-203700091.html)
 - 12-02 20:33 UTC, Reuters: [Oil extends rally as mounting attacks on Gulf shipping raise supply concerns](https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html)
-- 12-02 20:12 UTC, Simply Wall St.: [Graham And 2 Nuclear Stocks To Watch](https://finance.yahoo.com/energy/articles/graham-2-nuclear-stocks-watch-201231768.html)
-- 12-02 20:00 UTC, Associated Press: [BC-OILS](https://finance.yahoo.com/markets/commodities/articles/bc-oils-200016097.html)
+- 12-02 20:33 UTC, The Wall Street Journal: [Dollar Rises to 21-Month High as Fed Rate-Rise Bets Ramp Up](https://finance.yahoo.com/m/22fbf5eb-4f78-34c9-8f90-4c648f4f359b/dollar-rises-to-21-month-high.html)
 
 ## XLE
 
@@ -20,11 +20,6 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## BTC-USD
 
-- 12-02 13:49 UTC, CCN: [Bitcoin Could Hit $48,200 After Two Triggers, Says Bitfinex, as BlackRock's ETF Sheds $398M](https://finance.yahoo.com/markets/crypto/articles/bitfinex-lays-could-send-bitcoin-134902915.html)
-- 12-01 21:55 UTC, Investor's Business Daily: [Hut 8 Sparks Rally, Swaps American Bitcoin For $7.2 Bil AI Lease](https://finance.yahoo.com/m/1bfb94fd-1c59-34e7-b3e3-f51aa6274a35/hut-8-sparks-rally%2C-swaps.html)
-- 12-01 21:11 UTC, TheStreet: [BlackRock sees resilient demand despite billions exiting its ETF](https://finance.yahoo.com/markets/crypto/articles/blackrock-sees-resilient-demand-despite-211127158.html)
-- 12-01 21:05 UTC, MT Newswires: [Sector Update: Financial Stocks Mixed Tuesday](https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-mixed-tuesday-210516658.html)
-- 12-01 19:47 UTC, Motley Fool: [Bitcoin Miners Are Chasing AI Money. They Are Also Keeping Their Mining Gear.](https://finance.yahoo.com/markets/crypto/articles/bitcoin-miners-chasing-ai-money-194701032.html)
 
 ## EURUSD=X
 
