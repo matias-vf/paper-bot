@@ -2,14 +2,6 @@
 
 Headlines for the markets the bot trades. Informational only: not used for any decision.
 
-## XLE
-
-- 12-02 15:10 UTC, 24/7 Wall St.: [The Fed May Try to Shock Markets With a Half-Point Hike. Here’s What Stocks Did After the Last Surprises.](https://finance.yahoo.com/markets/stocks/articles/fed-may-try-shock-markets-151028392.html)
-- 12-02 14:22 UTC, MT Newswires: [Sector Update: Energy Stocks Advance Pre-Bell Wednesday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-pre-142230479.html)
-- 12-02 14:07 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-140707999.html)
-- 12-01 20:59 UTC, MT Newswires: [Sector Update: Energy Stocks Rise Late Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-205930504.html)
-- 12-01 20:35 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-203526687.html)
-
 ## CL=F
 
 - 12-02 15:12 UTC, Simply Wall St.: [Which ETFs Really Separate Oil And Gas Exposure From Tanker Risk?](https://finance.yahoo.com/markets/commodities/articles/etfs-really-separate-oil-gas-151241038.html)
@@ -17,6 +9,14 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 - 12-02 14:58 UTC, MT Newswires: [Canada Commodities: Crude Oi Extends Gains as Tankers Struck in Strait of Hormuz](https://finance.yahoo.com/markets/commodities/articles/canada-commodities-crude-oi-extends-145813716.html)
 - 12-02 14:58 UTC, The Wall Street Journal: [Tech Rebound Stalls After Jensen Huang’s Testimony](https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-weaken-investors-parse-095000601.html)
 - 12-02 14:27 UTC, Reuters: [Oil extends rally as attacks on Gulf shipping mount](https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html)
+
+## XLE
+
+- 12-02 15:10 UTC, 24/7 Wall St.: [The Fed May Try to Shock Markets With a Half-Point Hike. Here’s What Stocks Did After the Last Surprises.](https://finance.yahoo.com/markets/stocks/articles/fed-may-try-shock-markets-151028392.html)
+- 12-02 14:22 UTC, MT Newswires: [Sector Update: Energy Stocks Advance Pre-Bell Wednesday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-pre-142230479.html)
+- 12-02 14:07 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-140707999.html)
+- 12-01 20:59 UTC, MT Newswires: [Sector Update: Energy Stocks Rise Late Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-205930504.html)
+- 12-01 20:35 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-203526687.html)
 
 ## BTC-USD
 

@@ -11,3 +11,4 @@
 {"event": "open", "sym": "XLE", "market": "ema_trend", "side": 1, "qty": 1.87324895, "entry": 61.669998, "stop": 60.967031, "target": 64.458909, "risk_usd": 1.32, "why": "ema_trend {\"fast\": 10, \"rr\": 3, \"side\": 1, \"slow\": 50} (APPROVED, 135be6f140edcdf6) on the 1h close 61.8400", "at": "2026-11-27 19:01:39Z"}
 {"event": "close", "sym": "XLE", "exit": 61.779999, "why": "max hold (48h)", "pnl": 0.2061, "at": "2026-11-29 19:02:34Z"}
 {"event": "open", "sym": "XLE", "market": "ema_trend", "side": 1, "qty": 1.85859147, "entry": 62.264999, "stop": 61.304675, "target": 65.165977, "risk_usd": 1.78, "why": "ema_trend {\"fast\": 10, \"rr\": 3, \"side\": 1, \"slow\": 50} (APPROVED, 135be6f140edcdf6) on the 1h close 62.2700", "at": "2026-11-30 15:31:37Z"}
+{"event": "close", "sym": "XLE", "exit": 64.150002, "why": "max hold (48h)", "pnl": 3.5034, "at": "2026-12-02 15:32:56Z"}

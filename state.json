@@ -1,22 +1,6 @@
 {
-  "cash": 2.361738707720079,
-  "positions": [
-    {
-      "sym": "XLE",
-      "market": "ema_trend",
-      "version": "135be6f140edcdf6",
-      "verdict": "APPROVED",
-      "side": 1,
-      "qty": 1.85859147,
-      "entry": 62.26499938964844,
-      "stop": 61.304675,
-      "target": 65.165977,
-      "entry_bar_t": 1796052600,
-      "expires": 1796225496,
-      "opened": "2026-11-30 10:31 ET",
-      "why": "ema_trend {\"fast\": 10, \"rr\": 3, \"side\": 1, \"slow\": 50} (APPROVED, 135be6f140edcdf6) on the 1h close 62.2700"
-    }
-  ],
+  "cash": 121.59038434420559,
+  "positions": [],
   "closed": [
     {
       "sym": "MSFT",
@@ -114,6 +98,24 @@
       "exit": 61.779999,
       "exit_why": "max hold (48h)",
       "pnl": 0.2061
+    },
+    {
+      "sym": "XLE",
+      "market": "ema_trend",
+      "version": "135be6f140edcdf6",
+      "verdict": "APPROVED",
+      "side": 1,
+      "qty": 1.85859147,
+      "entry": 62.26499938964844,
+      "stop": 61.304675,
+      "target": 65.165977,
+      "entry_bar_t": 1796052600,
+      "expires": 1796225496,
+      "opened": "2026-11-30 10:31 ET",
+      "why": "ema_trend {\"fast\": 10, \"rr\": 3, \"side\": 1, \"slow\": 50} (APPROVED, 135be6f140edcdf6) on the 1h close 62.2700",
+      "exit": 64.150002,
+      "exit_why": "max hold (48h)",
+      "pnl": 3.5034
     }
   ],
   "day": {
@@ -127,6 +129,6 @@
     "EURUSD=X": 1795622400,
     "XLE": 1796049000
   },
-  "equity": 121.451,
-  "updated": "2026-12-02 10:30 ET"
+  "equity": 121.5904,
+  "updated": "2026-12-02 10:32 ET"
 }
