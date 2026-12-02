@@ -4,6 +4,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## XLE
 
+- 12-01 20:59 UTC, MT Newswires: [Sector Update: Energy Stocks Rise Late Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-205930504.html)
+- 12-01 20:35 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-203526687.html)
+- 12-01 18:31 UTC, MT Newswires: [Sector Update: Energy Stocks Rise in Afternoon Trading](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-183111062.html)
+- 12-01 18:11 UTC, MT Newswires: [Exchange-Traded Funds, US Equities Rise After Midday](https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-181159593.html)
+- 12-01 18:06 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-180644805.html)
 
 ## CL=F
 
