@@ -27,3 +27,8 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## EURUSD=X
 
+- 12-03 06:46 UTC, FX Empire: [US Dollar Price Forecast: DXY Eyes 105.17 at 21-Month High as EUR/USD, GBP/USD Slide](https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-064627271.html)
+- 12-02 06:55 UTC, FX Empire: [US Dollar Price Forecast: DXY Eyes 104.78 at 21-Month High as EUR/USD, GBP/USD Slide](https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065500235.html)
+- 12-01 06:50 UTC, FX Empire: [US Dollar Price Forecast: DXY Holds 104.09 Near 20-Month High as EUR/USD, GBP/USD Slip](https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065000775.html)
+- 11-30 07:00 UTC, FX Empire: [EUR/USD Weekly Forecast: Euro Stays Cooked as Hot PCE, Fed Hike Bets Keep 1.0886 in Sight](https://finance.yahoo.com/markets/currencies/articles/eur-usd-weekly-forecast-euro-070000087.html)
+- 11-30 06:58 UTC, FX Empire: [US Dollar Price Forecast: DXY Eyes 104.40 Near 20-Month High as EUR/USD, GBP/USD Slip](https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065831433.html)
