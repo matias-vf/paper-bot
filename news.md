@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-03 14:02 UTC, Investor's Business Daily: [Stock Market Today: Dow Skids As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)](https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow-skids.html)
-- 12-03 14:00 UTC, PR Newswire: [Invesco Releases 2027 Investment Outlook "Beyond Concentration," Expects Continued Economic Expansion and Greater Differentiation](https://finance.yahoo.com/markets/stocks/articles/invesco-releases-2027-investment-outlook-140000601.html)
+- 12-03 13:52 UTC, Investor's Business Daily: [Stock Market Today: Dow Skids As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)](https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow-skids.html)
 - 12-03 13:50 UTC, MT Newswires: [Update: US Equity Futures Fall Pre-Bell as Traders Await Nvidia CEO's Senate Hearing](https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-fall-pre-135008358.html)
 - 12-03 13:30 UTC, Business Wire: [Intercontinental Exchange Reports November 2026 Statistics](https://finance.yahoo.com/markets/commodities/articles/intercontinental-exchange-reports-november-2026-133000037.html)
 - 12-03 13:15 UTC, The Wall Street Journal: [Oil Prices Fall as Rising U.S. Inventories Offset Middle East Supply Fears](https://finance.yahoo.com/m/4898d55c-7e56-3c9c-918e-0fb1ace56222/oil-prices-fall-as-rising.html)
+- 12-03 12:53 UTC, Zacks: [Best Value Stocks to Buy for December 3rd](https://finance.yahoo.com/markets/stocks/articles/best-value-stocks-buy-december-125300781.html)
 
 ## XLE
 
