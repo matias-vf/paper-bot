@@ -13,10 +13,10 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 ## CL=F
 
 - 12-03 02:47 UTC, Reuters: [Oil rises for a third day as Gulf shipping attacks increase supply worries](https://finance.yahoo.com/energy/articles/oil-rises-third-day-gulf-021317457.html)
+- 12-03 02:14 UTC, The Wall Street Journal: [Long-Term JGB Yields Rise as AI Stocks Gain](https://finance.yahoo.com/m/f446b171-1735-3f1e-9ba0-08da10ed17df/long-term-jgb-yields-rise-as.html)
 - 12-03 01:43 UTC, Stocktwits: [CVX Stock Edges Higher Overnight: Chevron Announces Capex For 2027, Boosts Venezuela Spending](https://finance.yahoo.com/energy/articles/cvx-stock-edges-higher-overnight-014352701.html)
 - 12-03 01:18 UTC, Investing.com: [Australia trade balance falls more than expected in Oct](https://finance.yahoo.com/economy/policy/articles/australia-trade-balance-falls-more-011807662.html)
 - 12-03 01:12 UTC, Simply Wall St.: [What Could Diamondback Energy (FANG) Gain From Its Midland Basin Deal?](https://finance.yahoo.com/energy/articles/could-diamondback-energy-fang-gain-011224395.html)
-- 12-03 01:08 UTC, The Wall Street Journal: [Oil Gains Amid Rising Middle East Tensions](https://finance.yahoo.com/m/d7a811bb-0edc-36da-8249-b41b80283d72/oil-gains-amid-rising-middle.html)
 
 ## XLE
 
