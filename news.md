@@ -12,7 +12,7 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-03 11:30 UTC, Yahoo Finance: [Stock market today: Dow futures, S&P 500 and Nasdaq futures fall ahead of Nvidia CEO hearing](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html)
+- 12-03 11:34 UTC, Yahoo Finance: [Stock market today: Dow futures, S&P 500 and Nasdaq futures fall ahead of Nvidia CEO hearing](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html)
 - 12-03 11:15 UTC, CNW Group: [Alvopetro Announces 2027 Capital Plan, November Sales Volumes, and Q4 2026 Dividend of US$0.12/share](https://finance.yahoo.com/energy/articles/alvopetro-announces-2027-capital-plan-111500395.html)
 - 12-03 11:13 UTC, MT Newswires: [Pending Huang Capitol Show Dents Wall Street Pre-Bell; Asia, Europe Up](https://finance.yahoo.com/markets/stocks/articles/pending-huang-capitol-show-dents-111313886.html)
 - 12-03 10:58 UTC, MT Newswires: [Asian Stock Markets Largely Higher After Huang Hearing](https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-largely-higher-105852496.html)
