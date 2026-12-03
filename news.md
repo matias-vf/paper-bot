@@ -12,10 +12,10 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-03 15:24 UTC, Investor's Business Daily: [Stock Market Today: Dow Falls As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)](https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow-falls.html)
 - 12-03 15:12 UTC, Simply Wall St.: [3 Canadian Penny Stocks With Debt To Equity Under 23%](https://finance.yahoo.com/markets/stocks/articles/3-canadian-penny-stocks-debt-151210480.html)
 - 12-03 15:00 UTC, Associated Press: [BC-Crude Oil Futures](https://finance.yahoo.com/markets/commodities/articles/bc-crude-oil-futures-150015457.html)
 - 12-03 14:52 UTC, MT Newswires: [Canada Commodities: Oil Prices Lower Mid-Morning Despite Continuing Unrest in the Middle East](https://finance.yahoo.com/markets/commodities/articles/canada-commodities-oil-prices-lower-145217617.html)
-- 12-03 14:46 UTC, Investor's Business Daily: [Stock Market Today: Dow Falls As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)](https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow-falls.html)
 - 12-03 14:20 UTC, MT Newswires: [Sector Update: Energy Stocks Decline Premarket Thursday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-decline-premarket-142035221.html)
 
 ## XLE
