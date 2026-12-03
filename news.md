@@ -4,11 +4,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-03 12:45 UTC, CNW Group: [U.S. Refineries Ran at 97.8% of Capacity in the Last Week of November](https://finance.yahoo.com/energy/articles/u-refineries-ran-97-8-124500564.html)
 - 12-03 12:18 UTC, Reuters: [Oil falls as investors weigh mounting supply against Gulf shipping attacks](https://finance.yahoo.com/energy/articles/oil-rises-third-day-gulf-021317457.html)
 - 12-03 12:12 UTC, Simply Wall St.: [Oil And Gas Exposure Is Not The Only Hormuz Trade In ETFs](https://finance.yahoo.com/markets/commodities/articles/oil-gas-exposure-not-only-121216032.html)
 - 12-03 11:58 UTC, The Wall Street Journal: [Exxon Dials Up Diesel Production](https://finance.yahoo.com/m/fd3ddf6a-29ba-3b64-abd9-655509f57c6a/exxon-dials-up-diesel.html)
 - 12-03 11:43 UTC, MT Newswires: [Tech Takes a Breather, European Bourses Steady Midday](https://finance.yahoo.com/markets/world-indices/articles/tech-takes-breather-european-bourses-114300568.html)
-- 12-03 11:38 UTC, GuruFocus.com: [Chevron Stocks Rise 1.9% as Hormuz Mine Strikes Keep Oil Near $95](https://finance.yahoo.com/energy/articles/chevron-stocks-rise-1-9-113833279.html)
 
 ## XLE
 
