@@ -20,11 +20,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## XLE
 
+- 12-03 14:20 UTC, MT Newswires: [Sector Update: Energy Stocks Decline Premarket Thursday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-decline-premarket-142035221.html)
 - 12-03 14:06 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-140627215.html)
 - 12-02 21:06 UTC, MT Newswires: [Sector Update: Energy Stocks Rise Wednesday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-wednesday-210618016.html)
 - 12-02 21:05 UTC, Barrons.com: [Inflation Is Heating Up Again. Five Investing Pros Share Where to Put Your Money Now.](https://finance.yahoo.com/m/d84fc0eb-021a-3445-b68e-1fe7529d12df/inflation-is-heating-up.html)
 - 12-02 20:39 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-203927847.html)
-- 12-02 18:52 UTC, MT Newswires: [Sector Update: Energy Stocks Higher in Afternoon Trading](https://finance.yahoo.com/energy/articles/sector-energy-stocks-higher-afternoon-185200276.html)
 
 ## EURUSD=X
 
