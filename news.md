@@ -10,11 +10,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-03 20:00 UTC, Associated Press: [BC-OILS](https://finance.yahoo.com/markets/commodities/articles/bc-oils-200019111.html)
 - 12-03 19:01 UTC, Reuters: [Oil falls nearly $2 as market weighs mounting supply and Gulf tanker attacks](https://finance.yahoo.com/energy/articles/oil-rises-third-day-gulf-021317457.html)
 - 12-03 18:57 UTC, MT Newswires: [Sector Update: Energy Stocks Softer in Afternoon Trading](https://finance.yahoo.com/energy/articles/sector-energy-stocks-softer-afternoon-185722165.html)
 - 12-03 18:42 UTC, Investor's Business Daily: [Stock Market Today: Dow Slips as Nasdaq Rebounds; Bitcoin Slides While Nvidia Rivals Rally (Live Coverage)](https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow-slips.html)
 - 12-03 18:30 UTC, MT Newswires: [US Dollar Nudges Higher Against Canada's Loonie, Treasury Yields And Gold Rise](https://finance.yahoo.com/markets/currencies/articles/us-dollar-nudges-higher-against-183006405.html)
-- 12-03 18:28 UTC, Oilprice.com: [Chevron Cuts U.S. Shale Spending as Overseas Oil Investment Surges](https://finance.yahoo.com/energy/articles/chevron-cuts-u-shale-spending-182806331.html)
 
 ## XLE
 
