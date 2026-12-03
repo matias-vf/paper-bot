@@ -5,18 +5,18 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 ## BTC-USD
 
 - 12-02 13:49 UTC, CCN: [Bitcoin Could Hit $48,200 After Two Triggers, Says Bitfinex, as BlackRock's ETF Sheds $398M](https://finance.yahoo.com/markets/crypto/articles/bitfinex-lays-could-send-bitcoin-134902915.html)
+- 12-01 21:55 UTC, Investor's Business Daily: [Hut 8 Sparks Rally, Swaps American Bitcoin For $7.2 Bil AI Lease](https://finance.yahoo.com/m/1bfb94fd-1c59-34e7-b3e3-f51aa6274a35/hut-8-sparks-rally%2C-swaps.html)
 - 12-01 21:11 UTC, TheStreet: [BlackRock sees resilient demand despite billions exiting its ETF](https://finance.yahoo.com/markets/crypto/articles/blackrock-sees-resilient-demand-despite-211127158.html)
-- 12-01 16:07 UTC, 24/7 Wall St.: [Trump Media Just Paid Off All $883.5 Million of Its Notes, Using Its Bitcoin as Collateral](https://finance.yahoo.com/markets/crypto/articles/trump-media-just-paid-off-160753606.html)
-- 12-01 14:37 UTC, Investor's Business Daily: [Robinhood, Coinbase Surge As Bitcoin Dodges Anthropic Bullet](https://finance.yahoo.com/m/e924b8fa-8c8f-30c1-bbbf-3bae386a5eef/robinhood%2C-coinbase-surge-as.html)
-- 12-01 14:22 UTC, CryptoProwl: [Bitcoin ETF Outflows Hit A Record $6.2 Billion In November](https://finance.yahoo.com/markets/crypto/articles/bitcoin-etf-outflows-hit-record-142200328.html)
+- 12-01 21:05 UTC, MT Newswires: [Sector Update: Financial Stocks Mixed Tuesday](https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-mixed-tuesday-210516658.html)
+- 12-01 19:47 UTC, Motley Fool: [Bitcoin Miners Are Chasing AI Money. They Are Also Keeping Their Mining Gear.](https://finance.yahoo.com/markets/crypto/articles/bitcoin-miners-chasing-ai-money-194701032.html)
 
 ## CL=F
 
 - 12-03 07:20 UTC, Reuters: [Oil falls as investors weigh mounting supply against Gulf shipping attacks](https://finance.yahoo.com/energy/articles/oil-rises-third-day-gulf-021317457.html)
+- 12-03 07:16 UTC, Simply Wall St.: [Earnings Beat Could Be A Game Changer For Diamondback Energy Stock (FANG)](https://finance.yahoo.com/markets/stocks/articles/earnings-beat-could-game-changer-071655595.html)
+- 12-03 07:14 UTC, Simply Wall St.: [Howden Joinery Group Shares And 2 Other British Undervalued Stocks](https://finance.yahoo.com/markets/stocks/articles/howden-joinery-group-shares-2-071434631.html)
 - 12-03 06:14 UTC, Benzinga Prediction Markets: [Stock Market: Will S&P 500 Open Up or Down Today?](https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-061428524.html)
 - 12-03 05:50 UTC, Oilprice.com: [Oil Prices Edge Lower Despite Mounting Middle East Supply Risks](https://finance.yahoo.com/energy/articles/oil-prices-edge-lower-despite-055000843.html)
-- 12-03 05:04 UTC, Investing.com: [Dollar hits 20-mth high on rate hike bets; yen on intervention watch](https://finance.yahoo.com/markets/currencies/articles/dollar-hits-20-mth-high-050423920.html)
-- 12-03 04:07 UTC, Bloomberg: [Finance Insiders Sound Optimistic Note on 2027 After Rocky Year](https://finance.yahoo.com/markets/stocks/articles/finance-insiders-sound-optimistic-note-040748070.html)
 
 ## XLE
 
