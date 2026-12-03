@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-03 08:30 UTC, The Wall Street Journal: [Eurozone Bond Yields Fall, 10-Year French-German Spread Briefly Hits Two-Month Low](https://finance.yahoo.com/m/f446b171-1735-3f1e-9ba0-08da10ed17df/eurozone-bond-yields-fall%2C.html)
+- 12-03 08:08 UTC, The Wall Street Journal: [Oil Prices Fall as Rising U.S. Inventories Offset Middle East Supply Fears](https://finance.yahoo.com/m/4898d55c-7e56-3c9c-918e-0fb1ace56222/oil-prices-fall-as-rising.html)
 - 12-03 07:20 UTC, Reuters: [Oil falls as investors weigh mounting supply against Gulf shipping attacks](https://finance.yahoo.com/energy/articles/oil-rises-third-day-gulf-021317457.html)
 - 12-03 07:16 UTC, Simply Wall St.: [Earnings Beat Could Be A Game Changer For Diamondback Energy Stock (FANG)](https://finance.yahoo.com/markets/stocks/articles/earnings-beat-could-game-changer-071655595.html)
 - 12-03 07:14 UTC, Simply Wall St.: [Howden Joinery Group Shares And 2 Other British Undervalued Stocks](https://finance.yahoo.com/markets/stocks/articles/howden-joinery-group-shares-2-071434631.html)
-- 12-03 06:14 UTC, Benzinga Prediction Markets: [Stock Market: Will S&P 500 Open Up or Down Today?](https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-061428524.html)
-- 12-03 05:50 UTC, Oilprice.com: [Oil Prices Edge Lower Despite Mounting Middle East Supply Risks](https://finance.yahoo.com/energy/articles/oil-prices-edge-lower-despite-055000843.html)
 
 ## XLE
 
