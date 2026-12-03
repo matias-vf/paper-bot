@@ -17,3 +17,4 @@
 {"event": "open", "sym": "BTC-USD", "market": "breakdown_short", "side": -1, "qty": 0.00095501, "entry": 57140.011719, "stop": 59774.0, "target": 56286.113281, "risk_usd": 2.52, "why": "breakdown_short {\"n\": 24, \"rr\": 2} (APPROVED, c25b478b8c442f10) on the 1h close 58611.3711", "at": "2026-12-03 05:52:14Z"}
 {"event": "close", "sym": "BTC-USD", "exit": 56286.113281, "why": "target", "pnl": 0.8155, "at": "2026-12-03 06:10:48Z"}
 {"event": "open", "sym": "BTC-USD", "market": "breakdown_short", "side": -1, "qty": 0.00077202, "entry": 56298.941406, "stop": 59578.378906, "target": 51040.707031, "risk_usd": 2.53, "why": "breakdown_short {\"n\": 24, \"rr\": 2} (APPROVED, c25b478b8c442f10) on the 1h close 56732.4883", "at": "2026-12-03 06:10:50Z"}
+{"event": "close", "sym": "BTC-USD", "exit": 51040.707031, "why": "target", "pnl": 4.0595, "at": "2026-12-03 12:16:33Z"}

@@ -1,8 +1,6 @@
 # Bot review
 
-Generated 2026-11-26 01:35 UTC from 5 closed trades. Equity 117.88 USD (start 110.00).
-
-**Too few trades to judge anything yet** (5 of the 8 needed). The numbers below are a log, not evidence.
+Generated 2026-12-03 12:16 UTC from 10 closed trades. Equity 130.65 USD (start 110.00).
 
 ## Actions taken
 
@@ -16,7 +14,9 @@ Paused strategies: none. Risk scale: normal.
 
 | | trades | won | total R | avg R | P&L USD |
 | --- | --- | --- | --- | --- | --- |
+| breakdown_short | 3 | 3 | +4.03 | +1.34 | +9.06 |
 | crypto_short | 2 | 2 | +3.00 | +1.50 | +6.73 |
+| ema_trend | 2 | 2 | +2.12 | +1.06 | +3.71 |
 | rsi_reversion | 2 | 2 | +1.43 | +0.71 | +0.70 |
 | stock | 1 | 1 | +0.48 | +0.48 | +0.45 |
 
@@ -25,34 +25,43 @@ Paused strategies: none. Risk scale: normal.
 | | trades | won | total R | avg R | P&L USD |
 | --- | --- | --- | --- | --- | --- |
 | flat by close | 1 | 1 | +0.48 | +0.48 | +0.45 |
-| target | 4 | 4 | +4.43 | +1.11 | +7.43 |
+| max hold (48h) | 2 | 2 | +2.12 | +1.06 | +3.71 |
+| target | 7 | 7 | +8.46 | +1.21 | +16.49 |
 
 ### By symbol
 
 | | trades | won | total R | avg R | P&L USD |
 | --- | --- | --- | --- | --- | --- |
+| BTC-USD | 3 | 3 | +4.03 | +1.34 | +9.06 |
 | CL=F | 1 | 1 | +0.92 | +0.92 | +0.52 |
 | ETH-USD | 2 | 2 | +3.00 | +1.50 | +6.73 |
 | EURUSD=X | 1 | 1 | +0.51 | +0.51 | +0.18 |
 | MSFT | 1 | 1 | +0.48 | +0.48 | +0.45 |
+| XLE | 2 | 2 | +2.12 | +1.06 | +3.71 |
 
 ### By entry hour (New York)
 
 | | trades | won | total R | avg R | P&L USD |
 | --- | --- | --- | --- | --- | --- |
+| 00h | 1 | 1 | +0.32 | +0.32 | +0.82 |
+| 01h | 1 | 1 | +1.60 | +1.60 | +4.06 |
 | 09h | 2 | 2 | +1.41 | +0.70 | +0.98 |
+| 10h | 1 | 1 | +1.96 | +1.96 | +3.50 |
 | 12h | 1 | 1 | +0.51 | +0.51 | +0.18 |
+| 14h | 1 | 1 | +0.16 | +0.16 | +0.21 |
 | 16h | 1 | 1 | +1.50 | +1.50 | +3.41 |
+| 17h | 1 | 1 | +2.10 | +2.10 | +4.18 |
 | 22h | 1 | 1 | +1.50 | +1.50 | +3.31 |
 
 ## Best and worst trades
 
 | trade | R | exit | why it was taken |
 | --- | --- | --- | --- |
-| ETH-USD 2026-11-13 22:52 ET | +1.50 | target | 1h close 1910.53 under 12h low 1912.44, EMA20 < EMA50, daily downtrend |
-| ETH-USD 2026-11-14 16:39 ET | +1.50 | target | 1h close 1782.77 under 12h low 1810.80, EMA20 < EMA50, daily downtrend |
-| CL=F 2026-11-17 09:55 ET | +0.92 | target | rsi_reversion {"low": 10, "rsi_n": 5, "stop_atr": 1.5} (PROBATION, 4e672ec6161b23e5) on the 1h close 87.0000 |
-| EURUSD=X 2026-11-25 12:01 ET | +0.51 | target | rsi_reversion {"low": 30, "rsi_n": 14, "stop_atr": 3} (PROBATION, 4e672ec6161b23e5) on the 1h close 1.0982 |
+| BTC-USD 2026-12-02 17:00 ET | +2.10 | target | breakdown_short {"n": 24, "rr": 2} (APPROVED, c25b478b8c442f10) on the 1h close 59094.9688 |
+| XLE 2026-11-30 10:31 ET | +1.96 | max hold (48h) | ema_trend {"fast": 10, "rr": 3, "side": 1, "slow": 50} (APPROVED, 135be6f140edcdf6) on the 1h close 62.2700 |
+| BTC-USD 2026-12-03 01:10 ET | +1.60 | target | breakdown_short {"n": 24, "rr": 2} (APPROVED, c25b478b8c442f10) on the 1h close 56732.4883 |
+| XLE 2026-11-27 14:01 ET | +0.16 | max hold (48h) | ema_trend {"fast": 10, "rr": 3, "side": 1, "slow": 50} (APPROVED, 135be6f140edcdf6) on the 1h close 61.8400 |
+| BTC-USD 2026-12-03 00:52 ET | +0.32 | target | breakdown_short {"n": 24, "rr": 2} (APPROVED, c25b478b8c442f10) on the 1h close 58611.3711 |
 | MSFT 2026-11-13 09:56 ET | +0.48 | flat by close | (not recorded) |
 
 ## How to read this
