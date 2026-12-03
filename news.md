@@ -12,9 +12,9 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 - 12-03 21:22 UTC, MT Newswires: [Suncor Energy Forecasts Record Production Levels For 2027, CA$12 Billion in Share Buybacks](https://finance.yahoo.com/energy/articles/suncor-energy-forecasts-record-production-212237296.html)
 - 12-03 21:20 UTC, Associated Press: [How major US stock indexes fared Thursday 12/3/2026](https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html)
+- 12-03 21:14 UTC, Simply Wall St.: [Did Earnings Beat Just Shift Marathon Petroleum's (MPC) Investment Narrative?](https://finance.yahoo.com/markets/stocks/articles/did-earnings-beat-just-shift-211434758.html)
 - 12-03 20:57 UTC, MT Newswires: [Sector Update: Energy Stocks Decline Late Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-decline-afternoon-205744183.html)
 - 12-03 20:40 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-204059383.html)
-- 12-03 20:39 UTC, Reuters: [Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks ](https://finance.yahoo.com/energy/articles/oil-rises-third-day-gulf-021317457.html)
 
 ## XLE
 
