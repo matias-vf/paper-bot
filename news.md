@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-03 11:43 UTC, MT Newswires: [Tech Takes a Breather, European Bourses Steady Midday](https://finance.yahoo.com/markets/world-indices/articles/tech-takes-breather-european-bourses-114300568.html)
+- 12-03 11:38 UTC, GuruFocus.com: [Chevron Stocks Rise 1.9% as Hormuz Mine Strikes Keep Oil Near $95](https://finance.yahoo.com/energy/articles/chevron-stocks-rise-1-9-113833279.html)
+- 12-03 11:37 UTC, GuruFocus.com: [ExxonMobil Stocks Rise 1.56% on 2027 Target of 5 Million Barrels a Day](https://finance.yahoo.com/energy/articles/exxonmobil-stocks-rise-1-56-113742363.html)
 - 12-03 11:34 UTC, Yahoo Finance: [Stock market today: Dow futures, S&P 500 and Nasdaq futures fall ahead of Nvidia CEO hearing](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html)
 - 12-03 11:31 UTC, MT Newswires: [Commerzbank Says Treasuries Remain Under Pressure, US Equity Futures Are Mixed as Oil Prices Slip](https://finance.yahoo.com/economy/policy/articles/commerzbank-says-treasuries-remain-under-113118585.html)
-- 12-03 11:15 UTC, CNW Group: [Alvopetro Announces 2027 Capital Plan, November Sales Volumes, and Q4 2026 Dividend of US$0.12/share](https://finance.yahoo.com/energy/articles/alvopetro-announces-2027-capital-plan-111500395.html)
-- 12-03 11:13 UTC, MT Newswires: [Pending Huang Capitol Show Dents Wall Street Pre-Bell; Asia, Europe Up](https://finance.yahoo.com/markets/stocks/articles/pending-huang-capitol-show-dents-111313886.html)
-- 12-03 10:58 UTC, MT Newswires: [Asian Stock Markets Largely Higher After Huang Hearing](https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-largely-higher-105852496.html)
 
 ## XLE
 
@@ -28,8 +28,3 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## EURUSD=X
 
-- 12-02 06:55 UTC, FX Empire: [US Dollar Price Forecast: DXY Eyes 104.78 at 21-Month High as EUR/USD, GBP/USD Slide](https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065500235.html)
-- 12-01 06:50 UTC, FX Empire: [US Dollar Price Forecast: DXY Holds 104.09 Near 20-Month High as EUR/USD, GBP/USD Slip](https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065000775.html)
-- 11-30 07:00 UTC, FX Empire: [EUR/USD Weekly Forecast: Euro Stays Cooked as Hot PCE, Fed Hike Bets Keep 1.0886 in Sight](https://finance.yahoo.com/markets/currencies/articles/eur-usd-weekly-forecast-euro-070000087.html)
-- 11-30 06:58 UTC, FX Empire: [US Dollar Price Forecast: DXY Eyes 104.40 Near 20-Month High as EUR/USD, GBP/USD Slip](https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065831433.html)
-- 11-27 06:43 UTC, FX Empire: [US Dollar Price Forecast: DXY Slips Below 103.86 as EUR/USD, GBP/USD Weigh ECB, BoE](https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-064317496.html)
