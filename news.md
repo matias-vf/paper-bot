@@ -10,11 +10,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-03 12:00 UTC, Yahoo Finance: [Stock market today: Dow futures, S&P 500 and Nasdaq futures fall ahead of Nvidia CEO hearing](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html)
-- 12-03 11:43 UTC, MT Newswires: [Tech Takes a Breather, European Bourses Steady Midday](https://finance.yahoo.com/markets/world-indices/articles/tech-takes-breather-european-bourses-114300568.html)
-- 12-03 11:38 UTC, GuruFocus.com: [Chevron Stocks Rise 1.9% as Hormuz Mine Strikes Keep Oil Near $95](https://finance.yahoo.com/energy/articles/chevron-stocks-rise-1-9-113833279.html)
-- 12-03 11:37 UTC, GuruFocus.com: [ExxonMobil Stocks Rise 1.56% on 2027 Target of 5 Million Barrels a Day](https://finance.yahoo.com/energy/articles/exxonmobil-stocks-rise-1-56-113742363.html)
-- 12-03 11:31 UTC, MT Newswires: [Commerzbank Says Treasuries Remain Under Pressure, US Equity Futures Are Mixed as Oil Prices Slip](https://finance.yahoo.com/economy/policy/articles/commerzbank-says-treasuries-remain-under-113118585.html)
+- 12-03 19:01 UTC, Reuters: [Oil falls nearly $2 as market weighs mounting supply and Gulf tanker attacks](https://finance.yahoo.com/energy/articles/oil-rises-third-day-gulf-021317457.html)
+- 12-03 18:57 UTC, MT Newswires: [Sector Update: Energy Stocks Softer in Afternoon Trading](https://finance.yahoo.com/energy/articles/sector-energy-stocks-softer-afternoon-185722165.html)
+- 12-03 18:42 UTC, Investor's Business Daily: [Stock Market Today: Dow Slips as Nasdaq Rebounds; Bitcoin Slides While Nvidia Rivals Rally (Live Coverage)](https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow-slips.html)
+- 12-03 18:30 UTC, MT Newswires: [US Dollar Nudges Higher Against Canada's Loonie, Treasury Yields And Gold Rise](https://finance.yahoo.com/markets/currencies/articles/us-dollar-nudges-higher-against-183006405.html)
+- 12-03 18:28 UTC, Oilprice.com: [Chevron Cuts U.S. Shale Spending as Overseas Oil Investment Surges](https://finance.yahoo.com/energy/articles/chevron-cuts-u-shale-spending-182806331.html)
 
 ## XLE
 
