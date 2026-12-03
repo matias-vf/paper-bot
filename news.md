@@ -10,19 +10,19 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-03 18:57 UTC, MT Newswires: [Sector Update: Energy Stocks Softer in Afternoon Trading](https://finance.yahoo.com/energy/articles/sector-energy-stocks-softer-afternoon-185722165.html)
 - 12-03 18:42 UTC, Investor's Business Daily: [Stock Market Today: Dow Slips as Nasdaq Rebounds; Bitcoin Slides While Nvidia Rivals Rally (Live Coverage)](https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow-slips.html)
 - 12-03 18:30 UTC, MT Newswires: [US Dollar Nudges Higher Against Canada's Loonie, Treasury Yields And Gold Rise](https://finance.yahoo.com/markets/currencies/articles/us-dollar-nudges-higher-against-183006405.html)
 - 12-03 18:28 UTC, Oilprice.com: [Chevron Cuts U.S. Shale Spending as Overseas Oil Investment Surges](https://finance.yahoo.com/energy/articles/chevron-cuts-u-shale-spending-182806331.html)
 - 12-03 18:25 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-182511251.html)
-- 12-03 18:11 UTC, Simply Wall St.: [3 Oil Infrastructure Stocks Retail Investors Are Researching As Shipping Risk Returns](https://finance.yahoo.com/energy/articles/3-oil-infrastructure-stocks-retail-181127998.html)
 
 ## XLE
 
+- 12-03 18:57 UTC, MT Newswires: [Sector Update: Energy Stocks Softer in Afternoon Trading](https://finance.yahoo.com/energy/articles/sector-energy-stocks-softer-afternoon-185722165.html)
 - 12-03 18:25 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-182511251.html)
 - 12-03 18:14 UTC, MT Newswires: [Exchange-Traded Funds, US Equities Mixed After Midday](https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-181419206.html)
 - 12-03 14:20 UTC, MT Newswires: [Sector Update: Energy Stocks Decline Premarket Thursday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-decline-premarket-142035221.html)
 - 12-03 14:06 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-140627215.html)
-- 12-02 21:06 UTC, MT Newswires: [Sector Update: Energy Stocks Rise Wednesday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-wednesday-210618016.html)
 
 ## EURUSD=X
 
