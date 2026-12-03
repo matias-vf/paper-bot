@@ -13,10 +13,10 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 ## CL=F
 
 - 12-03 10:15 UTC, Reuters: [Oil falls as investors weigh mounting supply against Gulf shipping attacks](https://finance.yahoo.com/energy/articles/oil-rises-third-day-gulf-021317457.html)
+- 12-03 10:10 UTC, Simply Wall St.: [Zenith Energy And 2 British Nuclear Stocks To Watch](https://finance.yahoo.com/energy/articles/zenith-energy-2-british-nuclear-101020700.html)
 - 12-03 10:00 UTC, Yahoo Finance: [Stock market today: Dow futures, S&P 500 and Nasdaq futures fall ahead of Nvidia CEO hearing](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html)
 - 12-03 09:30 UTC, Oilprice.com: [Saudi Arabia’s Non-Oil Economy Shows Signs of Strain](https://finance.yahoo.com/economy/articles/saudi-arabia-non-oil-economy-093000690.html)
 - 12-03 09:14 UTC, Simply Wall St.: [December 2026s Top Value Stocks To Watch](https://finance.yahoo.com/markets/stocks/articles/december-2026s-top-value-stocks-091444033.html)
-- 12-03 08:52 UTC, Investing.com: [FTSE 100 today: Stocks up after record close above Feb peak, miners lead](https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-record-085208180.html)
 
 ## XLE
 
