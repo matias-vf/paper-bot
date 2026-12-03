@@ -15,8 +15,8 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 - 12-03 01:43 UTC, Stocktwits: [CVX Stock Edges Higher Overnight: Chevron Announces Capex For 2027, Boosts Venezuela Spending](https://finance.yahoo.com/energy/articles/cvx-stock-edges-higher-overnight-014352701.html)
 - 12-03 01:18 UTC, Investing.com: [Australia trade balance falls more than expected in Oct](https://finance.yahoo.com/economy/policy/articles/australia-trade-balance-falls-more-011807662.html)
 - 12-03 01:12 UTC, Simply Wall St.: [What Could Diamondback Energy (FANG) Gain From Its Midland Basin Deal?](https://finance.yahoo.com/energy/articles/could-diamondback-energy-fang-gain-011224395.html)
+- 12-03 01:08 UTC, The Wall Street Journal: [Oil Gains Amid Rising Middle East Tensions](https://finance.yahoo.com/m/d7a811bb-0edc-36da-8249-b41b80283d72/oil-gains-amid-rising-middle.html)
 - 12-03 01:00 UTC, Oilprice.com: [The 2027 Oil Glut Exists on Paper, Not in the Tanks](https://finance.yahoo.com/energy/articles/2027-oil-glut-exists-paper-010000105.html)
-- 12-03 00:15 UTC, Moneywise: [Exxon called Venezuela 'uninvestable' — now it's touring a heavy crude project there, partly owned by Russia](https://finance.yahoo.com/energy/articles/exxon-called-venezuela-uninvestable-now-001500286.html)
 
 ## XLE
 
