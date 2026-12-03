@@ -1,19 +1,19 @@
 # Paper bot report
 
-Simulated money on Yahoo prices; no broker, no real orders. Updated 2026-12-03 00:50 ET.
+Simulated money on Yahoo prices; no broker, no real orders. Updated 2026-12-03 00:52 ET.
 
 | | |
 | --- | --- |
 | Start | 110.00 USD |
-| Equity | 125.51 USD (+14.1%) |
-| Cash | 2.43 USD |
-| Closed trades | 7 (7 won) |
+| Equity | 125.77 USD (+14.3%) |
+| Cash | 71.21 USD |
+| Closed trades | 8 (8 won) |
 
 ## Open
 
 | symbol | market | qty | entry | stop | target | opened | why |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| BTC-USD | breakdown_short | 0.00201525 | 59128.5781 | 60116.2500 | 57052.4062 | 2026-12-02 17:00 ET | breakdown_short {"n": 24, "rr": 2} (APPROVED, c25b478b8c442f10) on the 1h close 59094.9688 |
+| BTC-USD | breakdown_short | 0.00095501 | 57140.0117 | 59774.0000 | 56286.1133 | 2026-12-03 00:52 ET | breakdown_short {"n": 24, "rr": 2} (APPROVED, c25b478b8c442f10) on the 1h close 58611.3711 |
 
 ## Closed
 
@@ -26,3 +26,4 @@ Simulated money on Yahoo prices; no broker, no real orders. Updated 2026-12-03 0
 | EURUSD=X | 1.0985 | 1.0969 | rsi_reversion {"low": 30, "rsi_n": 14, "stop_atr": 3} (PROBATION, 4e672ec6161b23e5) on the 1h close 1.0982 | +0.18 | 2026-11-25 12:01 ET |
 | XLE | 61.6700 | 61.7800 | ema_trend {"fast": 10, "rr": 3, "side": 1, "slow": 50} (APPROVED, 135be6f140edcdf6) on the 1h close 61.8400 | +0.21 | 2026-11-27 14:01 ET |
 | XLE | 62.2650 | 64.1500 | ema_trend {"fast": 10, "rr": 3, "side": 1, "slow": 50} (APPROVED, 135be6f140edcdf6) on the 1h close 62.2700 | +3.50 | 2026-11-30 10:31 ET |
+| BTC-USD | 59128.5781 | 57052.4062 | breakdown_short {"n": 24, "rr": 2} (APPROVED, c25b478b8c442f10) on the 1h close 59094.9688 | +4.18 | 2026-12-02 17:00 ET |
