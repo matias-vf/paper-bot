@@ -4,11 +4,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-03 12:18 UTC, Reuters: [Oil falls as investors weigh mounting supply against Gulf shipping attacks](https://finance.yahoo.com/energy/articles/oil-rises-third-day-gulf-021317457.html)
+- 12-03 12:12 UTC, Simply Wall St.: [Oil And Gas Exposure Is Not The Only Hormuz Trade In ETFs](https://finance.yahoo.com/markets/commodities/articles/oil-gas-exposure-not-only-121216032.html)
 - 12-03 12:00 UTC, Yahoo Finance: [Stock market today: Dow futures, S&P 500 and Nasdaq futures fall ahead of Nvidia CEO hearing](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html)
 - 12-03 11:58 UTC, The Wall Street Journal: [Exxon Dials Up Diesel Production](https://finance.yahoo.com/m/fd3ddf6a-29ba-3b64-abd9-655509f57c6a/exxon-dials-up-diesel.html)
 - 12-03 11:43 UTC, MT Newswires: [Tech Takes a Breather, European Bourses Steady Midday](https://finance.yahoo.com/markets/world-indices/articles/tech-takes-breather-european-bourses-114300568.html)
-- 12-03 11:38 UTC, GuruFocus.com: [Chevron Stocks Rise 1.9% as Hormuz Mine Strikes Keep Oil Near $95](https://finance.yahoo.com/energy/articles/chevron-stocks-rise-1-9-113833279.html)
-- 12-03 11:37 UTC, GuruFocus.com: [ExxonMobil Stocks Rise 1.56% on 2027 Target of 5 Million Barrels a Day](https://finance.yahoo.com/energy/articles/exxonmobil-stocks-rise-1-56-113742363.html)
 
 ## XLE
 
