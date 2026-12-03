@@ -14,7 +14,7 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 - 12-03 20:40 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-204059383.html)
 - 12-03 20:39 UTC, Reuters: [Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks ](https://finance.yahoo.com/energy/articles/oil-rises-third-day-gulf-021317457.html)
 - 12-03 20:23 UTC, Investor's Business Daily: [Stock Market Today: Dow Slips As Nasdaq Rebounds; Encryption Fears Spread To Big Banks (Live Coverage)](https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow-slips.html)
-- 12-03 20:00 UTC, Associated Press: [BC-OILS](https://finance.yahoo.com/markets/commodities/articles/bc-oils-200019111.html)
+- 12-03 20:11 UTC, The Wall Street Journal: [Crude Oil Settles Lower on Supply View](https://finance.yahoo.com/m/d7a811bb-0edc-36da-8249-b41b80283d72/crude-oil-settles-lower-on.html)
 
 ## XLE
 
