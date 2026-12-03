@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-03 06:14 UTC, Benzinga Prediction Markets: [Stock Market: Will S&P 500 Open Up or Down Today?](https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-061428524.html)
 - 12-03 05:04 UTC, Investing.com: [Dollar hits 20-mth high on rate hike bets; yen on intervention watch](https://finance.yahoo.com/markets/currencies/articles/dollar-hits-20-mth-high-050423920.html)
 - 12-03 04:12 UTC, Reuters: [Oil rises for a third day as Gulf shipping attacks increase supply worries](https://finance.yahoo.com/energy/articles/oil-rises-third-day-gulf-021317457.html)
 - 12-03 04:07 UTC, Bloomberg: [Finance Insiders Sound Optimistic Note on 2027 After Rocky Year](https://finance.yahoo.com/markets/stocks/articles/finance-insiders-sound-optimistic-note-040748070.html)
 - 12-03 02:14 UTC, The Wall Street Journal: [Long-Term JGB Yields Rise as AI Stocks Gain](https://finance.yahoo.com/m/f446b171-1735-3f1e-9ba0-08da10ed17df/long-term-jgb-yields-rise-as.html)
-- 12-03 01:43 UTC, Stocktwits: [CVX Stock Edges Higher Overnight: Chevron Announces Capex For 2027, Boosts Venezuela Spending](https://finance.yahoo.com/energy/articles/cvx-stock-edges-higher-overnight-014352701.html)
 
 ## XLE
 
