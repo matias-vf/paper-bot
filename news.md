@@ -10,6 +10,7 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-03 20:57 UTC, MT Newswires: [Sector Update: Energy Stocks Decline Late Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-decline-afternoon-205744183.html)
 - 12-03 20:40 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-204059383.html)
 - 12-03 20:39 UTC, Reuters: [Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks ](https://finance.yahoo.com/energy/articles/oil-rises-third-day-gulf-021317457.html)
 - 12-03 20:23 UTC, Investor's Business Daily: [Stock Market Today: Dow Slips As Nasdaq Rebounds; Encryption Fears Spread To Big Banks (Live Coverage)](https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow-slips.html)
