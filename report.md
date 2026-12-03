@@ -5,7 +5,7 @@ Simulated money on Yahoo prices; no broker, no real orders. Updated 2026-12-02 2
 | | |
 | --- | --- |
 | Start | 110.00 USD |
-| Equity | 121.70 USD (+10.6%) |
+| Equity | 121.72 USD (+10.7%) |
 | Cash | 2.43 USD |
 | Closed trades | 7 (7 won) |
 
