@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-03 11:00 UTC, Yahoo Finance: [Stock market today: Dow futures, S&P 500 and Nasdaq futures fall ahead of Nvidia CEO hearing](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html)
 - 12-03 10:39 UTC, Offshore Technology: [Continental signs $6.4bn production deal for Venezuela’s Ayacucho 2](https://finance.yahoo.com/news/continental-signs-6-4bn-production-103952038.html)
 - 12-03 10:24 UTC, InvestorsHub: [Oil Prices Decline as Rising US Inventories Offset Middle East Supply Concerns](https://finance.yahoo.com/energy/articles/oil-prices-decline-rising-us-102419034.html)
 - 12-03 10:15 UTC, Reuters: [Oil falls as investors weigh mounting supply against Gulf shipping attacks](https://finance.yahoo.com/energy/articles/oil-rises-third-day-gulf-021317457.html)
 - 12-03 10:10 UTC, Simply Wall St.: [Zenith Energy And 2 British Nuclear Stocks To Watch](https://finance.yahoo.com/energy/articles/zenith-energy-2-british-nuclear-101020700.html)
-- 12-03 10:00 UTC, Yahoo Finance: [Stock market today: Dow futures, S&P 500 and Nasdaq futures fall ahead of Nvidia CEO hearing](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html)
 
 ## XLE
 
