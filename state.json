@@ -1,6 +1,22 @@
 {
-  "cash": 130.6492991470917,
-  "positions": [],
+  "cash": 113.70630541667991,
+  "positions": [
+    {
+      "sym": "BTC-USD",
+      "market": "breakdown_short",
+      "version": "c25b478b8c442f10",
+      "verdict": "APPROVED",
+      "side": -1,
+      "qty": 0.00032938,
+      "entry": 51438.890625,
+      "stop": 59371.910156,
+      "target": 35121.316406,
+      "entry_bar_t": 1796302800,
+      "expires": 1796475619,
+      "opened": "2026-12-03 08:00 ET",
+      "why": "breakdown_short {\"n\": 24, \"rr\": 2} (APPROVED, c25b478b8c442f10) on the 1h close 51288.3789"
+    }
+  ],
   "closed": [
     {
       "sym": "MSFT",
@@ -182,8 +198,8 @@
     "CL=F": 1794920400,
     "EURUSD=X": 1795622400,
     "XLE": 1796049000,
-    "BTC-USD": 1796274000
+    "BTC-USD": 1796299200
   },
-  "equity": 130.6493,
-  "updated": "2026-12-03 07:58 ET"
+  "equity": 130.6492,
+  "updated": "2026-12-03 08:00 ET"
 }

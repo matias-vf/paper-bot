@@ -1,18 +1,19 @@
 # Paper bot report
 
-Simulated money on Yahoo prices; no broker, no real orders. Updated 2026-12-03 07:58 ET.
+Simulated money on Yahoo prices; no broker, no real orders. Updated 2026-12-03 08:00 ET.
 
 | | |
 | --- | --- |
 | Start | 110.00 USD |
 | Equity | 130.65 USD (+18.8%) |
-| Cash | 130.65 USD |
+| Cash | 113.71 USD |
 | Closed trades | 10 (10 won) |
 
 ## Open
 
 | symbol | market | qty | entry | stop | target | opened | why |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| BTC-USD | breakdown_short | 0.00032938 | 51438.8906 | 59371.9102 | 35121.3164 | 2026-12-03 08:00 ET | breakdown_short {"n": 24, "rr": 2} (APPROVED, c25b478b8c442f10) on the 1h close 51288.3789 |
 
 ## Closed
 
