@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-03 15:55 UTC, Reuters: [Oil falls as investors weigh mounting supply against Gulf shipping attacks](https://finance.yahoo.com/energy/articles/oil-rises-third-day-gulf-021317457.html)
 - 12-03 15:49 UTC, GuruFocus.com: [Chevron Makes Bold Move Despite Brutal Oil Selloff](https://finance.yahoo.com/energy/articles/chevron-makes-bold-move-despite-154935243.html)
 - 12-03 15:24 UTC, Investor's Business Daily: [Stock Market Today: Dow Falls As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)](https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow-falls.html)
 - 12-03 15:12 UTC, Simply Wall St.: [3 Canadian Penny Stocks With Debt To Equity Under 23%](https://finance.yahoo.com/markets/stocks/articles/3-canadian-penny-stocks-debt-151210480.html)
 - 12-03 15:07 UTC, The Wall Street Journal: [Oil Slips as Risk-Off Mood Grips Markets](https://finance.yahoo.com/m/d7a811bb-0edc-36da-8249-b41b80283d72/oil-slips-as-risk-off-mood.html)
-- 12-03 15:00 UTC, Associated Press: [BC-Crude Oil Futures](https://finance.yahoo.com/markets/commodities/articles/bc-crude-oil-futures-150015457.html)
 
 ## XLE
 
