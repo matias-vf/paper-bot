@@ -10,11 +10,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-03 18:30 UTC, MT Newswires: [US Dollar Nudges Higher Against Canada's Loonie, Treasury Yields And Gold Rise](https://finance.yahoo.com/markets/currencies/articles/us-dollar-nudges-higher-against-183006405.html)
+- 12-03 18:28 UTC, Oilprice.com: [Chevron Cuts U.S. Shale Spending as Overseas Oil Investment Surges](https://finance.yahoo.com/energy/articles/chevron-cuts-u-shale-spending-182806331.html)
 - 12-03 18:25 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-182511251.html)
 - 12-03 18:11 UTC, Simply Wall St.: [3 Oil Infrastructure Stocks Retail Investors Are Researching As Shipping Risk Returns](https://finance.yahoo.com/energy/articles/3-oil-infrastructure-stocks-retail-181127998.html)
 - 12-03 17:33 UTC, GlobeNewswire: [ETO Markets Expands Trader Education Resources to Support Traders at Every Experience Level](https://finance.yahoo.com/markets/options/articles/eto-markets-expands-trader-education-173300189.html)
-- 12-03 17:14 UTC, Investor's Business Daily: [Stock Market Today: Dow, Nasdaq Diverge; Bitcoin Slides; Huang Faces Senate (Live Coverage)](https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow%2C.html)
-- 12-03 17:07 UTC, Barrons.com: [Why Oil Stocks Will Be the Anti-Tech Trade in 2027](https://finance.yahoo.com/m/13f77699-4855-3f58-9eb5-4a6c8608a0e2/why-oil-stocks-will-be-the.html)
 
 ## XLE
 
