@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-03 01:18 UTC, Investing.com: [Australia trade balance falls more than expected in Oct](https://finance.yahoo.com/economy/policy/articles/australia-trade-balance-falls-more-011807662.html)
 - 12-03 00:15 UTC, Moneywise: [Exxon called Venezuela 'uninvestable' — now it's touring a heavy crude project there, partly owned by Russia](https://finance.yahoo.com/energy/articles/exxon-called-venezuela-uninvestable-now-001500286.html)
 - 12-03 00:02 UTC, BeInCrypto: [Will Oil Prices Keep Rising in December 2026?](https://finance.yahoo.com/energy/articles/oil-prices-keep-rising-december-000200287.html)
 - 12-02 23:20 UTC, Motley Fool: [Chevron vs. ExxonMobil: Which Oil Giant's Stock Is a Better Buy for 2027?](https://finance.yahoo.com/markets/stocks/articles/chevron-vs-exxonmobil-oil-giants-232002393.html)
 - 12-02 22:41 UTC, Oilprice.com: [Continental Resources Signs $6.4 Billion Venezuelan Oil Deal](https://finance.yahoo.com/energy/articles/continental-resources-signs-6-4-224103890.html)
-- 12-02 22:13 UTC, Simply Wall St.: [3 US Bank Stocks That Could Hold Up Better With The Dollar Near 5%](https://finance.yahoo.com/markets/stocks/articles/3-us-bank-stocks-could-221323594.html)
 
 ## XLE
 
