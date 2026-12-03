@@ -14,9 +14,9 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 - 12-03 15:24 UTC, Investor's Business Daily: [Stock Market Today: Dow Falls As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)](https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow-falls.html)
 - 12-03 15:12 UTC, Simply Wall St.: [3 Canadian Penny Stocks With Debt To Equity Under 23%](https://finance.yahoo.com/markets/stocks/articles/3-canadian-penny-stocks-debt-151210480.html)
+- 12-03 15:07 UTC, The Wall Street Journal: [Oil Slips as Risk-Off Mood Grips Markets](https://finance.yahoo.com/m/d7a811bb-0edc-36da-8249-b41b80283d72/oil-slips-as-risk-off-mood.html)
 - 12-03 15:00 UTC, Associated Press: [BC-Crude Oil Futures](https://finance.yahoo.com/markets/commodities/articles/bc-crude-oil-futures-150015457.html)
 - 12-03 14:52 UTC, MT Newswires: [Canada Commodities: Oil Prices Lower Mid-Morning Despite Continuing Unrest in the Middle East](https://finance.yahoo.com/markets/commodities/articles/canada-commodities-oil-prices-lower-145217617.html)
-- 12-03 14:20 UTC, MT Newswires: [Sector Update: Energy Stocks Decline Premarket Thursday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-decline-premarket-142035221.html)
 
 ## XLE
 
@@ -28,8 +28,3 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## EURUSD=X
 
-- 12-03 06:46 UTC, FX Empire: [US Dollar Price Forecast: DXY Eyes 105.17 at 21-Month High as EUR/USD, GBP/USD Slide](https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-064627271.html)
-- 12-02 06:55 UTC, FX Empire: [US Dollar Price Forecast: DXY Eyes 104.78 at 21-Month High as EUR/USD, GBP/USD Slide](https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065500235.html)
-- 12-01 06:50 UTC, FX Empire: [US Dollar Price Forecast: DXY Holds 104.09 Near 20-Month High as EUR/USD, GBP/USD Slip](https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065000775.html)
-- 11-30 07:00 UTC, FX Empire: [EUR/USD Weekly Forecast: Euro Stays Cooked as Hot PCE, Fed Hike Bets Keep 1.0886 in Sight](https://finance.yahoo.com/markets/currencies/articles/eur-usd-weekly-forecast-euro-070000087.html)
-- 11-30 06:58 UTC, FX Empire: [US Dollar Price Forecast: DXY Eyes 104.40 Near 20-Month High as EUR/USD, GBP/USD Slip](https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065831433.html)
