@@ -10,11 +10,6 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-03 22:13 UTC, Simply Wall St.: [ExxonMobil (XOM) Targets Data Center Power With Carbon Capture](https://finance.yahoo.com/energy/articles/exxonmobil-xom-targets-data-center-221336344.html)
-- 12-03 21:42 UTC, Investor's Business Daily: [Stock Market Today: Dow Slips, Nasdaq Holds Its Winnings; Encryption Fears Spread To Big Banks (Live Coverage)](https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow.html)
-- 12-03 21:25 UTC, MT Newswires: [TSX Closer: Index Extends Gains As Utilities And Base Metals Move Higher](https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-extends-gains-212509217.html)
-- 12-03 21:22 UTC, MT Newswires: [Suncor Energy Forecasts Record Production Levels For 2027, CA$12 Billion in Share Buybacks](https://finance.yahoo.com/energy/articles/suncor-energy-forecasts-record-production-212237296.html)
-- 12-03 21:20 UTC, Associated Press: [How major US stock indexes fared Thursday 12/3/2026](https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html)
 
 ## XLE
 
