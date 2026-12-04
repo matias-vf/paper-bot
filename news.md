@@ -10,11 +10,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-04 03:25 UTC, Investing.com: [Oil set for strongest weekly gain since October as Hormuz tensions persist](https://finance.yahoo.com/energy/articles/oil-set-strongest-weekly-gain-032547806.html)
+- 12-04 03:14 UTC, Simply Wall St.: [3 Rare Earth Stocks With Revenue Growth Up To 62%](https://finance.yahoo.com/markets/stocks/articles/3-rare-earth-stocks-revenue-031421898.html)
+- 12-04 03:13 UTC, Simply Wall St.: [3 Australian Lithium Stocks With Revenue Growth Up To 74%](https://finance.yahoo.com/energy/articles/3-australian-lithium-stocks-revenue-031357070.html)
+- 12-04 03:12 UTC, Simply Wall St.: [3 Airline Stocks That Could Benefit Most From Lower Oil Prices](https://finance.yahoo.com/markets/stocks/articles/3-airline-stocks-could-benefit-031248651.html)
 - 12-04 02:12 UTC, Simply Wall St.: [3 Renewable Energy Stocks With Cash Runway Of At Least 1 Year](https://finance.yahoo.com/energy/articles/3-renewable-energy-stocks-cash-021214825.html)
-- 12-04 00:37 UTC, TheStreet: [Citi sees ExxonMobil's growth spurt fading after 2030](https://finance.yahoo.com/energy/articles/citi-sees-exxonmobils-growth-spurt-003700973.html)
-- 12-04 00:33 UTC, The Wall Street Journal: [Nikkei Rises 0.2%, Led by Chip Stocks](https://finance.yahoo.com/m/3fad7ff7-aecc-3f73-a667-af9fdf0e60e1/nikkei-rises-0.2%25%2C-led-by.html)
-- 12-04 00:21 UTC, IntelliNews: [Shell begins water injection at Vito in US Gulf](https://finance.yahoo.com/energy/articles/shell-begins-water-injection-vito-002121759.html)
-- 12-04 00:00 UTC, Oilprice.com: [The Permian's Next Oil Boom Lies Deeper](https://finance.yahoo.com/energy/articles/permians-next-oil-boom-lies-000000998.html)
 
 ## XLE
 
