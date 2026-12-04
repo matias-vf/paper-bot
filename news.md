@@ -13,8 +13,8 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 - 12-04 00:37 UTC, TheStreet: [Citi sees ExxonMobil's growth spurt fading after 2030](https://finance.yahoo.com/energy/articles/citi-sees-exxonmobils-growth-spurt-003700973.html)
 - 12-04 00:33 UTC, The Wall Street Journal: [Nikkei Rises 0.2%, Led by Chip Stocks](https://finance.yahoo.com/m/3fad7ff7-aecc-3f73-a667-af9fdf0e60e1/nikkei-rises-0.2%25%2C-led-by.html)
 - 12-04 00:21 UTC, IntelliNews: [Shell begins water injection at Vito in US Gulf](https://finance.yahoo.com/energy/articles/shell-begins-water-injection-vito-002121759.html)
+- 12-04 00:00 UTC, Oilprice.com: [The Permian's Next Oil Boom Lies Deeper](https://finance.yahoo.com/energy/articles/permians-next-oil-boom-lies-000000998.html)
 - 12-03 23:00 UTC, Oilprice.com: [Britain Moves to Ban New North Sea Oil Licenses](https://finance.yahoo.com/energy/articles/britain-moves-ban-north-sea-230000836.html)
-- 12-03 22:13 UTC, Simply Wall St.: [ExxonMobil (XOM) Targets Data Center Power With Carbon Capture](https://finance.yahoo.com/energy/articles/exxonmobil-xom-targets-data-center-221336344.html)
 
 ## XLE
 
