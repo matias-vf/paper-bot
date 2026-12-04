@@ -1,11 +1,11 @@
 # Paper bot report
 
-Simulated money on Yahoo prices; no broker, no real orders. Updated 2026-12-04 05:08 ET.
+Simulated money on Yahoo prices; no broker, no real orders. Updated 2026-12-04 05:10 ET.
 
 | | |
 | --- | --- |
 | Start | 110.00 USD |
-| Equity | 131.00 USD (+19.1%) |
+| Equity | 130.98 USD (+19.1%) |
 | Cash | 113.71 USD |
 | Closed trades | 10 (10 won) |
 
