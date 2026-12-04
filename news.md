@@ -4,9 +4,9 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## BTC-USD
 
+- 12-04 10:57 UTC, 24/7 Wall St.: [Why Bitcoin Is Down Today as the Price Falls to $50,000 and Quantum Computing Fears Turn to Satoshi Nakamoto’s Coins](https://finance.yahoo.com/markets/crypto/articles/why-bitcoin-down-today-price-105700097.html)
 - 12-04 02:50 UTC, etf.com: [Crypto ETFs Crushed as AI Encryption Fears Hit Bitcoin](https://finance.yahoo.com/markets/crypto/articles/crypto-etfs-crushed-ai-encryption-025032009.html)
 - 12-03 15:30 UTC, Associated Press: [BC-Most Active Stocks](https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153020572.html)
-- 12-02 13:49 UTC, CCN: [Bitcoin Could Hit $48,200 After Two Triggers, Says Bitfinex, as BlackRock's ETF Sheds $398M](https://finance.yahoo.com/markets/crypto/articles/bitfinex-lays-could-send-bitcoin-134902915.html)
 
 ## CL=F
 
@@ -14,7 +14,7 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 - 12-04 10:49 UTC, Stocktwits: [Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
 - 12-04 10:41 UTC, MT Newswires: [OpenAI Revenue Jitters Undercut Asian Stock Markets](https://finance.yahoo.com/markets/world-indices/articles/openai-revenue-jitters-undercut-asian-104137487.html)
 - 12-04 10:21 UTC, IntelliNews: [US oil majors move 2027 budgets abroad and back into frontier exploration](https://finance.yahoo.com/energy/articles/us-oil-majors-move-2027-102124265.html)
-- 12-04 09:46 UTC, InvestorsHub: [Oil Prices Extend Losses as Rising US Inventories Offset Middle East Supply Concerns](https://finance.yahoo.com/energy/articles/oil-prices-extend-losses-rising-094635391.html)
+- 12-04 10:02 UTC, The Wall Street Journal: [Global Bond Yields Fall on Crypto Concerns Ahead of U.S. Jobs Report](https://finance.yahoo.com/m/ff9d243b-a9d7-3ae9-9bdf-fb073bc74fa6/global-bond-yields-fall-on.html)
 
 ## XLE
 
