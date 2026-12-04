@@ -161,6 +161,16 @@ def close(st, pos, price, why):
     log({"event": "close", "sym": pos["sym"], "exit": round(price, 6), "why": why, "pnl": round(pnl, 4)})
 
 
+def held_bars(pos, now_ts):
+    """Completed 1h bars since entry. Positions opened before this fix have no entry_ts: calendar hours (exact for 24/7 markets)."""
+    if "entry_ts" not in pos:
+        return (now_ts - (pos["expires"] - 48 * 3600)) // 3600 if "expires" in pos else 0
+    try:
+        return sum(1 for b in completed(bars(pos["sym"], "1h", "30d"), 3600, now_ts) if b["t"] >= pos["entry_ts"])
+    except Exception:
+        return 0                                         # no data: keep the position, retry next tick
+
+
 def manage(st, now_ts, ny, prices):
     for pos in list(st["positions"]):
         try:
@@ -174,8 +184,8 @@ def manage(st, now_ts, ny, prices):
         hit = walk_exit(pos, bs)  # the live bar counts too: a stop that traded is a stop
         if hit:
             close(st, pos, hit[0], hit[1])
-        elif now_ts >= pos.get("expires", float("inf")):
-            close(st, pos, bs[-1]["c"], "max hold (48h)")
+        elif held_bars(pos, now_ts) >= 48:   # the validated max_hold is 48 hourly BARS, not 48 calendar hours
+            close(st, pos, bs[-1]["c"], "max hold (48 bars)")
         elif pos["market"] == "stock" and (ny.hour * 60 + ny.minute >= hm(CFG["flat_by"]) or not stock_session_open(ny)):
             close(st, pos, bs[-1]["c"], "flat by close")
 
@@ -248,7 +258,7 @@ def try_entries(st, now_ts, ny, prices):
         st["cash"] -= qty * price
         pos = {"sym": sym, "market": name, "version": pick["version"], "verdict": pick["verdict"], "side": side,
                "qty": round(qty, 8), "entry": price, "stop": round(sig["stop"], 6), "target": round(sig["target"], 6),
-               "entry_bar_t": int(now_ts) // 300 * 300, "expires": int(now_ts) + 48 * 3600,   # the validated max hold
+               "entry_bar_t": int(now_ts) // 300 * 300, "entry_ts": int(now_ts), "expires": int(now_ts) + 48 * 3600,   # expires: legacy field
                "opened": ny.strftime("%Y-%m-%d %H:%M ET"), "why": sig["why"]}
         st["positions"].append(pos)
         st["last_signal"][sym] = sig["signal_t"]
