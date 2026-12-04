@@ -10,11 +10,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-04 10:49 UTC, Stocktwits: [Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
 - 12-04 10:41 UTC, MT Newswires: [OpenAI Revenue Jitters Undercut Asian Stock Markets](https://finance.yahoo.com/markets/world-indices/articles/openai-revenue-jitters-undercut-asian-104137487.html)
 - 12-04 10:21 UTC, IntelliNews: [US oil majors move 2027 budgets abroad and back into frontier exploration](https://finance.yahoo.com/energy/articles/us-oil-majors-move-2027-102124265.html)
 - 12-04 09:46 UTC, InvestorsHub: [Oil Prices Extend Losses as Rising US Inventories Offset Middle East Supply Concerns](https://finance.yahoo.com/energy/articles/oil-prices-extend-losses-rising-094635391.html)
 - 12-04 09:00 UTC, Oilprice.com: [India’s Gasoline Benchmark Falls 28% but Pain at the Pump Persists](https://finance.yahoo.com/energy/articles/india-gasoline-benchmark-falls-28-090000418.html)
-- 12-04 08:40 UTC, Investing.com: [FTSE 100 today: Stocks edge up on defensives as U.S. payrolls loom](https://finance.yahoo.com/markets/stocks/articles/ftse-100-today-stocks-edge-084042172.html)
 
 ## XLE
 
