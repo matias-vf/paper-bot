@@ -14,9 +14,9 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 - 12-04 15:52 UTC, TMX Newsfile: [Pine Cliff Energy Ltd. Declares Monthly Dividend for December 31, 2026](https://finance.yahoo.com/energy/articles/pine-cliff-energy-ltd-declares-155200878.html)
 - 12-04 15:37 UTC, Investor's Business Daily: [Stock Market Today: Dow Flat, Nasdaq Tumbles Amid Jobs Report Stunner; AI Stocks Get A Jolt (Live Coverage)](https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-dow-flat%2C.html)
+- 12-04 15:02 UTC, Zacks: [PSX: Midstream Strength and Tight Supply Support Business Outlook](https://finance.yahoo.com/energy/articles/psx-midstream-strength-tight-supply-150200769.html)
 - 12-04 15:00 UTC, Associated Press: [BC-Crude Oil Futures](https://finance.yahoo.com/markets/commodities/articles/bc-crude-oil-futures-150015508.html)
 - 12-04 14:38 UTC, Investing.com: [Mach Natural Resources: high yield, high risk in U.S. energy](https://finance.yahoo.com/energy/articles/mach-natural-resources-high-yield-143813403.html)
-- 12-04 14:34 UTC, Zacks: [3 Top-Ranked Large-Cap Value Funds to Buy for Low-Risk Returns](https://finance.yahoo.com/markets/stocks/articles/3-top-ranked-large-cap-143400454.html)
 
 ## XLE
 
