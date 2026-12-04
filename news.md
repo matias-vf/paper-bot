@@ -10,19 +10,19 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-04 14:26 UTC, MT Newswires: [Sector Update: Energy Stocks Edge Higher Pre-Bell Friday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-higher-142624558.html)
+- 12-04 14:24 UTC, 24/7 Wall St.: [Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next](https://finance.yahoo.com/energy/articles/crude-oil-prices-today-driving-142445744.html)
 - 12-04 14:20 UTC, GlobeNewswire: [Imperial Petroleum Inc. Announces the Date for the Release of the Third Quarter and Nine Months  2026 Financial and Operating Results, Conference Call and Webcast](https://finance.yahoo.com/energy/articles/imperial-petroleum-inc-announces-date-142000673.html)
 - 12-04 14:09 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-140907057.html)
 - 12-04 14:05 UTC, 24/7 Wall St.: [USO Doesn’t Hold Oil. Here’s What Investors Actually Own and Whether the ETF Fits Your Portfolio](https://finance.yahoo.com/markets/commodities/articles/uso-doesn-t-hold-oil-140534366.html)
-- 12-04 13:51 UTC, MT Newswires: [Update: US Equity Futures Mostly Lower Pre-Bell as Traders Assess OpenAI Revenue Concerns](https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-lower-135132181.html)
-- 12-04 13:10 UTC, Investing.com: [Deutsche Bank cuts H&M, AB Foods, Kingfisher to Sell on consumer risk](https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-cuts-h-m-131015945.html)
 
 ## XLE
 
+- 12-04 14:26 UTC, MT Newswires: [Sector Update: Energy Stocks Edge Higher Pre-Bell Friday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-higher-142624558.html)
+- 12-04 14:24 UTC, 24/7 Wall St.: [Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next](https://finance.yahoo.com/energy/articles/crude-oil-prices-today-driving-142445744.html)
 - 12-04 14:09 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-140907057.html)
 - 12-04 14:05 UTC, 24/7 Wall St.: [USO Doesn’t Hold Oil. Here’s What Investors Actually Own and Whether the ETF Fits Your Portfolio](https://finance.yahoo.com/markets/commodities/articles/uso-doesn-t-hold-oil-140534366.html)
 - 12-03 20:57 UTC, MT Newswires: [Sector Update: Energy Stocks Decline Late Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-decline-afternoon-205744183.html)
-- 12-03 20:40 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-204059383.html)
-- 12-03 18:57 UTC, MT Newswires: [Sector Update: Energy Stocks Softer in Afternoon Trading](https://finance.yahoo.com/energy/articles/sector-energy-stocks-softer-afternoon-185722165.html)
 
 ## EURUSD=X
 
