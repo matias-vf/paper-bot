@@ -10,11 +10,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-04 13:00 UTC, PR Newswire: [SABINE ROYALTY TRUST ANNOUNCES MONTHLY CASH DISTRIBUTION FOR DECEMBER 2026](https://finance.yahoo.com/energy/articles/sabine-royalty-trust-announces-monthly-130000822.html)
 - 12-04 12:05 UTC, AFP: [Bitcoin slides to near $50,000, as Asian tech stocks tank](https://finance.yahoo.com/markets/crypto/articles/most-asian-stocks-build-gains-024809051.html)
 - 12-04 11:42 UTC, MT Newswires: [Consumer Stocks Nudge European Bourses Higher Midday](https://finance.yahoo.com/markets/world-indices/articles/consumer-stocks-nudge-european-bourses-114200675.html)
 - 12-04 11:38 UTC, MT Newswires: [Treasuries Rally as US Equity Futures, Bitcoin and Oil Prices Fall, Commerzbank Says](https://finance.yahoo.com/economy/policy/articles/treasuries-rally-us-equity-futures-113849831.html)
 - 12-04 11:21 UTC, IntelliNews: [Azerbaijan strengthens Caspian energy hub role](https://finance.yahoo.com/energy/articles/azerbaijan-strengthens-caspian-energy-hub-112113208.html)
-- 12-04 11:13 UTC, MT Newswires: [OpenAI, Job Outlooks Cramp Wall Street Pre-Bell; Asia, Europe Off](https://finance.yahoo.com/markets/articles/openai-job-outlooks-cramp-wall-111350970.html)
 
 ## XLE
 
