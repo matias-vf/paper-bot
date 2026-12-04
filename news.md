@@ -4,19 +4,19 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## BTC-USD
 
+- 12-04 20:28 UTC, CryptoProwl: [Weekly Wrap: Bitcoin Plunges As Security Concerns Intensify](https://finance.yahoo.com/markets/crypto/articles/weekly-wrap-bitcoin-plunges-security-202800959.html)
 - 12-04 15:30 UTC, Associated Press: [BC-Most Active Stocks](https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153025022.html)
 - 12-04 14:36 UTC, CryptoProwl: [Bitcoin ETF Outflows Top $700 Million As Crypto Prices Plunge](https://finance.yahoo.com/markets/crypto/articles/bitcoin-etf-outflows-top-700-143600299.html)
 - 12-04 11:02 UTC, Trefis: [Bitcoin Is Falling Again. Is It Time To Buy?](https://finance.yahoo.com/markets/crypto/articles/bitcoin-falling-again-time-buy-110246431.html)
 - 12-04 10:57 UTC, 24/7 Wall St.: [Why Bitcoin Is Down Today as the Price Falls to $50,000 and Quantum Computing Fears Turn to Satoshi Nakamoto’s Coins](https://finance.yahoo.com/markets/crypto/articles/why-bitcoin-down-today-price-105700097.html)
-- 12-04 02:50 UTC, etf.com: [Crypto ETFs Crushed as AI Encryption Fears Hit Bitcoin](https://finance.yahoo.com/markets/crypto/articles/crypto-etfs-crushed-ai-encryption-025032009.html)
 
 ## CL=F
 
+- 12-04 20:27 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-202717380.html)
 - 12-04 20:15 UTC, Reuters: [Oil falls after US employment declines, crude inventories build](https://finance.yahoo.com/energy/articles/oil-extends-decline-rising-us-044331186.html)
 - 12-04 20:05 UTC, Investor's Business Daily: [Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Benchmark, Fortinet Vaults Higher (Live Coverage)](https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-nasdaq.html)
 - 12-04 20:00 UTC, Associated Press: [BC-OILS](https://finance.yahoo.com/markets/commodities/articles/bc-oils-200018672.html)
 - 12-04 18:52 UTC, MT Newswires: [Sector Update: Energy Stocks Edge Lower Friday Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-lower-185248597.html)
-- 12-04 18:47 UTC, TheStreet: [The Federal Reserve has a new problem brewing in the bond market](https://finance.yahoo.com/economy/policy/articles/federal-problem-brewing-bond-market-184700770.html)
 
 ## XLE
 
