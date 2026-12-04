@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-04 16:44 UTC, Insider Monkey: [Hewlett Packard Enterprise (HPE): Can Record AI Orders and Backlog Drive Further Growth?](https://finance.yahoo.com/markets/stocks/articles/hewlett-packard-enterprise-hpe-record-164450503.html)
-- 12-04 16:41 UTC, Insider Monkey: [RBC Bearings (RBC) Fell Despite Revenue Growth and Rising Earnings Estimates](https://finance.yahoo.com/markets/stocks/articles/rbc-bearings-rbc-fell-despite-164130919.html)
-- 12-04 16:38 UTC, Insider Monkey: [Argent Trimmed United Rentals (URI) Despite Its Leading Market Position](https://finance.yahoo.com/markets/stocks/articles/argent-trimmed-united-rentals-uri-163827708.html)
-- 12-04 16:37 UTC, Insider Monkey: [Victory Capital (VCTR) Rose on Solid Earnings Beat](https://finance.yahoo.com/markets/stocks/articles/victory-capital-vctr-rose-solid-163712688.html)
 - 12-04 16:35 UTC, Insider Monkey: [Argent Sold Vertiv Holdings (VRT) After Its Market Cap Outgrew the Strategy’s Mandate](https://finance.yahoo.com/markets/stocks/articles/argent-sold-vertiv-holdings-vrt-163518906.html)
+- 12-04 16:08 UTC, Insider Monkey: [Beat-and-Raise Q2 Financial Results Drive Twilio’s (TWLO) Outperformance](https://finance.yahoo.com/markets/stocks/articles/beat-raise-q2-financial-results-160855951.html)
+- 12-04 15:52 UTC, TMX Newsfile: [Pine Cliff Energy Ltd. Declares Monthly Dividend for December 31, 2026](https://finance.yahoo.com/energy/articles/pine-cliff-energy-ltd-declares-155200878.html)
+- 12-04 15:37 UTC, Investor's Business Daily: [Stock Market Today: Dow Flat, Nasdaq Tumbles Amid Jobs Report Stunner; AI Stocks Get A Jolt (Live Coverage)](https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-dow-flat%2C.html)
+- 12-04 15:30 UTC, Zacks: [Magnolia Oil & Gas Corp (MGY) Down 3.4% Since Last Earnings Report: Can It Rebound?](https://finance.yahoo.com/energy/articles/magnolia-oil-gas-corp-mgy-153023570.html)
 
 ## XLE
 
