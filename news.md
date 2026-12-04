@@ -10,11 +10,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-04 09:46 UTC, InvestorsHub: [Oil Prices Extend Losses as Rising US Inventories Offset Middle East Supply Concerns](https://finance.yahoo.com/energy/articles/oil-prices-extend-losses-rising-094635391.html)
 - 12-04 09:00 UTC, Oilprice.com: [India’s Gasoline Benchmark Falls 28% but Pain at the Pump Persists](https://finance.yahoo.com/energy/articles/india-gasoline-benchmark-falls-28-090000418.html)
 - 12-04 08:40 UTC, Investing.com: [FTSE 100 today: Stocks edge up on defensives as U.S. payrolls loom](https://finance.yahoo.com/markets/stocks/articles/ftse-100-today-stocks-edge-084042172.html)
 - 12-04 07:13 UTC, Simply Wall St.: [Cue Energy Stock And 2 Other Australian Energy Stocks To Own](https://finance.yahoo.com/energy/articles/cue-energy-stock-2-other-071352079.html)
 - 12-04 07:13 UTC, Simply Wall St.: [3 Canadian Renewable Energy Stocks With At Least 0 Revenue](https://finance.yahoo.com/energy/articles/3-canadian-renewable-energy-stocks-071308084.html)
-- 12-04 07:03 UTC, Investing.com: [Citi says risks tilt to upside for European stocks, sets 2027 target](https://finance.yahoo.com/markets/world-indices/articles/citi-says-risks-tilt-upside-070342627.html)
 
 ## XLE
 
