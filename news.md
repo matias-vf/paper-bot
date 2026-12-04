@@ -10,11 +10,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-04 11:13 UTC, MT Newswires: [OpenAI, Job Outlooks Cramp Wall Street Pre-Bell; Asia, Europe Off](https://finance.yahoo.com/markets/articles/openai-job-outlooks-cramp-wall-111350970.html)
 - 12-04 11:00 UTC, TMX Newsfile: [Saturn Oil & Gas Inc. Announces Accretive Viking Light Oil Asset Acquisition and 2027 Guidance](https://finance.yahoo.com/energy/articles/saturn-oil-gas-inc-announces-110000557.html)
 - 12-04 10:49 UTC, Stocktwits: [Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
 - 12-04 10:41 UTC, MT Newswires: [OpenAI Revenue Jitters Undercut Asian Stock Markets](https://finance.yahoo.com/markets/world-indices/articles/openai-revenue-jitters-undercut-asian-104137487.html)
 - 12-04 10:21 UTC, IntelliNews: [US oil majors move 2027 budgets abroad and back into frontier exploration](https://finance.yahoo.com/energy/articles/us-oil-majors-move-2027-102124265.html)
-- 12-04 10:02 UTC, The Wall Street Journal: [Global Bond Yields Fall on Crypto Concerns Ahead of U.S. Jobs Report](https://finance.yahoo.com/m/ff9d243b-a9d7-3ae9-9bdf-fb073bc74fa6/global-bond-yields-fall-on.html)
 
 ## XLE
 
