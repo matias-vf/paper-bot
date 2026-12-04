@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-04 20:38 UTC, Motley Fool: [Core Laboratories: 3 Key Takeaways for Long-Term Investors](https://finance.yahoo.com/markets/stocks/articles/core-laboratories-3-key-takeaways-203836929.html)
 - 12-04 20:27 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-202717380.html)
 - 12-04 20:22 UTC, TIKR: [How Many Shares of EOG Resources, Devon Energy or ConocoPhillips Pay $1,000 a Month in Dividends?](https://finance.yahoo.com/markets/stocks/articles/many-shares-eog-resources-devon-202253796.html)
 - 12-04 20:15 UTC, Reuters: [Oil falls after US employment declines, crude inventories build](https://finance.yahoo.com/energy/articles/oil-extends-decline-rising-us-044331186.html)
 - 12-04 20:05 UTC, Investor's Business Daily: [Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Benchmark, Fortinet Vaults Higher (Live Coverage)](https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-nasdaq.html)
-- 12-04 20:00 UTC, Associated Press: [BC-OILS](https://finance.yahoo.com/markets/commodities/articles/bc-oils-200018672.html)
 
 ## XLE
 
