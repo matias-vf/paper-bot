@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-04 17:06 UTC, Insider Monkey: [Profit-Taking Pressures Comfort Systems USA (FIX) Despite Strong Quarter](https://finance.yahoo.com/markets/stocks/articles/profit-taking-pressures-comfort-systems-170657524.html)
+- 12-04 16:59 UTC, Insider Monkey: [Here’s What Pulled Back Enova International (ENVA) in Q3](https://finance.yahoo.com/markets/stocks/articles/pulled-back-enova-international-enva-165904853.html)
 - 12-04 16:51 UTC, Insider Monkey: [Carpenter Technology Corp. (CRS) Fell Despite Earnings Beat](https://finance.yahoo.com/markets/stocks/articles/carpenter-technology-corp-crs-fell-165126138.html)
 - 12-04 16:48 UTC, Insider Monkey: [Okta (OKTA) Surgesd as AI Agent Proliferation Fuels Identity Security Demand](https://finance.yahoo.com/markets/stocks/articles/okta-okta-surgesd-ai-agent-164834208.html)
 - 12-04 16:44 UTC, Insider Monkey: [Hewlett Packard Enterprise (HPE): Can Record AI Orders and Backlog Drive Further Growth?](https://finance.yahoo.com/markets/stocks/articles/hewlett-packard-enterprise-hpe-record-164450503.html)
-- 12-04 16:41 UTC, Insider Monkey: [RBC Bearings (RBC) Fell Despite Revenue Growth and Rising Earnings Estimates](https://finance.yahoo.com/markets/stocks/articles/rbc-bearings-rbc-fell-despite-164130919.html)
-- 12-04 16:38 UTC, Insider Monkey: [Argent Trimmed United Rentals (URI) Despite Its Leading Market Position](https://finance.yahoo.com/markets/stocks/articles/argent-trimmed-united-rentals-uri-163827708.html)
 
 ## XLE
 
