@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-04 18:17 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-181730263.html)
 - 12-04 18:13 UTC, MT Newswires: [Exchange-Traded Funds, US Equities Lower After Midday](https://finance.yahoo.com/markets/articles/exchange-traded-funds-us-equities-181348197.html)
 - 12-04 17:33 UTC, 24/7 Wall St.: [This Fidelity Value ETF Counts Nvidia, Apple and Microsoft as Its Top Three Holdings and Trades at About 17 Times Earnings](https://finance.yahoo.com/markets/stocks/articles/fidelity-value-etf-counts-nvidia-173317848.html)
 - 12-04 17:27 UTC, The Wall Street Journal: [Energy & Utilities Roundup: Market Talk](https://finance.yahoo.com/m/f00bbffe-4cd8-340d-99c6-73813daa0349/energy-%26-utilities-roundup%3A.html)
 - 12-04 17:23 UTC, The Wall Street Journal: [Auto & Transport Roundup: Market Talk](https://finance.yahoo.com/m/f3ba920b-5ee4-34c3-b13e-b05ca319d408/auto-%26-transport-roundup%3A.html)
-- 12-04 17:20 UTC, Insider Monkey: [Argent Exited Fabrinet (FN) Despite Continued Strength in AI Infrastructure](https://finance.yahoo.com/markets/stocks/articles/argent-exited-fabrinet-fn-despite-172013271.html)
 
 ## XLE
 
