@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-04 17:14 UTC, Insider Monkey: [Jazz Pharmaceuticals (JAZZ): Guidance Hike and Upcoming Oncology Catalysts Reaffirm Thesis](https://finance.yahoo.com/healthcare/articles/jazz-pharmaceuticals-jazz-guidance-hike-171453641.html)
 - 12-04 17:06 UTC, Insider Monkey: [Profit-Taking Pressures Comfort Systems USA (FIX) Despite Strong Quarter](https://finance.yahoo.com/markets/stocks/articles/profit-taking-pressures-comfort-systems-170657524.html)
 - 12-04 17:01 UTC, Investor's Business Daily: [Stock Market Today: Nasdaq Tumbles On OpenAI Revenue Fears; AI Stocks, Nvidia Get A Jolt (Live Coverage)](https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-nasdaq.html)
 - 12-04 16:59 UTC, Insider Monkey: [Here’s What Pulled Back Enova International (ENVA) in Q3](https://finance.yahoo.com/markets/stocks/articles/pulled-back-enova-international-enva-165904853.html)
 - 12-04 16:51 UTC, Insider Monkey: [Carpenter Technology Corp. (CRS) Fell Despite Earnings Beat](https://finance.yahoo.com/markets/stocks/articles/carpenter-technology-corp-crs-fell-165126138.html)
-- 12-04 16:48 UTC, Insider Monkey: [Okta (OKTA) Surgesd as AI Agent Proliferation Fuels Identity Security Demand](https://finance.yahoo.com/markets/stocks/articles/okta-okta-surgesd-ai-agent-164834208.html)
 
 ## XLE
 
