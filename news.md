@@ -12,19 +12,19 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-04 18:52 UTC, MT Newswires: [Sector Update: Energy Stocks Edge Lower Friday Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-lower-185248597.html)
+- 12-04 18:47 UTC, TheStreet: [The Federal Reserve has a new problem brewing in the bond market](https://finance.yahoo.com/economy/policy/articles/federal-problem-brewing-bond-market-184700770.html)
 - 12-04 18:42 UTC, Reuters: [Brazil's trade surplus rises 33% as higher oil prices boost exports](https://finance.yahoo.com/economy/articles/brazils-trade-surplus-rises-33-184206878.html)
 - 12-04 18:17 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-181730263.html)
 - 12-04 18:13 UTC, MT Newswires: [Exchange-Traded Funds, US Equities Lower After Midday](https://finance.yahoo.com/markets/articles/exchange-traded-funds-us-equities-181348197.html)
-- 12-04 17:33 UTC, 24/7 Wall St.: [This Fidelity Value ETF Counts Nvidia, Apple and Microsoft as Its Top Three Holdings and Trades at About 17 Times Earnings](https://finance.yahoo.com/markets/stocks/articles/fidelity-value-etf-counts-nvidia-173317848.html)
-- 12-04 17:27 UTC, The Wall Street Journal: [Energy & Utilities Roundup: Market Talk](https://finance.yahoo.com/m/f00bbffe-4cd8-340d-99c6-73813daa0349/energy-%26-utilities-roundup%3A.html)
 
 ## XLE
 
+- 12-04 18:52 UTC, MT Newswires: [Sector Update: Energy Stocks Edge Lower Friday Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-lower-185248597.html)
 - 12-04 18:17 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-181730263.html)
 - 12-04 18:13 UTC, MT Newswires: [Exchange-Traded Funds, US Equities Lower After Midday](https://finance.yahoo.com/markets/articles/exchange-traded-funds-us-equities-181348197.html)
 - 12-04 14:26 UTC, MT Newswires: [Sector Update: Energy Stocks Edge Higher Pre-Bell Friday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-higher-142624558.html)
 - 12-04 14:24 UTC, 24/7 Wall St.: [Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next](https://finance.yahoo.com/energy/articles/crude-oil-prices-today-driving-142445744.html)
-- 12-04 14:09 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-140907057.html)
 
 ## EURUSD=X
 
