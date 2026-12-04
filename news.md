@@ -12,6 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-04 21:30 UTC, Business Wire: [UBS Declares Coupon Payments on 8 ETRACS Exchange Traded Notes](https://finance.yahoo.com/markets/options/articles/ubs-declares-coupon-payments-8-213000417.html)
+- 12-04 21:21 UTC, MT Newswires: [TSX Closer: The Index Snaps a Seven-Session Rally as Technology, Base Metals and Energy Stocks Decline](https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-snaps-seven-212117641.html)
+- 12-04 21:18 UTC, Associated Press: [How major US stock indexes fared Friday 12/4/2026](https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html)
+- 12-04 20:52 UTC, MT Newswires: [Sector Update: Energy Stocks Mixed Late Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-mixed-afternoon-205225860.html)
+- 12-04 20:38 UTC, Motley Fool: [Core Laboratories: 3 Key Takeaways for Long-Term Investors](https://finance.yahoo.com/markets/stocks/articles/core-laboratories-3-key-takeaways-203836929.html)
 
 ## XLE
 
