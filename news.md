@@ -11,11 +11,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-04 15:00 UTC, Associated Press: [BC-Crude Oil Futures](https://finance.yahoo.com/markets/commodities/articles/bc-crude-oil-futures-150015508.html)
 - 12-04 14:38 UTC, Investing.com: [Mach Natural Resources: high yield, high risk in U.S. energy](https://finance.yahoo.com/energy/articles/mach-natural-resources-high-yield-143813403.html)
 - 12-04 14:26 UTC, MT Newswires: [Sector Update: Energy Stocks Edge Higher Pre-Bell Friday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-higher-142624558.html)
 - 12-04 14:24 UTC, 24/7 Wall St.: [Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next](https://finance.yahoo.com/energy/articles/crude-oil-prices-today-driving-142445744.html)
 - 12-04 14:20 UTC, GlobeNewswire: [Imperial Petroleum Inc. Announces the Date for the Release of the Third Quarter and Nine Months  2026 Financial and Operating Results, Conference Call and Webcast](https://finance.yahoo.com/energy/articles/imperial-petroleum-inc-announces-date-142000673.html)
-- 12-04 14:09 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-140907057.html)
 
 ## XLE
 
