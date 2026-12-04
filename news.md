@@ -10,11 +10,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-04 11:21 UTC, IntelliNews: [Azerbaijan strengthens Caspian energy hub role](https://finance.yahoo.com/energy/articles/azerbaijan-strengthens-caspian-energy-hub-112113208.html)
 - 12-04 11:13 UTC, MT Newswires: [OpenAI, Job Outlooks Cramp Wall Street Pre-Bell; Asia, Europe Off](https://finance.yahoo.com/markets/articles/openai-job-outlooks-cramp-wall-111350970.html)
 - 12-04 11:00 UTC, Trefis: [Inflation Fell All 8 Times Gas Price Gains Faded](https://finance.yahoo.com/economy/articles/inflation-fell-8-times-gas-110040911.html)
 - 12-04 11:00 UTC, TMX Newsfile: [Saturn Oil & Gas Inc. Announces Accretive Viking Light Oil Asset Acquisition and 2027 Guidance](https://finance.yahoo.com/energy/articles/saturn-oil-gas-inc-announces-110000557.html)
 - 12-04 10:49 UTC, Stocktwits: [Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
-- 12-04 10:41 UTC, MT Newswires: [OpenAI Revenue Jitters Undercut Asian Stock Markets](https://finance.yahoo.com/markets/world-indices/articles/openai-revenue-jitters-undercut-asian-104137487.html)
 
 ## XLE
 
