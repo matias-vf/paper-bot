@@ -12,19 +12,19 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-04 18:17 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-181730263.html)
+- 12-04 18:13 UTC, MT Newswires: [Exchange-Traded Funds, US Equities Lower After Midday](https://finance.yahoo.com/markets/articles/exchange-traded-funds-us-equities-181348197.html)
 - 12-04 17:33 UTC, 24/7 Wall St.: [This Fidelity Value ETF Counts Nvidia, Apple and Microsoft as Its Top Three Holdings and Trades at About 17 Times Earnings](https://finance.yahoo.com/markets/stocks/articles/fidelity-value-etf-counts-nvidia-173317848.html)
 - 12-04 17:27 UTC, The Wall Street Journal: [Energy & Utilities Roundup: Market Talk](https://finance.yahoo.com/m/f00bbffe-4cd8-340d-99c6-73813daa0349/energy-%26-utilities-roundup%3A.html)
 - 12-04 17:23 UTC, The Wall Street Journal: [Auto & Transport Roundup: Market Talk](https://finance.yahoo.com/m/f3ba920b-5ee4-34c3-b13e-b05ca319d408/auto-%26-transport-roundup%3A.html)
-- 12-04 17:20 UTC, Insider Monkey: [Argent Exited Fabrinet (FN) Despite Continued Strength in AI Infrastructure](https://finance.yahoo.com/markets/stocks/articles/argent-exited-fabrinet-fn-despite-172013271.html)
-- 12-04 17:14 UTC, Insider Monkey: [Jazz Pharmaceuticals (JAZZ): Guidance Hike and Upcoming Oncology Catalysts Reaffirm Thesis](https://finance.yahoo.com/healthcare/articles/jazz-pharmaceuticals-jazz-guidance-hike-171453641.html)
 
 ## XLE
 
-- 12-04 18:17 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-181730263.html)
 - 12-04 18:13 UTC, MT Newswires: [Exchange-Traded Funds, US Equities Lower After Midday](https://finance.yahoo.com/markets/articles/exchange-traded-funds-us-equities-181348197.html)
 - 12-04 14:26 UTC, MT Newswires: [Sector Update: Energy Stocks Edge Higher Pre-Bell Friday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-higher-142624558.html)
 - 12-04 14:24 UTC, 24/7 Wall St.: [Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next](https://finance.yahoo.com/energy/articles/crude-oil-prices-today-driving-142445744.html)
 - 12-04 14:09 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-140907057.html)
+- 12-04 14:05 UTC, 24/7 Wall St.: [USO Doesn’t Hold Oil. Here’s What Investors Actually Own and Whether the ETF Fits Your Portfolio](https://finance.yahoo.com/markets/commodities/articles/uso-doesn-t-hold-oil-140534366.html)
 
 ## EURUSD=X
 
