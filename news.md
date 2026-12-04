@@ -10,11 +10,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-04 00:21 UTC, IntelliNews: [Shell begins water injection at Vito in US Gulf](https://finance.yahoo.com/energy/articles/shell-begins-water-injection-vito-002121759.html)
 - 12-03 23:00 UTC, Oilprice.com: [Britain Moves to Ban New North Sea Oil Licenses](https://finance.yahoo.com/energy/articles/britain-moves-ban-north-sea-230000836.html)
 - 12-03 22:13 UTC, Simply Wall St.: [ExxonMobil (XOM) Targets Data Center Power With Carbon Capture](https://finance.yahoo.com/energy/articles/exxonmobil-xom-targets-data-center-221336344.html)
 - 12-03 21:42 UTC, Investor's Business Daily: [Stock Market Today: Dow Slips, Nasdaq Holds Its Winnings; Encryption Fears Spread To Big Banks (Live Coverage)](https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow.html)
 - 12-03 21:25 UTC, MT Newswires: [TSX Closer: Index Extends Gains As Utilities And Base Metals Move Higher](https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-extends-gains-212509217.html)
-- 12-03 21:22 UTC, MT Newswires: [Suncor Energy Forecasts Record Production Levels For 2027, CA$12 Billion in Share Buybacks](https://finance.yahoo.com/energy/articles/suncor-energy-forecasts-record-production-212237296.html)
 
 ## XLE
 
