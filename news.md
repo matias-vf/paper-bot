@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-04 19:31 UTC, Reuters: [Oil falls after US employment declines, crude inventories build](https://finance.yahoo.com/energy/articles/oil-extends-decline-rising-us-044331186.html)
 - 12-04 18:52 UTC, MT Newswires: [Sector Update: Energy Stocks Edge Lower Friday Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-lower-185248597.html)
 - 12-04 18:47 UTC, TheStreet: [The Federal Reserve has a new problem brewing in the bond market](https://finance.yahoo.com/economy/policy/articles/federal-problem-brewing-bond-market-184700770.html)
 - 12-04 18:42 UTC, Reuters: [Brazil's trade surplus rises 33% as higher oil prices boost exports](https://finance.yahoo.com/economy/articles/brazils-trade-surplus-rises-33-184206878.html)
 - 12-04 18:32 UTC, Oilprice.com: [U.S. Oil, Gas Rig Count Still Stuck in the Mud](https://finance.yahoo.com/energy/articles/u-oil-gas-rig-count-183200156.html)
-- 12-04 18:17 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-181730263.html)
 
 ## XLE
 
