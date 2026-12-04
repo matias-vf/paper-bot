@@ -20,11 +20,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## XLE
 
+- 12-04 18:52 UTC, MT Newswires: [Sector Update: Energy Stocks Edge Lower Friday Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-lower-185248597.html)
 - 12-04 18:17 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-181730263.html)
 - 12-04 18:13 UTC, MT Newswires: [Exchange-Traded Funds, US Equities Lower After Midday](https://finance.yahoo.com/markets/articles/exchange-traded-funds-us-equities-181348197.html)
 - 12-04 14:26 UTC, MT Newswires: [Sector Update: Energy Stocks Edge Higher Pre-Bell Friday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-higher-142624558.html)
 - 12-04 14:24 UTC, 24/7 Wall St.: [Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next](https://finance.yahoo.com/energy/articles/crude-oil-prices-today-driving-142445744.html)
-- 12-04 14:09 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-140907057.html)
 
 ## EURUSD=X
 
