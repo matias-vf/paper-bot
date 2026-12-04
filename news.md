@@ -4,6 +4,9 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## BTC-USD
 
+- 12-04 02:50 UTC, etf.com: [Crypto ETFs Crushed as AI Encryption Fears Hit Bitcoin](https://finance.yahoo.com/markets/crypto/articles/crypto-etfs-crushed-ai-encryption-025032009.html)
+- 12-03 15:30 UTC, Associated Press: [BC-Most Active Stocks](https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153020572.html)
+- 12-02 13:49 UTC, CCN: [Bitcoin Could Hit $48,200 After Two Triggers, Says Bitfinex, as BlackRock's ETF Sheds $398M](https://finance.yahoo.com/markets/crypto/articles/bitfinex-lays-could-send-bitcoin-134902915.html)
 
 ## CL=F
 
