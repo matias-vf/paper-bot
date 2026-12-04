@@ -10,11 +10,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-04 11:21 UTC, IntelliNews: [Azerbaijan strengthens Caspian energy hub role](https://finance.yahoo.com/energy/articles/azerbaijan-strengthens-caspian-energy-hub-112113208.html)
 - 12-04 11:13 UTC, MT Newswires: [OpenAI, Job Outlooks Cramp Wall Street Pre-Bell; Asia, Europe Off](https://finance.yahoo.com/markets/articles/openai-job-outlooks-cramp-wall-111350970.html)
 - 12-04 11:00 UTC, Trefis: [Inflation Fell All 8 Times Gas Price Gains Faded](https://finance.yahoo.com/economy/articles/inflation-fell-8-times-gas-110040911.html)
 - 12-04 11:00 UTC, TMX Newsfile: [Saturn Oil & Gas Inc. Announces Accretive Viking Light Oil Asset Acquisition and 2027 Guidance](https://finance.yahoo.com/energy/articles/saturn-oil-gas-inc-announces-110000557.html)
 - 12-04 10:49 UTC, Stocktwits: [Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
-- 12-04 10:41 UTC, MT Newswires: [OpenAI Revenue Jitters Undercut Asian Stock Markets](https://finance.yahoo.com/markets/world-indices/articles/openai-revenue-jitters-undercut-asian-104137487.html)
 
 ## XLE
 
@@ -26,3 +26,8 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## EURUSD=X
 
+- 12-03 06:46 UTC, FX Empire: [US Dollar Price Forecast: DXY Eyes 105.17 at 21-Month High as EUR/USD, GBP/USD Slide](https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-064627271.html)
+- 12-02 06:55 UTC, FX Empire: [US Dollar Price Forecast: DXY Eyes 104.78 at 21-Month High as EUR/USD, GBP/USD Slide](https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065500235.html)
+- 12-01 06:50 UTC, FX Empire: [US Dollar Price Forecast: DXY Holds 104.09 Near 20-Month High as EUR/USD, GBP/USD Slip](https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065000775.html)
+- 11-30 07:00 UTC, FX Empire: [EUR/USD Weekly Forecast: Euro Stays Cooked as Hot PCE, Fed Hike Bets Keep 1.0886 in Sight](https://finance.yahoo.com/markets/currencies/articles/eur-usd-weekly-forecast-euro-070000087.html)
+- 11-30 06:58 UTC, FX Empire: [US Dollar Price Forecast: DXY Eyes 104.40 Near 20-Month High as EUR/USD, GBP/USD Slip](https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065831433.html)
