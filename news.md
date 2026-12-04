@@ -4,6 +4,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## BTC-USD
 
+- 12-04 15:30 UTC, Associated Press: [BC-Most Active Stocks](https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153025022.html)
+- 12-04 14:36 UTC, CryptoProwl: [Bitcoin ETF Outflows Top $700 Million As Crypto Prices Plunge](https://finance.yahoo.com/markets/crypto/articles/bitcoin-etf-outflows-top-700-143600299.html)
+- 12-04 11:02 UTC, Trefis: [Bitcoin Is Falling Again. Is It Time To Buy?](https://finance.yahoo.com/markets/crypto/articles/bitcoin-falling-again-time-buy-110246431.html)
+- 12-04 10:57 UTC, 24/7 Wall St.: [Why Bitcoin Is Down Today as the Price Falls to $50,000 and Quantum Computing Fears Turn to Satoshi Nakamoto’s Coins](https://finance.yahoo.com/markets/crypto/articles/why-bitcoin-down-today-price-105700097.html)
+- 12-04 02:50 UTC, etf.com: [Crypto ETFs Crushed as AI Encryption Fears Hit Bitcoin](https://finance.yahoo.com/markets/crypto/articles/crypto-etfs-crushed-ai-encryption-025032009.html)
 
 ## CL=F
 
