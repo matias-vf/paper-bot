@@ -12,11 +12,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-04 16:51 UTC, Insider Monkey: [Carpenter Technology Corp. (CRS) Fell Despite Earnings Beat](https://finance.yahoo.com/markets/stocks/articles/carpenter-technology-corp-crs-fell-165126138.html)
+- 12-04 16:48 UTC, Insider Monkey: [Okta (OKTA) Surgesd as AI Agent Proliferation Fuels Identity Security Demand](https://finance.yahoo.com/markets/stocks/articles/okta-okta-surgesd-ai-agent-164834208.html)
 - 12-04 16:44 UTC, Insider Monkey: [Hewlett Packard Enterprise (HPE): Can Record AI Orders and Backlog Drive Further Growth?](https://finance.yahoo.com/markets/stocks/articles/hewlett-packard-enterprise-hpe-record-164450503.html)
 - 12-04 16:41 UTC, Insider Monkey: [RBC Bearings (RBC) Fell Despite Revenue Growth and Rising Earnings Estimates](https://finance.yahoo.com/markets/stocks/articles/rbc-bearings-rbc-fell-despite-164130919.html)
 - 12-04 16:38 UTC, Insider Monkey: [Argent Trimmed United Rentals (URI) Despite Its Leading Market Position](https://finance.yahoo.com/markets/stocks/articles/argent-trimmed-united-rentals-uri-163827708.html)
-- 12-04 16:37 UTC, Insider Monkey: [Victory Capital (VCTR) Rose on Solid Earnings Beat](https://finance.yahoo.com/markets/stocks/articles/victory-capital-vctr-rose-solid-163712688.html)
-- 12-04 16:35 UTC, Insider Monkey: [Argent Sold Vertiv Holdings (VRT) After Its Market Cap Outgrew the Strategy’s Mandate](https://finance.yahoo.com/markets/stocks/articles/argent-sold-vertiv-holdings-vrt-163518906.html)
 
 ## XLE
 
