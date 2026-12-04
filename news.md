@@ -11,7 +11,7 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 ## CL=F
 
 - 12-04 05:58 UTC, Benzinga Prediction Markets: [Stock Market: Will S&P 500 Open Up or Down Today?](https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-055839508.html)
-- 12-04 05:40 UTC, Investing.com: [Dollar at 20-mth high ahead of payrolls test; Asia FX falls on rate hike jitters](https://finance.yahoo.com/markets/currencies/articles/dollar-20-mth-high-ahead-054038614.html)
+- 12-04 05:40 UTC, Investing.com: [Dollar at 20-mth high, set for strong week with payrolls, rate hike on the horizon](https://finance.yahoo.com/markets/currencies/articles/dollar-20-mth-high-ahead-054038614.html)
 - 12-04 05:18 UTC, Simply Wall St.: [Top 3 Australian Rare Earth Stocks To Watch In December 2026](https://finance.yahoo.com/markets/stocks/articles/top-3-australian-rare-earth-051846344.html)
 - 12-04 05:12 UTC, MarketBeat: [MP Materials Sees Robotics Demand Grow as China Export Curbs Drive Magnet Supply Concerns](https://finance.yahoo.com/markets/stocks/articles/mp-materials-sees-robotics-demand-051229425.html)
 - 12-04 03:25 UTC, Investing.com: [Oil set for strongest weekly gain since October as Hormuz tensions persist](https://finance.yahoo.com/energy/articles/oil-set-strongest-weekly-gain-032547806.html)
