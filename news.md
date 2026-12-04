@@ -10,11 +10,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-04 07:13 UTC, Simply Wall St.: [Cue Energy Stock And 2 Other Australian Energy Stocks To Own](https://finance.yahoo.com/energy/articles/cue-energy-stock-2-other-071352079.html)
+- 12-04 07:13 UTC, Simply Wall St.: [3 Canadian Renewable Energy Stocks With At Least 0 Revenue](https://finance.yahoo.com/energy/articles/3-canadian-renewable-energy-stocks-071308084.html)
 - 12-04 07:03 UTC, Investing.com: [Citi says risks tilt to upside for European stocks, sets 2027 target](https://finance.yahoo.com/markets/world-indices/articles/citi-says-risks-tilt-upside-070342627.html)
 - 12-04 05:58 UTC, Benzinga Prediction Markets: [Stock Market: Will S&P 500 Open Up or Down Today?](https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-055839508.html)
 - 12-04 05:40 UTC, Investing.com: [Dollar at 20-mth high, set for strong week with payrolls, rate hike on the horizon](https://finance.yahoo.com/markets/currencies/articles/dollar-20-mth-high-ahead-054038614.html)
-- 12-04 05:18 UTC, Simply Wall St.: [Top 3 Australian Rare Earth Stocks To Watch In December 2026](https://finance.yahoo.com/markets/stocks/articles/top-3-australian-rare-earth-051846344.html)
-- 12-04 05:12 UTC, MarketBeat: [MP Materials Sees Robotics Demand Grow as China Export Curbs Drive Magnet Supply Concerns](https://finance.yahoo.com/markets/stocks/articles/mp-materials-sees-robotics-demand-051229425.html)
 
 ## XLE
 
