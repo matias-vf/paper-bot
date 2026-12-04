@@ -12,14 +12,19 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-04 17:20 UTC, Insider Monkey: [Argent Exited Fabrinet (FN) Despite Continued Strength in AI Infrastructure](https://finance.yahoo.com/markets/stocks/articles/argent-exited-fabrinet-fn-despite-172013271.html)
+- 12-04 17:14 UTC, Insider Monkey: [Jazz Pharmaceuticals (JAZZ): Guidance Hike and Upcoming Oncology Catalysts Reaffirm Thesis](https://finance.yahoo.com/healthcare/articles/jazz-pharmaceuticals-jazz-guidance-hike-171453641.html)
+- 12-04 17:12 UTC, Simply Wall St.: [Chevron Stock And Oil Majors Facing A New Test From Shipping Risks](https://finance.yahoo.com/energy/articles/chevron-stock-oil-majors-facing-171206812.html)
 - 12-04 17:06 UTC, Insider Monkey: [Profit-Taking Pressures Comfort Systems USA (FIX) Despite Strong Quarter](https://finance.yahoo.com/markets/stocks/articles/profit-taking-pressures-comfort-systems-170657524.html)
 - 12-04 17:01 UTC, Investor's Business Daily: [Stock Market Today: Nasdaq Tumbles On OpenAI Revenue Fears; AI Stocks, Nvidia Get A Jolt (Live Coverage)](https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-nasdaq.html)
-- 12-04 16:59 UTC, Insider Monkey: [Here’s What Pulled Back Enova International (ENVA) in Q3](https://finance.yahoo.com/markets/stocks/articles/pulled-back-enova-international-enva-165904853.html)
-- 12-04 16:51 UTC, Insider Monkey: [Carpenter Technology Corp. (CRS) Fell Despite Earnings Beat](https://finance.yahoo.com/markets/stocks/articles/carpenter-technology-corp-crs-fell-165126138.html)
-- 12-04 16:48 UTC, Insider Monkey: [Okta (OKTA) Surgesd as AI Agent Proliferation Fuels Identity Security Demand](https://finance.yahoo.com/markets/stocks/articles/okta-okta-surgesd-ai-agent-164834208.html)
 
 ## XLE
 
+- 12-04 14:26 UTC, MT Newswires: [Sector Update: Energy Stocks Edge Higher Pre-Bell Friday](https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-higher-142624558.html)
+- 12-04 14:24 UTC, 24/7 Wall St.: [Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next](https://finance.yahoo.com/energy/articles/crude-oil-prices-today-driving-142445744.html)
+- 12-04 14:09 UTC, MT Newswires: [Sector Update: Energy](https://finance.yahoo.com/energy/articles/sector-energy-140907057.html)
+- 12-04 14:05 UTC, 24/7 Wall St.: [USO Doesn’t Hold Oil. Here’s What Investors Actually Own and Whether the ETF Fits Your Portfolio](https://finance.yahoo.com/markets/commodities/articles/uso-doesn-t-hold-oil-140534366.html)
+- 12-03 20:57 UTC, MT Newswires: [Sector Update: Energy Stocks Decline Late Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-decline-afternoon-205744183.html)
 
 ## EURUSD=X
 
