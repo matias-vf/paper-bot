@@ -13,10 +13,10 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 ## CL=F
 
 - 12-04 17:33 UTC, 24/7 Wall St.: [This Fidelity Value ETF Counts Nvidia, Apple and Microsoft as Its Top Three Holdings and Trades at About 17 Times Earnings](https://finance.yahoo.com/markets/stocks/articles/fidelity-value-etf-counts-nvidia-173317848.html)
+- 12-04 17:27 UTC, The Wall Street Journal: [Energy & Utilities Roundup: Market Talk](https://finance.yahoo.com/m/f00bbffe-4cd8-340d-99c6-73813daa0349/energy-%26-utilities-roundup%3A.html)
+- 12-04 17:23 UTC, The Wall Street Journal: [Auto & Transport Roundup: Market Talk](https://finance.yahoo.com/m/f3ba920b-5ee4-34c3-b13e-b05ca319d408/auto-%26-transport-roundup%3A.html)
 - 12-04 17:20 UTC, Insider Monkey: [Argent Exited Fabrinet (FN) Despite Continued Strength in AI Infrastructure](https://finance.yahoo.com/markets/stocks/articles/argent-exited-fabrinet-fn-despite-172013271.html)
 - 12-04 17:14 UTC, Insider Monkey: [Jazz Pharmaceuticals (JAZZ): Guidance Hike and Upcoming Oncology Catalysts Reaffirm Thesis](https://finance.yahoo.com/healthcare/articles/jazz-pharmaceuticals-jazz-guidance-hike-171453641.html)
-- 12-04 17:12 UTC, Simply Wall St.: [Chevron Stock And Oil Majors Facing A New Test From Shipping Risks](https://finance.yahoo.com/energy/articles/chevron-stock-oil-majors-facing-171206812.html)
-- 12-04 17:06 UTC, Insider Monkey: [Profit-Taking Pressures Comfort Systems USA (FIX) Despite Strong Quarter](https://finance.yahoo.com/markets/stocks/articles/profit-taking-pressures-comfort-systems-170657524.html)
 
 ## XLE
 
