@@ -13,10 +13,10 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 ## CL=F
 
 - 12-04 22:15 UTC, Investing.com: [Hedge funds boost bullish Brent oil bets at fastest pace since August](https://finance.yahoo.com/energy/articles/hedge-funds-boost-bullish-brent-221504215.html)
+- 12-04 21:57 UTC, The Wall Street Journal: [Energy & Utilities Roundup: Market Talk](https://finance.yahoo.com/m/f00bbffe-4cd8-340d-99c6-73813daa0349/energy-%26-utilities-roundup%3A.html)
+- 12-04 21:53 UTC, The Wall Street Journal: [Auto & Transport Roundup: Market Talk](https://finance.yahoo.com/m/f3ba920b-5ee4-34c3-b13e-b05ca319d408/auto-%26-transport-roundup%3A.html)
 - 12-04 21:30 UTC, Business Wire: [UBS Declares Coupon Payments on 8 ETRACS Exchange Traded Notes](https://finance.yahoo.com/markets/options/articles/ubs-declares-coupon-payments-8-213000417.html)
 - 12-04 21:21 UTC, MT Newswires: [TSX Closer: The Index Snaps a Seven-Session Rally as Technology, Base Metals and Energy Stocks Decline](https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-snaps-seven-212117641.html)
-- 12-04 21:18 UTC, Associated Press: [How major US stock indexes fared Friday 12/4/2026](https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html)
-- 12-04 20:52 UTC, MT Newswires: [Sector Update: Energy Stocks Mixed Late Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-mixed-afternoon-205225860.html)
 
 ## XLE
 
