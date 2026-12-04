@@ -12,9 +12,9 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-04 20:15 UTC, Reuters: [Oil falls after US employment declines, crude inventories build](https://finance.yahoo.com/energy/articles/oil-extends-decline-rising-us-044331186.html)
 - 12-04 20:05 UTC, Investor's Business Daily: [Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Benchmark, Fortinet Vaults Higher (Live Coverage)](https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-nasdaq.html)
 - 12-04 20:00 UTC, Associated Press: [BC-OILS](https://finance.yahoo.com/markets/commodities/articles/bc-oils-200018672.html)
+- 12-04 19:31 UTC, Reuters: [Oil falls after US employment declines, crude inventories build](https://finance.yahoo.com/energy/articles/oil-extends-decline-rising-us-044331186.html)
 - 12-04 18:52 UTC, MT Newswires: [Sector Update: Energy Stocks Edge Lower Friday Afternoon](https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-lower-185248597.html)
 - 12-04 18:47 UTC, TheStreet: [The Federal Reserve has a new problem brewing in the bond market](https://finance.yahoo.com/economy/policy/articles/federal-problem-brewing-bond-market-184700770.html)
 
