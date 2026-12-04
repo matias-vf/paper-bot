@@ -10,11 +10,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-04 05:12 UTC, MarketBeat: [MP Materials Sees Robotics Demand Grow as China Export Curbs Drive Magnet Supply Concerns](https://finance.yahoo.com/markets/stocks/articles/mp-materials-sees-robotics-demand-051229425.html)
 - 12-04 03:25 UTC, Investing.com: [Oil set for strongest weekly gain since October as Hormuz tensions persist](https://finance.yahoo.com/energy/articles/oil-set-strongest-weekly-gain-032547806.html)
 - 12-04 03:14 UTC, Simply Wall St.: [3 Rare Earth Stocks With Revenue Growth Up To 62%](https://finance.yahoo.com/markets/stocks/articles/3-rare-earth-stocks-revenue-031421898.html)
 - 12-04 03:13 UTC, Simply Wall St.: [3 Australian Lithium Stocks With Revenue Growth Up To 74%](https://finance.yahoo.com/energy/articles/3-australian-lithium-stocks-revenue-031357070.html)
 - 12-04 03:12 UTC, Simply Wall St.: [3 Airline Stocks That Could Benefit Most From Lower Oil Prices](https://finance.yahoo.com/markets/stocks/articles/3-airline-stocks-could-benefit-031248651.html)
+- 12-04 02:12 UTC, Simply Wall St.: [3 Renewable Energy Stocks With Cash Runway Of At Least 1 Year](https://finance.yahoo.com/energy/articles/3-renewable-energy-stocks-cash-021214825.html)
 
 ## XLE
 
