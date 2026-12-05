@@ -1,19 +1,19 @@
 # Paper bot report
 
-Simulated money on Yahoo prices; no broker, no real orders. Updated 2026-12-05 07:59 ET.
+Simulated money on Yahoo prices; no broker, no real orders. Updated 2026-12-05 08:02 ET.
 
 | | |
 | --- | --- |
 | Start | 110.00 USD |
-| Equity | 134.00 USD (+21.8%) |
-| Cash | 113.71 USD |
-| Closed trades | 10 (10 won) |
+| Equity | 133.97 USD (+21.8%) |
+| Cash | 106.16 USD |
+| Closed trades | 11 (11 won) |
 
 ## Open
 
 | symbol | market | qty | entry | stop | target | opened | why |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| BTC-USD | breakdown_short | 0.00032938 | 51438.8906 | 59371.9102 | 35121.3164 | 2026-12-03 08:00 ET | breakdown_short {"n": 24, "rr": 2} (APPROVED, c25b478b8c442f10) on the 1h close 51288.3789 |
+| BTC-USD | breakdown_short | 0.00067252 | 41354.9805 | 45339.1016 | 33084.4531 | 2026-12-05 08:02 ET | breakdown_short {"n": 24, "rr": 2} (APPROVED, c25b478b8c442f10) on the 1h close 41254.2188 |
 
 ## Closed
 
@@ -29,3 +29,4 @@ Simulated money on Yahoo prices; no broker, no real orders. Updated 2026-12-05 0
 | BTC-USD | 59128.5781 | 57052.4062 | breakdown_short {"n": 24, "rr": 2} (APPROVED, c25b478b8c442f10) on the 1h close 59094.9688 | +4.18 | 2026-12-02 17:00 ET |
 | BTC-USD | 57140.0117 | 56286.1133 | breakdown_short {"n": 24, "rr": 2} (APPROVED, c25b478b8c442f10) on the 1h close 58611.3711 | +0.82 | 2026-12-03 00:52 ET |
 | BTC-USD | 56298.9414 | 51040.7070 | breakdown_short {"n": 24, "rr": 2} (APPROVED, c25b478b8c442f10) on the 1h close 56732.4883 | +4.06 | 2026-12-03 01:10 ET |
+| BTC-USD | 51438.8906 | 41354.9805 | breakdown_short {"n": 24, "rr": 2} (APPROVED, c25b478b8c442f10) on the 1h close 51288.3789 | +3.32 | 2026-12-03 08:00 ET |
