@@ -4,11 +4,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## BTC-USD
 
+- 12-05 14:32 UTC, 24/7 Wall St.: [AI Is Wiping Out Crypto. Here Are the Stocks to Avoid](https://finance.yahoo.com/markets/crypto/articles/ai-wiping-crypto-stocks-avoid-143209863.html)
 - 12-05 07:23 UTC, etf.com: [Bitcoin ETFs Wipe Out All Their Gains Since Launch](https://finance.yahoo.com/markets/crypto/articles/bitcoin-etfs-wipe-gains-since-072343985.html)
 - 12-05 07:17 UTC, Investing.com: [Bitcoin plunges to lowest since Jan 2024 as quantum fears spark liquidations](https://finance.yahoo.com/markets/crypto/articles/bitcoin-languishes-below-45k-security-071735856.html)
 - 12-04 20:28 UTC, CryptoProwl: [Weekly Wrap: Bitcoin Plunges As Security Concerns Intensify](https://finance.yahoo.com/markets/crypto/articles/weekly-wrap-bitcoin-plunges-security-202800959.html)
 - 12-04 15:30 UTC, Associated Press: [BC-Most Active Stocks](https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153025022.html)
-- 12-04 14:36 UTC, CryptoProwl: [Bitcoin ETF Outflows Top $700 Million As Crypto Prices Plunge](https://finance.yahoo.com/markets/crypto/articles/bitcoin-etf-outflows-top-700-143600299.html)
 
 ## CL=F
 
