@@ -4,11 +4,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## BTC-USD
 
-- 12-05 07:23 UTC, etf.com: [Bitcoin ETFs Wipe Out All Their Gains Since Launch](https://finance.yahoo.com/markets/crypto/articles/bitcoin-etfs-wipe-gains-since-072343985.html)
-- 12-05 07:17 UTC, Investing.com: [Bitcoin languishes below $45k as security fears shake institutional confidence](https://finance.yahoo.com/markets/crypto/articles/bitcoin-languishes-below-45k-security-071735856.html)
 - 12-04 20:28 UTC, CryptoProwl: [Weekly Wrap: Bitcoin Plunges As Security Concerns Intensify](https://finance.yahoo.com/markets/crypto/articles/weekly-wrap-bitcoin-plunges-security-202800959.html)
 - 12-04 15:30 UTC, Associated Press: [BC-Most Active Stocks](https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153025022.html)
 - 12-04 14:36 UTC, CryptoProwl: [Bitcoin ETF Outflows Top $700 Million As Crypto Prices Plunge](https://finance.yahoo.com/markets/crypto/articles/bitcoin-etf-outflows-top-700-143600299.html)
+- 12-04 11:02 UTC, Trefis: [Bitcoin Is Falling Again. Is It Time To Buy?](https://finance.yahoo.com/markets/crypto/articles/bitcoin-falling-again-time-buy-110246431.html)
+- 12-04 10:57 UTC, 24/7 Wall St.: [Why Bitcoin Is Down Today as the Price Falls to $50,000 and Quantum Computing Fears Turn to Satoshi Nakamoto’s Coins](https://finance.yahoo.com/markets/crypto/articles/why-bitcoin-down-today-price-105700097.html)
 
 ## CL=F
 
