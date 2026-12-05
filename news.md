@@ -12,11 +12,6 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-05 12:25 UTC, Motley Fool: [Here's What $10,000 in Energy Transfer Would Pay You in 2027](https://finance.yahoo.com/energy/articles/heres-10-000-energy-transfer-122502906.html)
-- 12-05 12:13 UTC, Simply Wall St.: [Southwest Airlines (LUV) Could Be 6% Below Fair Value Following Lower Oil Prices](https://finance.yahoo.com/markets/stocks/articles/southwest-airlines-luv-could-6-121324974.html)
-- 12-05 11:17 UTC, International Business Times: [OPEC's Influence Is Being 'Diluted' But Remains Relevant In The Age Of Trump, Expert Claims: Exclusive](https://finance.yahoo.com/energy/articles/opecs-influence-being-diluted-remains-111731887.html)
-- 12-05 09:54 UTC, Investing.com: [Saudi Arabia cuts January oil prices for Asia as supply recovery weighs](https://finance.yahoo.com/energy/articles/saudi-arabia-cuts-january-oil-095431480.html)
-- 12-05 04:13 UTC, Simply Wall St.: [Woodside Energy Group And 2 Australian Undervalued Stocks](https://finance.yahoo.com/markets/stocks/articles/woodside-energy-group-2-australian-041335739.html)
 
 ## XLE
 
