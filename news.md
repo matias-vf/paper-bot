@@ -12,11 +12,6 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
-- 12-05 09:54 UTC, Investing.com: [Saudi Arabia cuts January oil prices for Asia as supply recovery weighs](https://finance.yahoo.com/energy/articles/saudi-arabia-cuts-january-oil-095431480.html)
-- 12-05 04:13 UTC, Simply Wall St.: [Woodside Energy Group And 2 Australian Undervalued Stocks](https://finance.yahoo.com/markets/stocks/articles/woodside-energy-group-2-australian-041335739.html)
-- 12-04 23:06 UTC, Investing.com: [Fitch affirms Azerbaijan at ’BBB-’ with stable outlook on strong external buffers](https://finance.yahoo.com/economy/policy/articles/fitch-affirms-azerbaijan-bbb-stable-230624448.html)
-- 12-04 22:15 UTC, Investing.com: [Hedge funds boost bullish Brent oil bets at fastest pace since August](https://finance.yahoo.com/energy/articles/hedge-funds-boost-bullish-brent-221504215.html)
-- 12-04 21:57 UTC, The Wall Street Journal: [Energy & Utilities Roundup: Market Talk](https://finance.yahoo.com/m/f00bbffe-4cd8-340d-99c6-73813daa0349/energy-%26-utilities-roundup%3A.html)
 
 ## XLE
 
