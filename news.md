@@ -4,6 +4,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-06 15:58 UTC, InvestorsHub: [US Toy Prices Rise 13.2% as Higher Energy Costs and Supply Chain Pressures Affect Holiday Shopping](https://finance.yahoo.com/economy/articles/us-toy-prices-rise-13-155854151.html)
+- 12-06 14:34 UTC, 24/7 Wall St.: [The Oil Sands Behind Your Gas Tank Up North: $90,000 Across These 3 Canadian Energy Stocks Pays More Than $2,500 a Year](https://finance.yahoo.com/energy/articles/oil-sands-behind-gas-tank-143406068.html)
+- 12-06 14:05 UTC, TIKR: [How Many Shares of Exxon or National Fuel Gas Pay $1,000 a Month in Dividends?](https://finance.yahoo.com/markets/stocks/articles/many-shares-exxon-national-fuel-140540441.html)
+- 12-06 10:25 UTC, Motley Fool: [Got $1,000? 2 High-Yield Pipeline Stocks to Buy Before 2027](https://finance.yahoo.com/markets/stocks/articles/got-1-000-2-high-102502786.html)
+- 12-05 14:44 UTC, 24/7 Wall St.: [Skip the Stock Picking: $90,000 Across These 3 Dividend ETFs Pays More Than $2,500 a Year](https://finance.yahoo.com/markets/stocks/articles/skip-stock-picking-90-000-144448392.html)
 
 ## XLE
 
