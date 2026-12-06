@@ -4,11 +4,11 @@ Headlines for the markets the bot trades. Informational only: not used for any d
 
 ## CL=F
 
+- 12-06 14:34 UTC, 24/7 Wall St.: [The Oil Sands Behind Your Gas Tank Up North: $90,000 Across These 3 Canadian Energy Stocks Pays More Than $2,500 a Year](https://finance.yahoo.com/energy/articles/oil-sands-behind-gas-tank-143406068.html)
 - 12-06 14:05 UTC, TIKR: [How Many Shares of Exxon or National Fuel Gas Pay $1,000 a Month in Dividends?](https://finance.yahoo.com/markets/stocks/articles/many-shares-exxon-national-fuel-140540441.html)
 - 12-06 10:25 UTC, Motley Fool: [Got $1,000? 2 High-Yield Pipeline Stocks to Buy Before 2027](https://finance.yahoo.com/markets/stocks/articles/got-1-000-2-high-102502786.html)
 - 12-05 14:44 UTC, 24/7 Wall St.: [Skip the Stock Picking: $90,000 Across These 3 Dividend ETFs Pays More Than $2,500 a Year](https://finance.yahoo.com/markets/stocks/articles/skip-stock-picking-90-000-144448392.html)
 - 12-05 14:17 UTC, 24/7 Wall St.: [Want $3,700 In Passive Income? Invest $25,000 In Each of These 4 Global Oil Stocks](https://finance.yahoo.com/markets/commodities/articles/want-3-700-passive-income-141743523.html)
-- 12-05 12:25 UTC, Motley Fool: [Here's What $10,000 in Energy Transfer Would Pay You in 2027](https://finance.yahoo.com/energy/articles/heres-10-000-energy-transfer-122502906.html)
 
 ## XLE
 
